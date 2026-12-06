@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex display</title>
+</head>
+<body>
+    <style>
+        .parent-flex-container{
+            height:100px;
+            background-color: #b8860b;
+
+
+            display: flex;
+
+            /*horizontally aligns to the center*/
+            /* justify-content: center;  */
+            justify-content: right;
+
+            /*vertically aligns to the center*/
+            align-items: center; 
+
+            gap:40px;
+            /* justify-content: space-between; */
+        }
+        .child-flex{
+            font-size: 24px;
+            border: 1px solid black;
+        }
+       
+    </style>
+
+    <h1>Introduction to display using flex in CSS</h1>
+
+    <div class="parent-flex-container">
+        <div class="child-flex div1">
+            menu-item1
+        </div>
+        <div class="child-flex div2">
+            menu-item2
+        </div>
+        <div class="child-flex div3">
+            menu-item3
+        </div>
+        <div class="child-flex div4">
+            menu-item4
+        </div>
+    </div>
+    
+</body>
+</html>

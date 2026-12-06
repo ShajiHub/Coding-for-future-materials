@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Divs</title>
+    <style>
+        .container {
+            display: flex;
+
+            /* Space between divs */
+            justify-content: space-between; 
+
+            /* aligning to center and providing gap based on need */
+            /* justify-content: center;
+            gap:25px; */
+
+            background-color: lightgrey;
+            padding: 20px;
+        }
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: coral;
+            text-align: center;
+            line-height: 100px; /* Center text vertically */
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+    </div>
+</body>
+</html>
+
+<!--This demo explains how to use Flexbox, the three <div> elements are arranged horizontally with space between them. The justify-content: space-between property ensures equal spacing. 
+    
+    you can use justify-content: center and gap:somevalue to arrange it center with desired spacing-->

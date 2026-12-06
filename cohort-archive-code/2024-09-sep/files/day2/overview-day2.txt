@@ -1,0 +1,14 @@
+
+what is tag_olwhat is element
+how to add attribute to element
+how to add inline css/internal css
+difference between id/class/element selectors
+which is dominent
+
+explored how css works 
+ordered list unordered list
+id name is unique
+class name can be more than one
+reference for ol:
+
+https://www.w3schools.com/tags/tag_ol.asp

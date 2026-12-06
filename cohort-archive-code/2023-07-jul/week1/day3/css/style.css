@@ -1,0 +1,33 @@
+*,html{
+    margin:0;
+    box-sizing: border-box;
+}
+.navSettings{
+    background-color: rgb(53, 46, 46);
+    color:#f1ebeb;
+}
+.mainSettings{
+    width:100%;
+
+}
+.sec1{
+    background-color: rgb(208, 208, 221);
+    height:500px;
+    width:100%;
+    padding:20px;
+ 
+}
+
+.secTitles{
+
+
+    font-size:40px;
+    background-color: rgb(17, 14, 21);
+    color:white;
+    padding:2px;
+}
+
+.footerSettings{
+    background-color: rgb(188, 195, 195);
+    height:200px;
+}

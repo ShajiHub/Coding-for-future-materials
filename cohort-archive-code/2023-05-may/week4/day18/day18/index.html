@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *,html{
+            padding:0;
+            margin:0;
+        }
+        .slides_container{
+            position:relative;
+            /* max-width: 1200px; */
+            margin: auto;
+            /* margin-top: 0px; */
+        }
+        .prev,.next{
+            position: absolute;
+            font-size:30px;
+            font-weight:bold;
+            cursor:pointer;
+            background-color: black;
+            color:white;
+            border-radius: 5px;
+            width:auto;
+            padding:20px;
+            top: 10%;
+            /* transition: 0.5s ease; */
+
+        }
+        .next{
+            right:0;
+        }
+        .prev:hover,.next:hover{
+            background-color: rgb(49, 48, 52);
+            color:rgb(247, 223, 223);
+        }
+        img{
+            width:100%;
+            height:600px;
+            /* vertical-align: middle; */
+        }
+      
+    </style>
+</head>
+<body>
+    <div class="slides_container">
+        <div class="slides"><img src="assets/fall.jpg" alt="fall"></div>
+        <div class="slides"><img src="assets/spring.jpg" alt="spring"></div>
+        <div class="slides"><img src="assets/summer.jpg" alt="summer"></div>
+        <div class="slides"><img src="assets/winter.jpg" alt="winter"></div>
+        <a class="prev" onclick="changeSlides(-1)" href="">&lt;</a>
+        <a class="next" onclick="changeSlides(1)" href="">&gt;</a>
+    </div>
+    
+
+</body>
+</html>

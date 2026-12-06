@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page - Fashioniesta</title>
+</head>
+<body>
+    <!-- internal CSS -->
+    <style>
+        *,html{
+            margin: 0;
+            box-sizing: border-box;
+        }
+        /* nav settings */
+            .navSettings{
+                background-color: black;
+                color:white;
+            }
+            /* CSS selector */
+            /* we have to get rid of default color settings of anchor tag by providing the color using their element name */
+            .navSettings > a{
+                color:white;
+                text-decoration: none;
+                margin: 20px;
+                font-weight: 800;
+                /* font-family: Arial, Helvetica; */
+                font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial;
+            }
+            /* if you want to uniquely identify or add settings to an element */
+            /* a.dealMenu{
+                color:red;
+            } */
+             
+            /* .navSettings > a:nth-child(5){
+                color:red;
+            } */
+
+            /* selectors */
+            /* body > nav > a:nth-child(5){
+                color:red;
+            } */
+        /* end of nav settings */
+
+        /* header settings */
+                
+                .headerSettings{
+                    height:200px;
+                    background-color: #a9bce8;
+                
+                }
+                .headerSettings > p{
+                    color:blue;
+                }
+                p:nth-child(6){
+                    color:rgb(46, 169, 83);
+                }
+                p.last{
+                    color:pink;
+                }
+                /* site name and info align settings */
+                .alignSettings{
+                    text-align: center;
+                    color: #3a093a;
+                }
+                /* end of align settings */
+        
+        /* end of header settings */
+
+
+
+        /* main element settings */
+                .mainSettings{
+                    height:600px;
+                    background-color: rgb(193, 234, 193);
+                }
+
+              
+        /* end of main settings */
+
+
+        /* footer settings */
+                .footSettings{
+                    height:80px;
+                    background-color: rgb(220, 219, 243);
+                }
+        /* end of footer settings */
+    </style>
+    <!-- This is the site navigation part. Will add Logo and css -->
+    <nav class="navSettings">
+        <!-- nav partition text -->
+        <!-- <p>some p tag text</p> -->
+        <a href="">WOMEN</a>
+        <a href="">MEN</a>
+        <a href="">GIRLS</a>
+        <a href="">BOYS</a>
+        <a class="dealMenu" href="">TODAY'S DEAL</a>
+        
+    </nav>
+
+    <!-- This is the header and site name and info part -->
+    <header id="header" class="nav-bar headerSettings">
+        <!-- <img src="" alt=""> -->
+        <h1 class="siteName alignSettings">Fashioniesta</h1>
+        <h3 class="nameInfo alignSettings">Fair price quality clothing</h3>
+        <p>text1</p>
+        <p>text2</p>
+        <p>text3</p>
+        <p>text4</p>
+        <p class="last">text5</p>
+    </header>
+
+
+
+
+    <main id="main" class="main-div mainSettings">
+        main content of page goes here
+    </main>
+
+    <footer id="footer" class="foot footSettings">
+        Footer coming soon
+    </footer>
+  
+    
+</body>
+</html>

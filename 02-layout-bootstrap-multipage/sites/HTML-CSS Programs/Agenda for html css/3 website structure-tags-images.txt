@@ -1,0 +1,83 @@
+
+---Reminder :
+        Dedicate some time to revise a bit each day...
+        clear doubts on same day  most probably if not atleast next day.
+
+--- VSCode :
+    
+      let's go over your settings again, just to make sure everyone is clear 👍
+
+--- REVIEW :
+
+      👉File/Folder Structure:
+
+        📁FirstWebsite
+          📁assets - for images etc...
+            ➡️headerBg.jpg
+          📁css
+            ➡️site.css
+          📁js
+            ➡️site.js
+
+          index.html
+
+      👉Tags: (structure)
+
+        div - division or box
+        p - paragraph
+        head - site resource section
+        body - the actual content that shows in website!
+        h1 - heading the biggest!(h1-h7 headings)
+        img - images 
+        header - top of the site
+        nav - main site navigation
+        main - main content 
+        footer - copyright etc...
+        a - anchor tags link to res.
+        link! - connects to our css
+
+      👉Attributes:
+
+        class, id, title, href, src, rel
+
+        <p class="red">Hello All</p>
+        <img src="somewhere" />
+
+        these ALWAYS go in the 
+        opening tag of an element!
+        if it's a self closing then
+        it goes in the only tag 😏
+
+      👉CSS: style or appearence
+
+        tag selector (body, header)
+        ruleset:
+          body {
+            width: 100%;
+            height: 300px;
+            background: #00f;
+          }
+        
+        properties
+        terminator;
+        rgb - red green blue
+          #f00 = red
+          #0f0 = green
+          #00f = blue
+          #000 = black
+          #fff = white
+          #ccc = gray
+          *also #ffffff = #fff
+
+--- Website creation :
+
+      Let's create a wesite basic structure 👍
+
+        nav
+        header
+        main
+        footer
+
+        * pexels.com for FREE images!
+
+      wrap-up/questions/homework/review

@@ -1,0 +1,15 @@
+Visual Studio Code (VS Code) is a free, open-source code editor developed by Microsoft. It is widely used by developers for writing and editing code due to its extensive features and flexibility. Here are some key aspects of VS Code:
+
+1. Cross-Platform: VS Code is available on Windows, macOS, and Linux, allowing developers to use it on their preferred operating system.
+
+2. Extensibility: One of the most powerful features of VS Code is its support for extensions. There is a vast marketplace where users can find and install extensions to add new functionality, such as language support, debuggers, linters, themes, and more.
+
+3. IntelliSense: VS Code provides intelligent code completion, syntax highlighting, and code navigation for many programming languages. It helps developers write code more efficiently and with fewer errors.
+
+4. Integrated Terminal: VS Code includes an integrated terminal, allowing developers to run command-line tools and scripts without leaving the editor.
+
+5. Version Control Integration: VS Code has built-in support for Git, one of the most popular version control systems. This makes it easy for developers to manage code changes, commit updates, and collaborate with others.
+
+6. Debugging: VS Code provides powerful debugging tools, including breakpoints, watch variables, and call stacks, which help developers debug their applications directly within the editor.
+
+7. User Interface Customization: Users can customize the look and feel of VS Code to suit their preferences, including themes, icons, and layout configurations.

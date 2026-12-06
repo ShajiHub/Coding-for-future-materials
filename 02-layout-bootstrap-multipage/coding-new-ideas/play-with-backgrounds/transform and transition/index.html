@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #img_tran {
+            margin-top:120px;
+            margin-left:100px;
+            width:400px;
+            height:400px;
+            transition: width 2s, height 2s, transform 8s;
+            transition-timing-function: ease-in;
+            /* transition-delay: 1s; */
+            background-size: cover;
+            background-position-x: -75px;
+            background-image:url("assets/time.jpg");
+            box-shadow: 2px 2px 10px black;
+            border-radius: 5px;
+          
+}
+
+
+#img_tran:hover {
+            transform: rotate(360deg);
+            background-size: cover;
+            /* background-image:url("assets/time.jpg"); */
+}
+    </style>
+</head>
+<body>
+    <div id="img_tran" class="shadow"></div>
+</body>
+</html>
+

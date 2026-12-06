@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        .card-parent{
+            display:flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: center;
+            gap:40px;
+        }
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 300px;
+            height: 400px;
+            background: url('/day8/assets/site-bkg.jpg') no-repeat center/cover;
+            position: relative;
+            color: white;
+            text-align: center;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .card-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.5);
+            width: 100%;
+            position: absolute;
+            bottom: 0;
+        }
+
+        .card h2 {
+            font-size: 22px;
+        }
+
+        .card a {
+            color: #ffcc00;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .card a:hover {
+            text-decoration: underline;
+        }
+
+        .card button {
+            padding: 10px 15px;
+            border: none;
+            background-color: #ff5722;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .card button:hover {
+            background-color: #e64a19;
+        }
+    </style>
+</head>
+<body>
+
+   <div class="card-parent">
+    <div class="card">
+        <div class="card-content">
+            <h2>Kids</h2>
+            <a href="#">Explore</a>
+            <button>Click Here</button>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-content">
+            <h2>Womens</h2>
+            <a href="#">Explore</a>
+            <button>Click Here</button>
+        </div>
+    </div>
+    <div class="card">
+        <div class="card-content">
+            <h2>Mens</h2>
+            <a href="#">Explore</a>
+            <button>Click Here</button>
+        </div>
+    </div>
+   </div>
+
+</body>
+</html>

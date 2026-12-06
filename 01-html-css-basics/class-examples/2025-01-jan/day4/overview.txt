@@ -1,0 +1,45 @@
+model website: https://www.walmart.ca/en
+primary color: navy blue - #023c66
+secondary color: #f1c40f, #717d7e 
+third color: #aeb6bf 
+
+Website Name: 
+Max Supermarket
+fresh frills
+canada Supermarket
+Super daily
+day today
+Maxo Wholesale
+Maxo Supermarket
+
+Finalized: Maxo Wholesale
+
+
+explore color theory:
+https://www.canva.com/learn/100-color-combinations/#primer-color-theory
+
+for hex code:
+https://htmlcolorcodes.com/
+
+https://www.color-hex.com/
+
+Title tag length:
+https://www.conductor.com/academy/title-tag/
+
+Dummy text:
+https://loremipsum.io/
+
+Dummy image or placeholder image:
+https://betterplaceholder.com/
+
+
+To add tranparancy:adding alpha value:
+ background-color:rgba(110, 50, 255,0.1);
+
+what is tr bl and padding and margin
+dummy text and images
+lorem ipsum and placeholder
+element scope: p tag and span tag ex: aligning them to center
+Hex code and rgb color code
+
+how width:100% with margin or padding will affect the width of website

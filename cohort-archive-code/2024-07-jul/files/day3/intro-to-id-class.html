@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>id and class selectors - Internal CSS</title>
+</head>
+<body>
+    <!-- internal CSS -->
+     <style>
+        #title{
+            color:blue;
+        }
+        .sub-title{
+            color:green;
+        }
+       #fruit-list{
+        color:red;
+        background-color: chartreuse;
+       }
+       .listOfFruit{
+        font-size: 40px;
+       }
+     </style>
+    <!-- We are using internal CSS and we will be using ID and Class selector -->
+    <!-- Set Title to blue foreground color  -->
+    <h1 id="title">Introduction to ID, CLASS and Internal CSS</h1>
+
+     <!-- Set subtitle to green foreground color  -->
+    <h3 class="sub-title">What is ID?</h3>
+    <!-- highlight info with yellow color  -->
+    <p id="info-1">ID is a selector for your element. It uniquely identify your element and based on the settings you provide in CSS it will change it's style and so on</p>
+
+     <!-- Set subtitle to green foreground color  -->
+    <h3 class="sub-title">What is Class?</h3>
+      <!-- highlight info with yellow color  -->
+    <p id="info-2">Class is a selector and you can have more than one class for any element</p>
+    
+    <h2 id="fruit-list" class="listOfFruit">Fruit List</h2>
+    <ol>
+        <li id="fruits-1">apple</li>
+        <li id="fruits-2">banana</li>
+        <li id="fruits-3">kiwi</li>
+        <li id="fruits-4">pears</li>
+    </ol>
+   
+</body>
+</html>

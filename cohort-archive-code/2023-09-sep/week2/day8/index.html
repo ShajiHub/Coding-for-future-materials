@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header id="headerId" class="headerSettings">
+        <div class="headNav siteLogo">
+            <span>Maacho</span>
+            <br>
+            <span>Electronics</span>
+        </div>
+        <div class="headNav searchBar">
+            <input class="searchInfo" type="text" placeholder="Search Maacho electronics...">
+            <button class="searchInfo" type="submit">Submit</button>
+        </div>
+        <div class="headNav loginAccount">
+            <a href="https://www.bestbuy.ca/en-ca">Login</a>
+            <a href="">Cart</a>
+        </div>
+        <nav id="navId" class="navSettings">
+            <a href="#mainId">Home</a>
+            <a href="#service">Services</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </header>
+
+    <main id="mainId" class="mainSettings">
+        <div class="section1">
+            <video class="secVideo" id="video" autoplay muted loop>
+                <source src="assets\electronics.mp4" type="video/mp4">
+
+            </video>
+        </div>
+        <div class="section2">
+            <h3> Our Hottest Offers</h3>
+            <div class="offerList">
+                <img class="imgBkg" src="assets/laptop.jpg" alt="laptop">
+                <p>Save upto $300</p>
+                <a href="">Shop now</a>
+            </div>
+            <div class="offerList">
+                <img class="imgBkg" src="assets/iphone.jpg" alt="iphone">
+                <p>Save upto $100</p>
+                <a href="">Shop now</a>
+            </div>
+            <div class="offerList">
+                <img class="imgBkg" src="assets/headphone.jpg" alt="headphone">
+
+                <p>Save upto $200</p>
+                <a href="">Shop now</a>
+            </div>
+            <div class="offerList">
+                <img class="imgBkg" src="assets\kitchenapp.jpg" alt="kitchen appliances">
+                <p>Save upto $250</p>
+                <a href="">Shop now</a>
+            </div>
+        </div>
+        <div id="service" class="section3">
+            <h3 class="titles"> Our Services</h3>
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Mattis pellentesque id nibh tortor id aliquet. Egestas egestas fringilla phasellus faucibus scelerisque eleifend donec pretium vulputate. Id eu nisl nunc mi ipsum faucibus vitae aliquet. Amet est placerat in egestas erat imperdiet sed euismod. Potenti nullam ac tortor vitae purus faucibus ornare. 
+            </p>
+
+            <p>    
+                Imperdiet massa tincidunt nunc pulvinar. Scelerisque eu ultrices vitae auctor eu augue. Velit euismod in pellentesque massa placerat duis. Habitant morbi tristique senectus et netus et malesuada fames. Nibh sit amet commodo nulla facilisi nullam vehicula. Sit amet facilisis magna etiam tempor orci eu. Turpis egestas sed tempus urna. Hac habitasse platea dictumst vestibulum rhoncus est.
+            </p>
+        </div>
+        <div id="contact" class="section4">
+            <h3 class="titles"> Contact Us</h3>
+            <form class="formSettings" action="">
+                <label for="">First name</label><br>
+                <input name="user_fname" type="text" placeholder="Enter your First Name..." required><br>
+                <label for="">Last Name</label><br>
+                <input name="user_lname" name="" type="text" placeholder="Enter your Last Name..."><br>
+                <label  for="">Email</label><br>
+                <input name="user_email" type="email" placeholder="Enter your Email..."><br>
+                <label for="">Sub</label><br>
+                <input name="user_sub" type="text" placeholder="Enter Sub..."><br>
+                <label for="">Message</label><br>
+                <textarea name="user_msg" cols="30" rows="10"></textarea><br>
+                <!-- <button class="subButton" type="submit">Submit</button> -->
+                <!-- <button type="button" class="btn btn-primary">Submit</button> -->
+                <button type="submit" class="btn btn-danger">submit</button>
+                <!-- <input type="button" value="Submit"> -->
+            </form>
+
+        </div>
+    </main>
+
+    <footer id="footId" class="footSettings">
+
+    </footer>
+
+</body>
+</html>

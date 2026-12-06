@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mark sheet</title>
+</head>
+<body>
+    <h1>Mark Sheet</h1>
+    <table border="1" id="ms_table">
+        <!-- heading part of table -->
+        <thead>
+            <tr>
+                <th>S.No</th>
+                <th>Name</th>
+                <th>English</th>
+                <th>French</th>
+                <th>Maths</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <!-- body part of table -->
+         <tbody>
+
+         </tbody>
+
+    </table>
+
+    <script>
+        let student_count = prompt("Enter number of students");
+        let table_content = document.querySelector("#ms_table tbody");
+
+        for(let i = 1; i<=student_count; i++){
+            // adding elements dynamically from javascript
+            // receiving information from user
+            let student_name = prompt("Enter the student name" + i)
+            let english = parseInt(prompt("enter english mark for " + student_name));
+            let french = parseInt(prompt("enter french mark for " + student_name));
+            let maths = parseInt(prompt("enter maths mark for " + student_name));
+            let total_marks = english + french + maths;
+
+            // printing information in table as a row
+            let row = table_content.insertRow();
+            row.insertCell(0).innerHTML = i;
+            row.insertCell(1).innerHTML = student_name;
+            row.insertCell(2).innerHTML = english;
+            row.insertCell(3).innerHTML = french;
+            row.insertCell(4).innerHTML = maths;
+            row.insertCell(5).innerHTML = total_marks;
+
+
+
+        }
+    </script>
+    
+</body>
+</html>

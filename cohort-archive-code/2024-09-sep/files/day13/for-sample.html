@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>For loop sample</h1>
+    <!-- see the results from here instead of console -->
+    <h4>Print numbers in Ascending order</h4>
+    <span id="res_numbers"></span>
+    <script>
+        let user_value = prompt("Enter the number");
+        let result = document.getElementById("res_numbers");
+        for( let i = 0; i<=user_value; i++){ //0,1,2,3,4,5,6
+            console.log(i); //0,1,2,3,4,5
+            result.innerHTML += i + "<br>"; // += is to show all results
+            //<br> is to show every single ouput in new line
+            // alert(i);
+}
+    </script>
+</body>
+</html>

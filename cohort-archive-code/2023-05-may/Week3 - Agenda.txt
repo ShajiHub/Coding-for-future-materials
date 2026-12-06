@@ -1,0 +1,28 @@
+Day 10 & 11:
+     
+•	Career planning and resume building.
+
+Day 12:
+
+•	Adding social media icons
+•	What is bootstrap and font-awesome(Third-party CSS)
+•     Adding bootstrap buttons and fon-awesome icons
+•     Difference between Absolute and Relative
+•     Implementing absolute and relative positions on the website
+
+Day 13: 
+
+•	box-shadow
+•	CDN link for bootstrap and font-awesome(Third-party CSS)
+•	different types of box-shadow
+•	Add Video
+•	Work on Forms
+•	giving the site a professional look
+
+Day 14: 
+
+•	How to create a GitHub account
+•	How to clone using the GitHub desktop
+•	Host the site on GitHub
+•	Introduction to Javascript
+•	Install Node.js

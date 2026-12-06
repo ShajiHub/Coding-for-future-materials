@@ -1,0 +1,22 @@
+margin padding
+what is t r b l - top right bottom left
+
+dummy text and dummy images
+
+lorem ipsum and placeholder
+
+how to add media
+
+escpecially when it comes to storage, copyright and attribute the media
+
+how locally store and get from third party resources
+
+adding media to page 
+
+having individual assets folder for media
+
+element scope: p tag and span tag and for ex: aligning them to the center
+
+universally remove the padding and margin
+
+how hyperlink works ex: wikipedia

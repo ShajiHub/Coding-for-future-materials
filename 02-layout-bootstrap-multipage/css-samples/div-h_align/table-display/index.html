@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: table;
+            top:0;
+            bottom:0;
+            
+        }
+        .col{
+            display: table-cell;
+            vertical-align: middle;
+        }
+        .imgSite{
+            width: 100%;
+        }
+
+        @media only screen and (max-width: 600px) {
+            .container{
+            display: inline;
+
+            
+        }
+        .col{
+            display: inline;
+            
+        }
+        }
+    </style>
+</head>
+<body>
+    <div class="container" >
+        <div class="col">
+            <p>
+                Lorem <a href="https://loremipsum.io/">ipsum</a> dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Odio aenean sed adipiscing diam donec. Cras pulvinar mattis nunc sed blandit libero. Sit amet purus gravida quis. Ac tortor vitae purus faucibus ornare suspendisse sed nisi. 
+            </p><br>
+        </div>
+        
+        <div class="col">
+            <img class="imgSite" src="assets\chair.jpg" alt="" >
+        </div>
+        <div class="col">
+            <img class="imgSite" src="assets\laptop.jpg" alt="" >
+        </div>
+    </div>
+</body>
+</html>

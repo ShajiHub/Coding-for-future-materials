@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   
+    <div class="firstDiv" id="firstDiv">
+       <img id="sunImage" src="assets\sunset.jpg" alt="">
+       <!-- <button class="btn" onclick="document.getElementById('sunImage').src='assets/sunrise.jpg'">Sun Rise</button>
+       <button class="btn" onclick="document.getElementById('sunImage').src='assets/sunset.jpg'">Sun Set</button> -->
+       <button class="btn" onclick="sunrise()" >Sun Rise</button>
+       <button class="btn" onclick="sunset()">Sun Set</button>
+    </div>
+
+    <!-- " 'sasa'  'jhjdh'    "
+    ' "sasa"  "hjghjgjhg" '
+     -->
+   
+</body>
+<script>
+    var sun=document.getElementById('sunImage');
+    // var sset=document.getElementById('sunImage');
+
+    function sunrise(){
+        if(sun.src='assets/sunset.jpg'){
+            rise.src='assets/sunrise.jpg';
+        }
+        
+    }
+    function sunset(){
+        if(sun.src='assets/sunrise.jpg'){
+            rise.src='assets/sunset.jpg';
+        }
+        
+    }
+</script>
+<!-- <script src="js/script.js"></script> -->
+</html>

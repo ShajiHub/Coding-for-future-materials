@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            margin:40px;
+            height: 200px;
+            width: 200px;
+        }
+        /* box-shadow: [h-offset] [v-offset] [blur radius] [optional: spread radius] [color] */
+        .bShadow1{
+           
+            box-shadow: 2px 2px 5px rgb(8, 8, 19);
+            background-color: rgb(151, 42, 165);
+        }
+        .bShadow2{
+         
+            box-shadow: 15px 0 15px rgb(8, 8, 19);
+            background-color: rgb(201, 215, 159);
+        }
+        .bShadow3{
+            
+        
+            box-shadow: -15px 0 15px rgb(8, 8, 19);
+            background-color: rgb(42, 165, 61);
+        }
+        .bShadow4{
+            
+          
+      
+            box-shadow: 0 15px 15px rgb(8, 8, 19);
+            background-color: brown;
+        }
+        .bShadow5{
+            
+          
+            box-shadow: 0 -15px 15px rgb(8, 8, 19);
+            background-color: rgb(188, 126, 126);
+        }
+        /* All sides */
+        .bShadow6{
+            
+           
+            box-shadow: 2px 2px 3px   black, -2px -2px 3px  black;
+            background-color: rgb(170, 145, 224);
+        }
+        /* more than one shadow */
+        .bShadow7{
+            
+           
+            box-shadow: 2px 2px 3px   #af1b1b, -2px -2px 3px  #af1b1b, 6px 6px 6px   #2a1baf, -6px -6px 6px  #2a1baf,10px 10px 6px   #1baf39, -10px -10px 6px  #961baf;
+            /* background-color: rgb(220, 241, 128); */
+            background-image: url("bcar.png");
+            background-position-x: 1200px;
+            background-position-y:center;
+        }
+        .b1{
+            height:600px;
+            width:600px;
+            border:2px solid black;
+            background-image: url("bcar.png");
+            /* background-position-x: center;
+            background-position-y:center; */
+            
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box bShadow1"></div>
+    <div class="box bShadow2"></div>
+    <div class="box bShadow3"></div>
+    <div class="box bShadow4"></div>
+    <div class="box bShadow5"></div>
+    <div class="box bShadow6"></div>
+    <div class="box bShadow7"></div>
+    <div class="b1">
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,26 @@
+// import readline module
+const readline = require("readline");
+
+// create interface for input and output
+const readlineInterface = readline.createInterface({
+  input: process.stdin,
+  output: process.stdout,
+});
+
+// initialize user input with empty string
+let userInput = "";
+
+// create question
+readlineInterface.question("What is your name\n", function (userAnswer) {
+  userInput = userAnswer;
+
+  console.log("Your name is " + userInput);
+
+  // close input stream
+  readlineInterface.close();
+});
+
+
+
+
+https://www.educative.io/answers/how-to-get-user-input-from-command-line-with-javascript

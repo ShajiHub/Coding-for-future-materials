@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- internal CSS <style></style> -->
+     <style>
+        /* Id is the most dominent one compared to class */
+        #info-1{
+            color:red;
+        }
+        .info{
+            color:blue;
+        }
+        .paragraph-info-1{
+            font-size: 30px;
+        }
+        .paragraph-info-2{
+            font-size: 50px;
+        }
+        .paragraph-info-3{
+            font-size: 60px;
+        }
+        .paragraph-info-4{
+            font-size: 80px;
+        }
+        /* This is not recommended */
+        p{
+            background-color: yellow ;
+        }
+     </style>
+    <!-- an element can have only one id and it can have more than one class -->
+     <!-- inline style is dominent when you compare to id and class -->
+    <p id="info-1" class="info paragraph-info-1" style="color:green;">some text-1</p>
+    <p id="info-2" class="info paragraph-info-2">some text</p>
+    <p id="info-3" class="info paragraph-info-3">some text</p>
+    <p id="info-4" class="info paragraph-info-4" style="background-color: red;">some text</p>
+</body>
+</html>

@@ -1,0 +1,36 @@
+model website: https://www.walmart.ca/en
+primary color: navy blue - #023c66
+secondary color: #f1c40f, #717d7e 
+third color: #aeb6bf 
+
+Finalized website name: Maxo Wholesale
+
+remove background: https://www.remove.bg/
+
+for png:
+freepick or pngtree
+
+for images and videos:
+pexels
+
+how to add media inside website
+creating it's own folder to have media files ex:assets
+
+focus on: copyright pictures and media
+free to use
+with and without attribute media
+personal or professional use
+
+difference between jpg and png ex: vector images for image quality
+
+image height and width.
+one way(height or width) it has to be auto to avoid skewing image
+or else if fixed width and height then go with object-fit:auto
+
+choose media based on your website concept
+also high quality image
+maintain brand
+
+
+
+

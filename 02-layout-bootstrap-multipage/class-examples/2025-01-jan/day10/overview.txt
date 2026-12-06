@@ -1,0 +1,14 @@
+model website: https://www.walmart.ca/en
+primary color: navy blue - #023c66
+secondary color: #f1c40f, #717d7e 
+third color: #aeb6bf 
+
+Finalized website name: Maxo Wholesale
+
+
+to know about svg injection:
+https://rietta.com/blog/svg-xss-injection-attacks/
+
+To explore svg path:
+https://www.w3schools.com/graphics/svg_path.asp
+

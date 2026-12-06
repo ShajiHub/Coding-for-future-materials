@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+    font-family: sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    min-height: 100vh;
+}
+  
+.columns {
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+}
+    
+header,  nav,  main,  aside,  footer {
+    padding: 12px;
+    text-align: center;
+}
+  
+header {
+    background-color: rgb(71, 108, 255);
+    height: 60px;
+}
+  
+nav {
+    background-color: rgb(157, 173, 253);
+    flex-shrink: 0;
+    width: 150px;
+}
+  
+main {
+    background-color: rgb(215, 223, 245);
+    flex-grow: 1;
+}
+  
+aside {
+    background-color:rgb(157, 173, 253);
+    flex-shrink: 0;
+    width: 150px;
+}
+  
+footer {
+    background-color: slategray;
+    height: 100px;
+  }
+  

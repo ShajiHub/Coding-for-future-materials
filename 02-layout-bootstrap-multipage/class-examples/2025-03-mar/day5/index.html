@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        *,html{
+            margin: 0;
+            box-sizing: border-box;
+
+        }
+        body{
+            font-family:  Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, Cochin, Georgia;
+        }
+        /* header settings */
+        main{
+            background-color: yellow;
+        }
+        .header-container{
+            background-color: #359ad7;
+            padding: 10px;
+        }
+        .header-container > a{
+            margin-left: 15px;
+            font-size: 20px;
+           
+        }
+        .site-logo{
+            height:80px;
+            width:120px;
+        }
+        .main-child-container{
+            /* height:400px; */
+            background-color: #e8e3e3;
+            /* padding:20px; */
+            text-align: center;
+             /* changing background color */
+
+        }
+        .main-child-container:nth-child(even){
+            background-color:  #359ad7;
+        }
+
+        .main-child1 > .site-info{
+            padding:20px;
+        }
+
+        .site-bkg{
+            width: 100%;
+        }
+        .service-img{
+            width: 60%;
+        }
+       
+    </style>
+    <header id="header" class="header-container">
+        <a href=""><img class="site-logo" src="assets\site-logo2.png" alt=""></a>
+        <a href="">Home</a>
+        <a href="">Services</a>
+        <a href="">About</a>
+        <a href="">Contact Us</a>
+    </header>
+    <main>
+        <div id="home" class="main-child-container main-child1">
+            <!-- <h2 class="div-title">Welcome to coders garments website</h2> -->
+             <video class="site-bkg" autoplay loop muted>
+                <source src="assets\site-bkg.mp4" type="video/mp4">
+             </video>
+          
+        </div>
+        <div id="services" class="main-child-container main-child2">
+            <h2 class="div-title">Services</h2>
+            
+            <p class="site-info">
+                Lorem ipsum odor amet, consectetuer adipiscing elit. Nibh etiam bibendum cubilia venenatis nam porta lobortis. Enim vulputate eros leo imperdiet at. Torquent tempor dolor, sed senectus habitant libero. Facilisis praesent torquent platea morbi; aliquet morbi massa nec. Posuere in id egestas senectus tempus mi dictumst malesuada! Ullamcorper habitant sociosqu sollicitudin, a neque ligula.
+                <br><br>
+
+                Quisque nascetur blandit pharetra eu velit accumsan sagittis risus. Natoque gravida scelerisque ut gravida quam. Blandit lobortis litora ultricies ornare vitae ultrices magnis. Ultricies sollicitudin suscipit inceptos eros maecenas tellus; dictum iaculis felis. Commodo ullamcorper purus tempus magnis praesent et habitant bibendum. Aptent venenatis eleifend cras blandit neque dis iaculis vestibulum. Egestas imperdiet nibh ex; consequat pulvinar vestibulum? Rutrum phasellus vehicula torquent elit curae vehicula. Sollicitudin nec cubilia taciti lacinia lacinia ultricies natoque.
+            </p>
+            <img class="service-img" src="assets\site-banner.jpg" alt="placeholder image" >
+            <img class="service-img" src="assets\site-banner.jpg" alt="placeholder image" >
+            <!-- <img src="https://fakeimg.pl/100x300" alt="placeholder image" > -->
+            
+        </div>
+        <div id="about" class="main-child-container main-child3">
+            <h2 class="div-title">About</h2></div>
+        <div id="contact" class="main-child-container main-child4">
+            <h2 class="div-title">Contact</h2>
+        </div>
+    </main>
+    <footer id="foot" class="footer-container">footer</footer>
+    <a href='https://pngtree.com/freepng/vector-fashion-shutter-with-lens-camera-shutter-and-hanger-clothes-logo-icon-emblem-app-icon-label-symbols-and-etc-it-s-good-simple-design-fashion-for-photography-photo-studio-photographer_3771726.html'>png image from pngtree.com/</a>
+    <a href="https://www.freepik.com/free-vector/hand-drawn-clothing-store-logo-design_29070694.htm#fromView=search&page=1&position=31&uuid=0005be6d-3799-4eb1-87ad-b73f0038a88d&query=clothing+logo+png">Image by freepik</a>
+</body>
+</html>

@@ -1,0 +1,266 @@
+/* external css */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sixtyfour&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ojuju:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Protest+Revolution&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap');
+*,html{
+    margin:0;
+    box-sizing: border-box;
+}
+/* global variables */
+:root{
+    --global-font-family:"Roboto",Verdana;
+    --global-font-size:18px;
+}
+body{
+    font-family: var(--global-font-family);
+    font-size: var(--global-font-size);
+}
+
+/* nav settings beginning */
+.navSettings{
+    background-color: #ffeb63;
+    height:28px;
+}
+.navSettings > a{
+    font-size: 18px;
+    padding: 7px; /*tb rl*/
+    color:#000000;
+    text-decoration: none;
+    margin-right:30px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+ }
+.navSettings >a:hover{
+    background-color: #2b2b1d;
+    color:#ffeb63;
+}
+/* .navSettings>a:first-child{
+    background-color: #2b2b1d;
+    color:#e9e96d;
+} */
+/* .navSettings > a:active{
+    background-color: #9d320b;
+} */
+
+/* end of nav settings */
+
+/* start of main settings */
+.mainSettings{
+    /* background-color: #9d320b; */
+}
+/* .dSettings{
+    text-align: center;
+} */
+.divTitle{
+    position: relative;
+    font-size: 40px;
+    letter-spacing: 10px;
+    /* color:#296eee; */
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+   
+}
+.talign{
+    text-align:center;
+}
+
+
+    /* start of home settings */
+     
+        .homeSet{
+            position: relative;
+        }
+        .siteTitle{
+            position: absolute;
+            top:10px;
+            color:#ffeb63;
+
+            text-shadow: 3px 3px 8px #0f0b0b,5px 5px 8px #eee4e4;
+            left:0;
+            right:0;
+            /* margin: 0 auto; */
+            font-family: "Protest Revolution", sans-serif;
+            font-weight: 400;
+            letter-spacing: 10px;
+            font-size:100px;
+           
+            z-index:10;
+        }
+        .titleInfo{
+            position: absolute;
+            top:120px;
+            left:0;
+            right:0;
+            
+            color:#ffffff;
+            text-shadow: 4px 4px 3px #141413,2px 2px 2px #ffffff;
+            font-size: 40px;
+            font-family: "Architects Daughter", cursive;
+            font-weight: 400;
+        
+            z-index:10;
+        }
+        .home_bg{
+            position: relative;
+            height: auto;
+            width: 100%;
+            /* opacity: 0.8; */
+  
+        }
+        .crtInfo{
+            color:white;
+           
+        }
+
+    /* end of home settings */
+
+    /* start of service settings */
+  
+    #ser1{
+        color:green;
+    }
+        .serviceSet{
+         
+            padding:50px;
+       
+        }
+   
+        .serviceInfo{
+            padding: 30px;
+            text-align: left;
+            font-size: 16px;
+            
+        }
+      
+    /* end of service settings */
+       
+
+    /* start of aboutsettings */
+        .aboutSet{
+            position: relative;
+            padding:50px;
+            
+        }
+        .aboutContainer{
+            display: table;
+            padding: 50px 0 ;
+            margin: 0 auto;
+        }
+
+        .aboutDiv{
+            display: table-cell;
+            vertical-align: middle;
+            
+        }
+        .aboutDiv1{
+            width:30%;
+            background-color: #ffeb63;
+        }
+
+        .aboutDiv1 > ul{
+            list-style: none;
+            text-align: justify;
+        }
+
+        .aboutDiv1 > ul > li {
+            margin: 12px;
+            border-bottom: solid;
+        }
+
+        /* .aboutDiv1 > ul > li:nth-child(odd) {
+            color:red;
+
+        }
+        
+        .aboutDiv1 > ul > li:nth-child(even) {
+            color:rgb(68, 0, 255);
+
+        } */
+
+        .aboutDiv1 > ul > li:nth-child(1) {
+            color:red;
+
+        }
+        
+        .aboutDiv1 > ul > li:nth-child(2) {
+            color:rgb(68, 0, 255);
+
+        }
+        .aboutDiv1 > ul > li:nth-child(3) {
+            color:rgb(0, 255, 64);
+
+        }
+        
+        .aboutDiv1 > ul > li:nth-child(4) {
+            color:rgb(0, 221, 255);
+
+        }
+        .aboutDiv1 > ul > li:nth-child(5) {
+            color:rgb(242, 0, 255);
+
+        }
+
+        /* add bootsrap icons */
+        .aboutDiv1 > ul > li::before{
+            content:'\F271';
+            font-family: "Bootstrap-icons";
+        }
+
+        .aboutDiv2{
+            width:70%;
+        }
+
+        .aboutDiv2 > img{
+            width: auto;
+            height:500px;
+        }
+
+        .aTitle,.aInfo{
+            text-align: left;
+        }
+      
+    /* end of about settings */
+
+
+    /* start of contact settings */
+        .contactSet{
+            /* height:500px; */
+            /* background-color: #80a7f0; */
+            
+        }
+        .contactForm{
+            background-color: #e9d268;
+            padding: 50px;
+        }
+
+        .contactForm >input{
+            width: 65%;
+            margin: 10px;
+            padding: 2px;
+        }
+        .contactForm >textarea{
+            width: 65%;
+            margin: 10px;
+            padding: 2px;
+        }
+
+
+
+    /* end of contact settings */
+
+    /* end of main settings */
+.footSettings{
+    /* height: 80px; */
+    text-align: center;
+    background-color: #f6f3f3;
+    font-size: 20px;
+}

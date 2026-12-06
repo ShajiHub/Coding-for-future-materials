@@ -1,0 +1,18 @@
+model website: https://www.walmart.ca/en
+primary color: navy blue - #023c66
+secondary color: #f1c40f, #717d7e 
+third color: #aeb6bf 
+
+
+Finalized website name: Maxo Wholesale
+
+
+address to pickup laptop:
+
+Youth Hub, East York Town Centre 45 Overlea Blvd, Toronto, ON M4H 1C3 (Please use mall Entrance 6)
+
+display items using flex and grid
+
+added menu using flex
+
+please work on practice programs

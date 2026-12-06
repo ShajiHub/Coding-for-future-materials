@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Layout</title>
+    <style>
+         /* Grid Container: The .container class has a grid layout with 3 columns.
+           Equal Width Columns: Each of the 3 columns will take up an equal part of the container's width.
+           Responsive: As the container resizes, the columns will adjust their width while remaining equal.
+        */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+            gap: 10px; /* space between grid items*/
+            background-color: lightgray;
+            padding: 10px;
+        }
+        .grid-item {
+            background-color: teal; /* background color for item*/
+            color: white; /* foreground color for item*/
+            text-align: center; /* center text*/
+            padding: 20px; /* padding inside element*/
+        }
+
+       
+    </style>
+</head>
+<body>
+    <div class="grid-container">
+        <div class="grid-item">Box 1</div>
+        <div class="grid-item">Box 2</div>
+        <div class="grid-item">Box 3</div>
+        <div class="grid-item">Box 4</div>
+        <div class="grid-item">Box 5</div>
+        <div class="grid-item">Box 6</div>
+    </div>
+</body>
+</html>
+
+<!-- 
+The CSS property grid-template-columns: repeat(3, 1fr); is used in the context of CSS Grid Layout to define the structure of columns in a grid container. Here’s a breakdown of what this means:
+
+1. Grid Layout
+CSS Grid is a powerful layout system that allows you to create complex web layouts using a grid-based approach. You define rows and columns, and then place items within those rows and columns.
+
+2. grid-template-columns Property
+The grid-template-columns property specifies the size of the columns in a grid container. You can define how many columns there will be and how wide each column should be.
+3. The repeat() Function
+The repeat() function is a convenient way to define multiple columns (or rows) with the same size without having to write each one out individually. It takes two arguments:
+The first argument is the number of times you want to repeat the column definition.
+The second argument is the size of each column.
+4. 1fr Unit
+1fr stands for "1 fraction unit." In the context of grid layout, it means that the available space in the grid will be divided into equal parts.
+So, if you have three columns, each column will take up one fraction of the available space, meaning they will all be of equal width.
+-->

@@ -1,0 +1,7 @@
+Make triangles using
+
+borders:
+https://dev.to/dailydevtips1/css-shapes-triangles-54ij
+
+clip-path:
+https://dev.to/alvaromontoro/drawing-a-triangle-with-css-5g31

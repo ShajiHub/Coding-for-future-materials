@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="getNum">Enter your day</label>
+    <input type="text" id="getNum" placeholder="Enter values between 1 to 7..."><br>
+    <span id="dayInfo"></span><br><br>
+    <button type="button" onclick="dayFinder()">Get Day</button>
+</body>
+<script>
+    // user defined functions
+    function dayFinder(){
+        let dayNumber = document.getElementById("getNum").value;
+        let dayResult = document.getElementById("dayInfo");
+
+        switch(parseInt(dayNumber)){
+            case 1:
+                // console.log("Today is Monday");
+                dayResult.innerHTML = "Today is Monday";
+                dayResult.style.backgroundColor="yellow";
+                dayResult.style.fontSize="25px";
+
+                break;    
+            case 2:
+                // console.log("Today is Tuesday");
+                dayResult.innerHTML = "Today is Tuesday";
+                break;
+            case 3:
+                // console.log("Today is Wednesday");
+                dayResult.innerHTML = "Today is Wednesday";
+                break;
+            case 4:
+                // console.log("Today is Thursday");
+                dayResult.innerHTML = "Today is Thursday";
+                break;
+            case 5:
+                // console.log("Today is Friday");
+                dayResult.innerHTML = "Today is Friday";
+                break;
+            case 6:
+                // console.log("Today is Saturday");
+                dayResult.innerHTML = "Today is Saturday";
+                break;
+            case 7:
+                // console.log("Today is Sunday");
+                dayResult.innerHTML = "Today is Sunday";
+                break;
+            default:
+                // console.log("Please type between 1 to 7");
+                dayResult.innerHTML = "Please type between 1 to 7";
+                break;
+        }
+
+    }
+</script>
+</html>

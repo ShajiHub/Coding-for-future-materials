@@ -1,0 +1,59 @@
+<!DOCTYPE html> 
+<html> 
+<body> 
+ 
+  <audio id="aud1" autoplay loop unmuted controls>
+    <source src="rlx.mp3" type="audio/mpeg">
+  </audio>
+<!-- credits: copy Evening Improvisation (with Ethera) by Spheriá | https://soundcloud.com/spheriamusic
+Music promoted by https://www.chosic.com/free-music/all/
+Creative Commons CC BY-SA 3.0
+https://creativecommons.org/licenses/by-sa/3.0/-->
+<div style="text-align:center"> 
+  <button onclick="playPause()">Play/Pause</button> 
+  <button onclick="makeBig()">Big</button>
+  <button onclick="makeSmall()">Small</button>
+  <button onclick="makeNormal()">Normal</button>
+</div> 
+
+<div><video id="vid1" width="320" height="240" src="waves.mp4" type="video/mp4" autoplay muted controls>
+Your browser does not support the video tag.
+</video></div>
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/-XywMu3op9I?v=-XywMu3op9I &rel=0&autoplay=1&mute=1&controls=1&nobranding=1&showinfo=0&loop=0" allowfullscreen ></iframe>
+
+<script> 
+var firstVid = document.getElementById("vid1"); 
+
+function playPause() { 
+  if (firstVid.paused) 
+    firstVid.play(); 
+  else 
+    firstVid.pause(); 
+} 
+
+function makeBig() { 
+    firstVid.width = 620; 
+} 
+
+function makeSmall() { 
+    firstVid.width = 300; 
+} 
+
+function makeNormal() { 
+    firstVid.width = 400; 
+} 
+</script> 
+
+<p>Video courtesy of <a href="https://www.pexels.com/" target="_blank">Pexels</a>.</p>
+
+</body> 
+<script>
+  
+  var aud1 = document.getElementById('aud1');
+  
+      aud1.muted = false;
+      aud1.autoplay=false;
+      </script>
+</html>
+

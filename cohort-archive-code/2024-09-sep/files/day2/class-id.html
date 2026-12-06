@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CLASS AND ID DEMO</title>
+</head>
+<body>
+    <!-- internal css -->
+    <style>
+        /* calling by element name */
+        /* element selector */
+        h2{
+            /* properties of h2 */
+            color:blue;
+        }
+        /* calling by id name preceeded with # */
+        /* id selector */
+        #title2{
+            /* properties for title2*/
+            color:green;
+
+        }
+        /* class selector */
+        .t1{
+            background-color: blue;
+        }
+        /* calling by class name preceeded by . */
+        .tSettings{
+            color:rgb(220, 20, 183);
+        }
+       
+    </style>
+    <!-- inline css -->
+     <!-- inline is dominent -->
+    <h2 style="color:red; background-color: yellow;">Title 1</h2>
+    <!-- id is unique and you can have only one id for any element. More than one id is not allowed and will not work as well -->
+     <!-- for class names more than one name is allowed. you can do styling using any class name -->
+    <h2 id="title2" class="t1 tSettings">Title 2</h2>
+    <h2 id="title3" class="t2 tSettings">Title 3</h2>
+    <h2 id="title4" class="t3 tSettings">Title 4</h2>
+
+    <!-- dominent order goeas as follows
+    inline css
+    id
+    class
+    element name 
+    -->
+
+  </body>
+</html>

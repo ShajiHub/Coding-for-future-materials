@@ -1,0 +1,91 @@
+
+/* universal settings */
+*,html{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* header settings */
+header{
+    position: relative;
+    text-align: center;
+}
+
+.site-logo{
+    height:120px;
+    width: 120px;
+}
+
+/* end of header settings */
+.main-settings{
+    position: relative;
+    width:100%;
+    /* height:500px; */
+    background-color: #3cd84e;
+    /* overflow: scroll; */
+}
+
+header, .foot-settings{
+    background-color: #023c66;
+}
+
+.home-container{
+    position: relative;
+    background-color: #f1c40f;
+    padding: 3rem;
+    
+}
+.about-container{
+    position: relative;
+    background-color:  #717d7e ;
+    text-align: center;
+}
+
+.about-img{
+    position: relative;
+    width:100%;
+    height:300px;
+    object-fit: cover;
+    background-size: cover;
+}
+
+.about-title{
+    position: absolute;
+    top:20px;
+    left:50px;
+    background-color: rgba(242, 245, 224, 0.8);
+    font-family:Cambria, Cochin, Georgia, serif;
+    font-size: 50px;
+    
+    /* z-index: 50; */
+}
+
+.about-title-info{
+    position: absolute;
+    top:100px;
+    left:50px;
+    background-color: rgba(242, 245, 224, 0.8);
+    font-family:Cambria, Cochin, Georgia, serif;
+    font-size: 30px;
+}
+
+.service-container{
+    position: relative;
+    background-color: #f1c40f;
+    height:300px;
+}
+
+/* contact settings */
+.contact-container{
+    position: relative;
+    background-color:  #717d7e ;
+    height:1200px;
+}
+/* end of contact settings */
+
+/* footer settings */
+.foot-settings{
+    position: relative;
+    width:100%;
+    height:100px;
+}

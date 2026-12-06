@@ -1,0 +1,38 @@
+for bootstrap examples
+
+https://www.w3schools.com/bootstrap5/bootstrap_carousel.php
+
+for symbols and emojis
+
+https://www.w3schools.com/html/html_entities.asp
+
+For icons
+https://icons.getbootstrap.com/
+https://fontawesome.com/icons
+
+For icon CDN
+https://www.bootstrapcdn.com/bootstrapicons/
+
+find fontawesome cdn from examples
+
+https://www.w3schools.com/icons/fontawesome_icons_webapp.asp
+
+to explore svg,png
+
+https://freeicons.io/icon-list/nature-and-outdoors-53977
+
+use the email with caution to download icons
+
+
+How to add date from Date method
+
+how to add footer and icons from third party resources
+
+bootstrap
+fontawesome
+
+difference between JPG,PNG,SVG
+
+
+
+

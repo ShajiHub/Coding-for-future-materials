@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .box{
+            height:200px;
+            width:200px;
+            border: 2px solid black;
+            
+        }
+        /* top/bottom/left/right will go with postion settings - combo */
+        /* relative will stay in it's place */
+        /* you can move it using t r b l but with in it's place or area ypou cannot expand it to entire webpage */
+        .box1{
+            position:relative;
+            top:40px;
+            background-color: #ef9797; 
+        }
+        /* absolute works as parent */
+        .box2{
+            position:relative;
+            top:10px;
+            left:100px;
+            background-color: #9be7c1;
+        }
+        .box3{
+            position:relative;
+            left:75%;
+            background-color: #a698e7;
+        }
+        .box4{
+            position:relative;
+            left:400px;
+            background-color: #e1e4ac;
+        }
+    </style>
+    <div class="box box1">box 1</div>
+    <div class="box box2">box 2</div>
+    <div class="box box3">box 3</div>
+    <div class="box box4">box 4</div>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       .mainDiv{
+        height:600px;
+        width:600px;
+        background-color: #cda0f6;
+        border: 2px solid black;
+        border-radius: 5px;
+
+       }
+       .borderStyles{
+        padding:15px;
+        margin:25px;
+        height:500px;
+        width:500px;
+        background-color: #a5ebbd;
+        /* inline image border */
+        /* try these by uncommenting them */
+       /* border-image: linear-gradient(to top, red, black, yellow, purple, yellow)1; */
+        border-image: linear-gradient(to bottom, red, black, yellow, purple, yellow)1;
+        /* border-inline-start:10px solid; */
+        /* border-inline-end:10px solid; */
+        border-inline:10px solid;
+   }
+    </style>
+</head>
+<body>
+    <div class="mainDiv">
+        <div class="borderStyles">Borders</div>
+    </div>
+</body>
+</html>

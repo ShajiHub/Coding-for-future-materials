@@ -1,0 +1,5 @@
+Summarized in a few words:
+  ~ Relative: Used to position the element based on the webpage's sides. (top,bottom, left, right). So when you use top: 50px; for example, you position the element 50px from the top of the whole website.
+  ~ Absolute: Used to position the element based on the sides of the PARENT element. So by doing top: 50px; with this one, you are positioning the element 50px from the top of the parent element.
+
+https://blog.pragmatists.com/css-position-by-example-48e78f787b60

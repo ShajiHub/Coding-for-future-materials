@@ -1,0 +1,28 @@
+our website theme:
+theme: travel agency
+Name: Ways travel
+color theme: 
+    primary color: green 
+    secondary color: dark-green
+    color: gray
+
+lime green: #32CD32
+Pistachio: #93C572
+Nyanza: #ECFFDC
+
+for color codes:
+https://htmlcolorcodes.com/colors/shades-of-green/
+
+
+added nav items a background color
+and added hover effect to individual items
+based on you properties make sure where you add the hover effect
+adding some dummy placeholder also add some icon
+
+How to add placeholder image/ dummy image
+https://betterplaceholder.com/
+
+how to use free image vs copyright image by adding attribute fro free vs paid one
+
+website that provides images with attribute:
+https://lovepik.com/images/png-color-clipart.html

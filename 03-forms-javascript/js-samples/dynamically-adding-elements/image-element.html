@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Image Addition</title>
+</head>
+<body>
+    <h1>Dynamic Image Addition</h1>
+
+    <label for="imageUrl">Image URL:</label>
+    <input type="text" id="imageUrl" placeholder="Enter image URL">
+
+    <label for="altText">Alt Text:</label>
+    <input type="text" id="altText" placeholder="Enter alt text">
+
+    <button id="addImageBtn">Add Image</button>
+
+    <!-- Container to hold the dynamically added images -->
+    <div id="imageContainer"></div>
+
+    <script>
+        document.getElementById('addImageBtn').addEventListener('click', function() {
+            // Get the image URL and alt text from the inputs
+            let imageUrl = document.getElementById('imageUrl').value;
+            let altText = document.getElementById('altText').value;
+
+            // Create a new img element
+            let newImage = document.createElement('img');
+
+            // Set the image's source and alt attributes
+            newImage.src = imageUrl;
+            newImage.alt = altText;
+            newImage.style.width = "300px"; // Set image width (optional styling)
+
+            // Append the image to the container div
+            document.getElementById('imageContainer').appendChild(newImage);
+        });
+    </script>
+</body>
+</html>
+
+<!-- How it works:
+The user inputs the image URL and optional alt text.
+Clicking "Add Image" will create and display the image on the page with the provided URL.
+You can dynamically add multiple images, each with different sources and alt texts.
+
+The example allows dynamically adding image elements by providing URLs. -->

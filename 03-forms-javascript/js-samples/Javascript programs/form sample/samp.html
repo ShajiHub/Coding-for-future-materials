@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>JavaScript form validation - checking all letters and numbers</title>
+<link rel='stylesheet' href='form-style.css' type='text/css' />
+<style>
+
+
+
+input {
+font-size: 20px;
+}
+input:focus{
+background-color: #e7e7e1;
+}
+
+.hint {
+color: #FF0000;
+font-size: 8pt;
+}
+
+
+
+
+</style>
+
+<script>
+function alphanumeric(client_num)
+{ 
+var letters = /^[0-9a-zA-Z]+$/;
+
+// var cno_val = /^[a-zA-Z]+$/;
+// var cno_val = /^[0-9a-zA-Z]+$/;
+// var c_number = document.signinForm.client_no;
+
+if(client_num.value.match(letters))
+{
+alert('Your are our client');
+document.form1.text1.focus();
+return true;
+}
+else
+{
+alert('Please input alphanumeric characters only');
+return false;
+}
+}
+
+</script>
+</head>
+<body onload='document.clientForm.client_no.focus()'>
+
+<h2>Enter your Client number</h2>
+<form name="clientForm" action="#">
+<input type='text' name='client_no'/><br>
+<span class="hint">*Enter numbers and alphabets only.</span><br><br><br>
+<!-- <input type="submit" name="submit" value="Submit" onclick="alphanumeric(document.clientForm.text1)" /> -->
+<!-- <button type="submit" name="submit" onclick="alphanumeric()" >Submit</button> -->
+<button type="submit" name="submit" onclick="alphanumeric(document.clientForm.client_no)" >Submit</button>
+
+</form>
+
+
+</body>
+</html>

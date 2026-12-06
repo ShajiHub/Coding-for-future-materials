@@ -1,0 +1,82 @@
+
+{% extends base_template|default:"layout.html" %}
+
+{% block content %}
+
+
+<main id="main" class="mainSettings">
+
+    <div id="home" class="dSettings homeSet talign">
+      <span class="siteTitle">Wheels</span>
+      <p class="titleInfo">Rental Service</p>
+      <!-- <img class="home_bg" src="assets\siteBg.jpg" alt="Site background"> -->
+      {% load static %}
+      <img class="home_bg" src="{% static 'assets/blcar.jpg' %}" alt="Site background">
+
+      <!-- <a class="crtInfo" href="https://lovepik.com/images/png-car.html">Car Png vectors by Lovepik.com</a> -->
+    </div>
+
+    <div id="service" class="dSettings serviceSet talign">
+        <b class="divTitle">Service</b>
+        <p class="serviceInfo"><a href="https://loremipsum.io/">Lorem ipsum</a> dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Laoreet non curabitur gravida arcu ac. Amet porttitor eget dolor morbi. Vulputate dignissim suspendisse in est ante. Sapien nec sagittis aliquam malesuada bibendum arcu vitae elementum. Est velit egestas dui id ornare arcu odio ut. Sagittis id consectetur purus ut faucibus pulvinar elementum. Accumsan sit amet nulla facilisi morbi tempus iaculis urna. Egestas integer eget aliquet nibh praesent tristique magna sit amet. Et odio pellentesque diam volutpat commodo sed egestas egestas. Accumsan in nisl nisi scelerisque eu ultrices vitae. Sed velit dignissim sodales ut eu. Arcu risus quis varius quam quisque id diam vel quam. Etiam sit amet nisl purus. Ultricies mi quis hendrerit dolor. In est ante in nibh mauris cursus. Volutpat lacus laoreet non curabitur. Purus in mollis nunc sed. Nunc eget lorem dolor sed viverra ipsum. Nec dui nunc mattis enim.
+
+        </p>
+        <p class="serviceInfo">
+        Dolor morbi non arcu risus quis. Tortor aliquam nulla facilisi cras fermentum odio eu. Elementum sagittis vitae et leo duis ut diam. Potenti nullam ac tortor vitae purus faucibus ornare suspendisse. Fusce id velit ut tortor. Justo eget magna fermentum iaculis eu non diam. Ipsum faucibus vitae aliquet nec ullamcorper. Semper risus in hendrerit gravida rutrum quisque non. Enim ut tellus elementum sagittis vitae et leo duis. Amet venenatis urna cursus eget nunc scelerisque viverra mauris. Tempor orci dapibus ultrices in. Porttitor leo a diam sollicitudin tempor id eu nisl nunc. Mauris rhoncus aenean vel elit scelerisque mauris pellentesque.
+        </p>
+    </div>
+    <div id="rent" class="dSettings rentSet talign ">
+      <b class="divTitle">Rent</b>
+          <div class="parentContainer">
+              <div class="childContainer cont1">
+                <img class="rImg" src="{% static 'assets/pickuptruck.jpeg' %}" alt="pickup truck">
+                <span class="rName">Pickup Truck</span>
+                <button type="button" class="btn btn-primary rButton">Rent</button>
+              </div>
+              <div class="childContainer cont2">
+                <img class="rImg" src="{% static 'assets/rv.jpeg' %}" alt="RV">
+                <span class="rName">RV & Trailers</span>
+                <button type="button" class="btn btn-primary rButton">Rent</button>
+              </div>
+              <div class="childContainer cont3">
+                <img class="rImg" src="{% static 'assets/suv.jpg' %}" alt="SUV">
+                <span class="rName">SUV & MUV</span>
+                <button type="button" class="btn btn-primary rButton">Rent</button>
+              </div>
+        </div>
+    </div>
+
+    <div id="about" class="dSettings aboutSet talign">
+        <b class="divTitle">About</b>
+        <h1 class="aTitle">Who we are</h1>
+        <p class="aInfo">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+        <div class="aboutContainer">
+            <div class="aboutDiv aboutDiv1">
+                <ul>Lorem ipsum dolor
+                    <li>&nbsp;Lorem ipsum dolor sit amet</li> 
+                    <li>&nbsp;Lorem ipsum dolor sit amet</li>
+                    <li>&nbsp;Lorem ipsum dolor sit amet</li>
+                    <li>&nbsp;Lorem ipsum dolor sit amet</li>
+                    <li>&nbsp;Lorem ipsum dolor sit amet</li>
+                    <li>&nbsp;Lorem ipsum dolor sit amet</li>
+                </ul>
+            </div>
+            <div class="aboutDiv aboutDiv2">
+                <img src="{% static 'assets\db.jpg' %}" alt="contact img">
+            </div>
+        </div>
+    </div>
+
+    <div id="contact" class="dSettings contactSet talign">
+        <b class="divTitle">Contact Us</b>
+        <form class="contactForm" action="" method="POST">
+        <p style="color:green;">{{ Message }}</p>
+        {%csrf_token%}
+        {{ contactForm }}
+        <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </div>
+  
+</main>
+
+{% endblock %}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive website</title>
+</head>
+<body>
+    <style>
+        .box1{
+            height:400px;
+            width:50%;
+            background-color: red;
+            font-size: 80px;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-weight: 800;
+            color:yellow;
+            display:block;
+        }
+        .box2{
+            height: 800px;
+            width:70%;
+            background-color: rgb(27, 189, 59);
+            font-size: 40px;
+        }
+    /* laptop view */
+        @media only screen and (max-width:1200px){
+            
+        }
+        /* ipad view */
+        @media only screen and (max-width:800px){
+            h1{
+                font-size: 30px;
+            }
+            .box1{
+            height:300px;
+   
+            font-size: 30px;
+            display: none;
+       
+            }
+            .box2{
+                height: 400px;
+              
+                background-color: rgb(105, 103, 186);
+                font-size: 24px;
+            }
+                
+            }
+            /* mobile phone view */
+            @media only screen and (max-width:300px){
+                h1{
+                    font-size: 18px;
+                }
+                .box1{
+                height:200px;
+                width:100%;
+                font-size: 30px;
+                display:block;
+        
+            }
+            .box2{
+                height: 300px;
+                width:100%;
+                background-color: rgb(105, 103, 186);
+                font-size: 18px;
+            }
+
+        }
+        @media (orientation:landscape){
+            .box1{
+                height:300px;
+                width:80%;
+                background-color: black;
+            }
+        }
+
+        @media print{
+            .box1{
+                color:black;
+                background-color: white;
+            }
+        }
+       
+        
+    </style>
+    <h1>
+        Responsive website - demo
+    </h1>
+    <div class="box box1">Sample 1</div>
+    <div class="box box2">Sample 2</div>
+</body>
+</html>

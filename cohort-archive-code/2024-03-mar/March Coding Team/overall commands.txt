@@ -1,0 +1,34 @@
+py --version
+
+
+
+setup django environment:
+
+python -m pip install --upgrade pip
+python -m pip install django
+python -m django --version
+
+
+
+To create django project:
+
+django-admin startproject test_project .
+
+
+
+
+To run server:
+
+py -m manage runserver
+
+Exit or close the server
+
+ctrl+c
+
+
+
+Activate empty database environment:
+
+python manage.py migrate
+
+Day2:

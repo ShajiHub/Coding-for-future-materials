@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic form</title>
+    <style>
+        .user_info{
+            
+            font-size: 20px;
+            margin:4px;
+            padding:5px;
+        }
+    </style>
+</head>
+
+<body style="text-align: center;">
+            <h1 style="color: green;">Dynamic form </h1>
+            <button id="add_form_button" onClick="create_form()">Open Form</button>    
+            <form action="sub.html">
+                 <p id="new_form"></p>
+                 <button id="submit_button" onClick="submit_form()" hidden>Submit</button>
+            </form>    
+            
+
+    <script>
+
+        var new_form = document.getElementById("new_form");
+        var add_form = document.getElementById("add_form_button");
+        
+        // create a helper function
+            function setAttributes(el, attrs) {
+            for(var key in attrs) {
+                el.setAttribute(key, attrs[key]);
+            }
+            }
+
+        // Create a break line element
+        var br = document.createElement("br");
+        let sub_button = document.getElementById('submit_button')
+        var i = 1;   
+        submit_button.setAttribute("hidden", true);
+
+        function create_form() {
+        sub_button.removeAttribute("hidden");
+        add_form_button.innerHTML="Add Form"
+
+        // Create a form dynamically
+        // var form = document.createElement("form");
+        // Object.assign(element,{...attributes})
+        // Object.assign(form, {"method":"post","action":""});
+       
+        // Create an input element for First Name
+        // ` backtick , backquote, grave, or grave accent.
+        var fname = document.createElement("input");
+        setAttributes(fname, {"class":"user_info","id":`fname_${i}`,"type":"text","name": "FirstName","placeholder": "Enter your First name..."});
+      
+        // Create an input element for Last Name
+        var lname = document.createElement("input");
+        setAttributes(lname, {"class":"user_info","id":`lname_${i}`,"type":"text","name": "LastName","placeholder": "Enter your Last name..."});
+        
+        // Create an input element for date of birth
+        var dob = document.createElement("input");
+        setAttributes(dob, {"class":"user_info","id":`dob_${i}`,"type":"text","name": "dob","placeholder": "Enter your date of birth..."});
+       
+        // Create an input element for email
+        var mail = document.createElement("input");
+        setAttributes(mail, {"class":"user_info","id":`mail_${i}`,"type":"text","name": "email_id","placeholder": "Enter your email..."});
+    
+        // Create an input element for password
+        // var psd = document.createElement("input");
+        // psd.setAttribute("type", "password");
+        // psd.setAttribute("name", "password");
+ 
+                    // create a submit button
+                    // var s = document.createElement("Button");
+                    // s.innerHTML="Register";
+                    
+                    // Append the full name input to the form
+                    new_form.appendChild(fname);
+                    // Inserting a line break
+                    // new_form.appendChild(br.cloneNode());
+
+                    new_form.appendChild(lname);
+                    new_form.appendChild(dob);
+                    new_form.appendChild(mail);
+                    
+                    // new_form.appendChild(form)
+                    new_form.appendChild(br.cloneNode());
+                     // Append the submit button to the form
+                    //  form.appendChild(s);
+                    i++;
+                }
+            </script>
+        </body>
+    </html>
+    

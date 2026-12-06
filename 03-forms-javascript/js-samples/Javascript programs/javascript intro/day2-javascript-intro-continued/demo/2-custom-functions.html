@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Functions</title>
+</head>
+<body>
+    <h1>Custom Functions</h1>
+
+    <script>
+        /*
+        1. Defining Functions
+
+        We can create custom functions which will perform actions which we have programmed ourselves.
+        Functions are like mini programs.
+        They allow us to save code in chunks which can be used and reused later.
+        To define a function use the function declaration followed by the name of your function and parentheses ().
+
+        */
+
+        function sayHi() {  // custom function
+            alert("Hi!");  // built-in function
+        }
+
+        /*
+        2. Calling Functions
+        Functions do not actually do anything until we "call" them.
+        To call the function write the name of the function followed by the parentheses to indicate that it is a function.
+        */
+
+        sayHi();  // alert("Hi!")
+
+        /*
+        3. Parameters
+
+        Parameters allow us to change the way a function works by acting like variables which only exist inside of the function.
+        The parameter acts as a placeholder for a real value which will be added when the function is called.
+        */
+
+        function addThis(x, y) {
+            console.log(x + y);
+        }
+
+        addThis(2, 4);  // 6
+
+        /*
+        4. Default Parameters
+        Parameters can have default values set as a fallback in case there is no value set when the function is called.
+        If you have a mix of default parameters and empty parameters you should define the default parameters last. 
+
+        */
+
+        function addWithDefault(x, y = 1) {
+            // 5. The Return Statement
+            // The return statement is used to return single values and calculations 
+            // when a function is called.
+            return x + y;
+        }
+
+        console.log(addWithDefault(2)); // 3
+
+        /*
+        6. Anonymous Functions
+        JavaScript also allows us to define nameless functions as values of variables.
+        These functions are referred to as "anonymous" function because technically the function
+        itself is nameless and is only given a name by the variable it is stored in.
+
+        */
+
+        let functionVariable = function () {
+            console.log("This is a function in a variable!");
+        }
+
+        // Anonymous functions which are saved in variables can be called the 
+        // same way that regular functions are called.
+
+        functionVariable();
+
+
+
+
+
+
+
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+Some changes in design
+
+How to align items horizontally
+displ:inline-block;
+display:block
+display:table
+display:table-cell
+
+
+align items vertically center:
+
+vertical-align: middle;
+
+How to bring bootstrap icons: Third party css
+How to use icon code in css
+Including bootstrap font family
+how to handle before and after in css
+
+Adding Bootstrap css link
+Adding bootstrap icon link
+

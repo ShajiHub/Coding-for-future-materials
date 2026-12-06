@@ -1,0 +1,28 @@
+*,html{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.firstDiv{
+    height: auto;
+    width:100%;
+    border: 1px solid black;
+    margin:auto;
+    margin-top: 25px;
+    display:flex;
+    
+    flex-flow: row wrap;
+    /* row-gap:auto;
+    column-gap: auto;
+    gap:auto; */
+    
+}
+.firstDiv >#sunImage{
+    /* padding:2px; */
+    flex: 1 1 auto;
+    /* flex:3; */
+    margin:5px;
+    width: 35%;
+    height: 35%;
+    
+}

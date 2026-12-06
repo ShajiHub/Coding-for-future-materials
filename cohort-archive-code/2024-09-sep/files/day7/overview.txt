@@ -1,0 +1,20 @@
+our website theme:
+theme: travel agency
+Name: Ways travel
+color theme: 
+    primary color: green 
+    secondary color: dark-green
+    color: gray
+
+cornflower blue: #6495ED
+Pistachio: #93C572
+Nyanza: #ECFFDC
+
+for color codes:
+https://htmlcolorcodes.com/colors/shades-of-green/
+
+positioning: relative and absolute
+menu and sub menu
+
+
+learn what is hex and rgb color code

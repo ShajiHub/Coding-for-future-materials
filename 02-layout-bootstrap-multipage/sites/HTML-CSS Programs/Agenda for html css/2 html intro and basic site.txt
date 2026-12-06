@@ -1,0 +1,102 @@
+
+--- HTML :
+
+        HTML5
+          Tim Berners Lee
+          SGML => HTML
+
+        tags <p> opening </p> closing
+          <img src="www.sitename.ca/picname" />
+        
+        elements
+          <p>
+            words
+          </p>
+
+        attributes
+          <h1 id="helloText" title="greetings">
+            Hello
+          </h1>
+
+        proper indentation
+          <div>
+            <p>hi</p> containment
+          </div>
+     
+        case matters
+          <!DOCTYPE html>
+
+        comments
+          <!-- this is a comment -->
+          <!-- about section -->
+
+        syntax matters
+          syntax is spelling!
+          <-- this is NOT a comment -->
+        
+        MOST COMMON? HTML tags 
+
+          div - division or box
+          p - paragraph
+          head - site resource section
+          body - the actual containment
+          h1 - heading the biggest!
+          img - images
+          header - top of the site
+          nav - site navigation
+          main - main content 
+          footer - copyright etc...
+          a - anchor tags link to res.
+
+
+--- Basic Site :
+
+        Our very first site
+          very very basic site!
+
+        simple sketch(wireframe)
+          basic html doc
+
+
+        VS Code shortcut :
+        To edit multiple lines at the same time
+
+          ctrl + alt + up/down arrow
+          
+
+--- Tips :
+
+        /* t r b l 
+          margin: 2% 5% 2% 5%;
+          margin: 5%;
+          margin-top: 5%;
+          margin-right: 7%;
+          margin-bottom: 5%;
+          margin-left: 2%;
+        */ 
+
+--- Review :
+
+        What is a tag?
+
+          <p> is a paragraph tag
+          <img> for image
+
+        What is an element?
+          opentag content closetag
+          <p id="welcomeText"> Hello and welcome </p>
+
+
+        What is an attribute?
+          id, class, src, href and so on
+
+        Why do we indent?
+          Not really to make it good looking but to make it readable and easier to scan
+         
+        What is containment?
+          elements inside another element
+
+
+--- Homework :
+
+        rebuild the site from class today - From starting to end try building on your own 👍

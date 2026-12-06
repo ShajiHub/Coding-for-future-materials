@@ -1,0 +1,30 @@
+spa-SINGLE PAGE APPLICATION
+understand website structure
+
+    <header id="header" class="head head-settings"></header>
+    <main id="main" class="main-settings"></main>
+    <footer id="foot" class="foot-settings"></footer>
+
+selectors
+class selectors 
+.sample-class-name{
+
+}
+
+id selectors
+
+#sample-id-name{
+
+}
+
+n-th child concept - odd or even
+
+created sections within main and iconnected it to menu using id's
+
+created menu using anchor tag <a></a>
+added or explored href
+
+<!-- css is case sensitive -->
+<!-- HTML is not case sensitive . it is also user friendly-->
+id and class name are case sensitive
+

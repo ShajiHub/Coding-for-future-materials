@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Understanding Layers</title>
+    <style>
+        /* Container for layering */
+        .container {
+            position: relative;
+            width: 300px;
+            height: 200px;
+            border: 2px solid black;
+            margin: 50px auto;
+        }
+
+        /* Background Layer */
+        .background {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-color: lightblue;
+            z-index: 1;
+        }
+
+        /* Middle Layer */
+        .middle {
+            position: absolute;
+            width: 80%;
+            height: 80%;
+            background-color: orange;
+            top: 10%;
+            left: 10%;
+            z-index: 2;
+        }
+
+        /* Top Layer */
+        .top {
+            position: absolute;
+            width: 60%;
+            height: 60%;
+            background-color: red;
+            top: 20%;
+            left: 20%;
+            z-index: 3;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="background">Background Layer</div>
+        <div class="middle">Middle Layer</div>
+        <div class="top">Top Layer</div>
+    </div>
+
+</body>
+</html>

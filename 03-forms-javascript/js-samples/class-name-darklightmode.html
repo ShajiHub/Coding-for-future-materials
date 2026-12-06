@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+.darkMode {
+  width: 100%;
+  padding: 25px;
+  background-color: rgb(27, 24, 23);
+  color: white;
+  font-size: 25px;
+  box-sizing: border-box;
+  margin-top: 15px;
+}
+
+.lightMode {
+  width: 100%;
+  padding: 25px;
+  background-color: #ffffff;
+  color:#000000;
+  font-size: 25px;
+  box-sizing: border-box;
+  margin-top: 15px;
+}
+</style>
+</head>
+<body>
+
+<p>Dark mode/ Light Mode</p>
+
+<button id="btn" onclick="myFunction()">Change to Dark Mode</button>
+
+<div id="mode" class="lightMode">
+This is a DIV element.
+</div>
+
+<script>
+
+
+// var element = document.querySelectorAll(".lightMode");
+//         for(var i = 0; i < element.length ; i++) {
+//                 element[i].classList.toggle("darkMode");
+//             }    
+           
+//         }
+function myFunction() {
+   const element = document.getElementById("mode");
+   const btn_mode = document.getElementById("btn");
+   if(element.classList.contains("lightMode")){
+        element.classList.remove("lightMode"); // Remove  class
+        btn_mode.innerHTML="Change to Light Mode"; 
+        element.classList.add("darkMode");  // Add new class
+   }else if(element.classList.contains("darkMode")){
+        element.classList.remove("darkMode");  // Remove  class
+        btn_mode.innerHTML="Change to Dark Mode";
+        element.classList.add("lightMode");  // Add new class
+   }
+}
+</script>
+
+</body>
+</html>
+

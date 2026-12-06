@@ -1,0 +1,68 @@
+Day 1:     
+   
+•	Welcome the clients, Self-introduction.
+•	Introduction to TNO Programs and services.
+•	Basic rules to communicate over zoom.
+•	Introduction to Coding for a future program. 
+•	Explaining the Course expectations
+•	Tools and installation
+•	Explore VSCode
+•	Introduction to HTML5
+
+Day 2: 
+
+HTML5
+•	Tags
+•	Elements
+•	Attributes
+•	Proper indentation
+•	Case Matters
+•	Comments
+•	Syntax Matters
+
+
+•	Most common HTML tags 
+
+•	What is a tag?
+•	What is an element?
+•	What is an attribute?
+•	Why do we indent?
+•	What is containment?
+
+Day 3: 
+
+•	Review and work on tags
+		Most common HTML tags 
+
+		o	What is a tag?
+		o	What is an element?
+		o	What is an attribute?
+		o	Why do we indent?
+		o	What is containment?
+
+•     Start building a Basic Site
+•	Attributes
+•	Introduction to the stylesheet (Cascading Style Sheets)
+•	CSS Selectors: (Type class and pseudo-class selectors)
+•	Explaining Properties
+•	Explaining Terminator (;)
+•	Wrap up questions and Review
+
+
+Day 4: 
+
+•	Focus on CSS (styling)
+•	Difference between attributes and properties
+•	code format(indentation)
+•	Syntax (spelling and CaSe)
+•	Naming things 
+
+
+
+Day 5:
+
+•	What is SPA- single page application?
+•	Difference between id and class
+•	Sections and linking
+•       Background - can be colors or images
+•	Introduction to fonts

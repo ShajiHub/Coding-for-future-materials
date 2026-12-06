@@ -1,0 +1,23 @@
+
+margin and padding
+
+what is t r b l - top right bottom left
+
+dummy text and dummy images
+
+lorem ipsum and placeholder
+
+lorem ipsum (dummy text) samples:
+https://uxdesign.cc/lorem-ipsum-will-destroy-your-design-11b3dc3ba721
+
+
+SPA - Single page application - Basic website structure
+<header id="header"></header>
+<main id="main"></main>
+<footer id="footer"></footer> 
+
+How multiple container elements works as layers in the website?
+
+element scope: p tag and span tag and for ex: aligning them to the center
+
+universally remove the padding and margin

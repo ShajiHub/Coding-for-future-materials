@@ -1,0 +1,9 @@
+explored display: inline-block, flex, grid
+
+explored how to transfer css to external css and link it with index.html
+
+how to take control of image size by not expanding the website horizontally.
+
+how to add images
+background-size: cover;
+

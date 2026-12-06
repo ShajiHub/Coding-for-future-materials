@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SINGLE PAGE APPLICATION - SPA</title>
+</head>
+<body>
+    <style>
+        *,html{
+            margin: 0;
+            box-sizing: border-box;
+        }
+        /* element selector */
+        header{
+            width:100%;
+            height:100px;
+            
+            text-align: center;
+        }
+        .top-menu{
+            text-decoration: none;
+            color:black;
+            font-size: 20px;
+            font-weight: 700;
+            margin-left: 20px;
+            padding:20px;
+        }
+        .top-menu:hover{
+            
+            color:yellow;
+        }
+        .main-settings{
+            width:100%;
+            /* height:500px; */
+            background-color: #3cd84e;
+            /* overflow: scroll; */
+        }
+       
+        header, .foot-settings{
+            background-color: #6e6ef8;
+        }
+        .home-container{
+            background-color: yellow;
+            height:100px;
+        }
+        .about-container{
+            background-color: #767671;
+            height:800px;
+        }
+        .service-container{
+            background-color: yellow;
+            height:300px;
+        }
+        .contact-container{
+            background-color: #767671;
+            height:1200px;
+        }
+        /* .main-divs{
+            background-color: yellow;
+            font-size: 40px;
+        }
+        .main-divs:nth-child(even){
+            background-color: #767671;
+        }
+        .contact-container{
+            font-size: 80px;
+        } */
+        .foot-settings{
+            width:100%;
+            height:100px;
+            
+        }
+    </style>
+   <header id="header" class="head head-settings">
+        <a class="top-menu" href="#home">Home</a>
+        <a class="top-menu" href="#about">About</a>
+        <a class="top-menu" href="#services">services</a>
+        <a class="top-menu" href="#Contact">Contact</a>
+   </header>
+   <!-- css case sensitive -->
+   <main id="main" class="main-settings">
+        <div id="home" class="main-divs home-container">Home</div>
+        <div id="about" class="main-divs about-container">About</div>
+        <div id="services" class="main-divs service-container">Services</div>
+        <div id="contact" class="main-divs contact-container">Contact</div>
+   </main>
+   <!-- HTML is not case sensitive . it is also user friendly-->
+   <footer id="foot" class="foot-settings">
+    footer coming soon...
+   </footer>
+</body>
+</html>

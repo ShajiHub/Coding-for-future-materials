@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap');
+
+*,html{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.para{
+    font-size:24px;
+    font-weight: 400;
+    /* width:auto; */
+    color:red;
+    margin:80px;
+    padding:10px;
+}
+
+#para1{
+    background-color: #ed9393;
+} 
+#para2{
+    
+    background-color: #8ed28e;
+}
+#para3{
+    background-color: #9090cd;
+}
+
+.titles{
+    font-size: 50px;
+    text-align: center;
+}
+.part{
+    width: 100%;
+}
+.div2{
+    /* height:500px; */
+    background-color: aqua;
+    /* font-size:10px; */
+    /* overflow: hidden; */
+}
+
+.div2Info{
+    margin: 40px;
+    padding:40px;
+    /* font-family: 'Bebas Neue', sans-serif; */
+    font-family: 'Roboto Mono', monospace;
+    font-size: 30px;
+    background-color: #d5d5ea;
+
+}

@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+*,html{
+    box-sizing: border-box;
+    margin: 0;
+}
+/* header settings */
+.headerSettings{
+    margin-top:80px;
+    width: auto;
+    height:150px;
+    background-color: #0046be;
+    padding-top:20px;
+}
+.navSettings{
+    height:50px;
+    background-color: #082f72;
+    /* margin-top:28px; */
+}
+.siteLogo > span{
+    padding:30px;
+    color:rgb(235, 235, 105);
+    font-size: 35px;
+    /* font-family: 'Kaushan Script', cursive; */
+    font-family: 'Russo One', sans-serif;
+    
+}
+.headNav{
+    /* float:left; */
+    display:inline-block;
+}
+.searchBar{
+    padding-bottom:40px;
+    padding-left:8%;
+
+}
+.searchBar input[type=text]{
+ 
+    border: 1px solid black;
+    width:auto;
+    font-size:30px;
+}
+button{
+    font-size:30px;   
+    width: auto;
+}
+.loginAccount{
+    margin-left: 150px;
+}
+.navSettings{
+      padding: 10px;
+}
+ .navSettings > a{
+    margin-left: 20px;
+    color:#d7e51e;
+    font-size: 25px;
+    text-decoration: none;
+}
+.loginAccount > a{
+    margin-left: 40px;
+    color:#ffffff;
+    font-size: 15px;
+    text-decoration: none;
+}
+/* End of header settings */
+
+/* sections settings */
+    .section1,.section2,.section3{
+        height:500px;
+
+    }
+/* End of section settings */
+
+/* offer settings - div2/section2 */
+.offerList{
+    width:20%;
+    display:inline-block;
+    margin: 30px;
+    margin-top:60px;
+    padding:20px;
+}
+.imgBkg{
+    width:100%;
+    height: auto;
+
+}
+.offerList >a{
+   padding: 10px;
+   font-size: 18px;
+   color:#3232b6;
+   text-decoration: none;
+}
+.offerList > p{
+    padding: 10px;
+    font-size:1.2rem;
+    font-weight: 700;
+}.section2 > h3{
+    text-align: center;
+}
+/* end of offer settings */

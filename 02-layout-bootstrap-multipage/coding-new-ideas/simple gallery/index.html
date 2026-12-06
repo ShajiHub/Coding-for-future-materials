@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div style="text-align:center">
+  <h2>Gallery</h2>
+  <p>Click to view the image</p>
+</div>
+
+<!-- The four columns -->
+<div class="row">
+  <div class="column">
+    <img src="assets/toy1.jpg" alt="Toy1"  onclick="myFunction(this);">
+  </div>
+  <div class="column">
+    <img src="assets/toy2.jpg" alt="Toy2"  onclick="myFunction(this);">
+  </div>
+  <div class="column">
+    <img src="assets/toy3.jpg" alt="Toy3" onclick="myFunction(this);">
+  </div>
+  <div class="column">
+    <img src="assets/toy4.jpg" alt="Toy4"  onclick="myFunction(this);">
+  </div>
+</div>
+
+<div class="container">
+  <span onclick="this.parentElement.style.display='none'" class="closebtn">&times;</span>
+  <img id="expandedImg" style="width:100%">
+  <!-- <div id="imgtext"></div> -->
+</div>
+
+
+
+</body>
+<script src="js/script.js"></script>
+</html>

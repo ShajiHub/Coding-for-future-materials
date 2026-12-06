@@ -1,0 +1,34 @@
+
+
+      Some more CSS properties
+        that you might like 👍
+
+        check out:
+        https://css-tricks.com/
+
+        cool site:
+        https://caniuse.com/
+
+        Cool Site:
+        https://uigradients.com
+
+        Some more advanced
+          positioning:
+
+        box-sizing: border-box;
+
+        z-index: 3; // must use
+          one of the others!
+        position: absolute;
+        display: inline;
+        float: left;
+
+
+--- The 4 highlights:
+           float
+           display
+           z-index
+           position
+
+      *fonts!
+      https://fonts.google.com/

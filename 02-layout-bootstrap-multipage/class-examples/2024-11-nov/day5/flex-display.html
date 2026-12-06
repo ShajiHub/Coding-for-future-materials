@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>display</title>
+</head>
+<body>
+    <style>
+        /* display align */
+        .flex-container{
+            background-color: rgb(121, 121, 240);
+            /* padding: 20px; */
+            display: flex;
+            /* justify-content:space-between; */
+            justify-content: center; /*horizontal align of item*/
+            /* align-items: center; */
+            /*vertical align of item*/
+            gap:50px;
+        
+          
+        }
+        .flex-child{
+          
+            height: 200px;
+            width:200px;
+            border:1px solid black;
+            background-color: rgb(205, 96, 96);
+            line-height: 200px; 
+            /*when you try to align text vertically*/
+            text-align: center; /*horizontal align of item*/
+        }
+        
+
+    </style>
+    <h1>Introduction to display in CSS</h1>
+    <div class="flex-container">
+        <div class="flex-child m1">Box1</div>
+        <div class="flex-child m2">Box2</div>
+        <div class="flex-child m3">Box3</div>
+    </div>
+
+</body>
+</html>

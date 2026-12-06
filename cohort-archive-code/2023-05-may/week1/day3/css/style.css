@@ -1,0 +1,34 @@
+*,html{
+    box-sizing: border-box;
+    margin: 0;
+    
+}
+/* External CSS */
+.info{
+    color:#ccd262;
+    /* background-color: black; */
+
+}
+#infoID{
+    background-color:#e17979;
+}
+.infoSize{
+    font-size: 80px;
+    /* font-stretch: expanded; */
+}
+
+header{
+    width:100%;
+    height:25px;
+    background-color: #acc5bd;
+}
+main{
+    width:100%;
+    height:100vh;
+    background-color: #3c7b67;
+}
+footer{
+    width:100%;
+    height:500px;
+    background-color: #0b1210;
+}

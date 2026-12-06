@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   
+    <div class="firstDiv" id="firstDiv">
+        Welcome
+    </div>
+
+    <div onmouseover="this.innerHTML='Happyyy'" class="secondDiv" id="secondDiv">
+        Second
+    </div>
+
+    <div onclick="changeText(this)" class="tDiv" id="tDiv">
+        Third
+    </div>
+
+
+    <button ></button>
+    <script>
+        function changeText(ss){
+            ss.innerHTML="third one";
+        }
+    </script>
+</body>
+<script src="js/script.js"></script>
+</html>

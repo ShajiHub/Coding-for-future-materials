@@ -1,0 +1,82 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mogra&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@500&display=swap');
+*,html{
+    box-sizing: border-box;
+    margin:0;
+}
+/* start of nav settings */
+.navSettings{
+    background-color: #f7f1ef;
+    /* height:50px; */
+    text-align: center;
+
+}
+.navSettings > a{
+    font-family: 'Kanit', sans-serif;
+    font-size: 25px;
+    padding: 0 10px 0 10px;
+    text-decoration: none;
+    color:rgb(27, 147, 27);
+    font-weight: 800;
+}
+.navSettings > a:hover{
+    background-color: #cfe6e7;
+    color: rgb(47, 72, 72);
+}
+/* end of nav settings */
+
+/* start of main settings */
+.mainSettings{
+    background-color: rgb(246, 246, 244);
+}
+
+.mainSettings >.appearance{
+    width: 100%;
+    height:300px;
+    background-color: #5f9ea0;
+    border: 1px solid rgb(214, 201, 201);
+}
+
+.mainSettings > .part3Setting{
+    width:80%;
+    height:450px;
+    background-color: rgb(179, 195, 179);
+    margin: auto;
+}
+
+.mainSettings > #part1 {
+    padding-top: 50px;
+    font-size: 20px;
+    height:800px;
+    background-color: #f1f1f7;
+    overflow: hidden;
+    
+}
+
+.mainSettings > .partition > .siteTitle {
+    font-size: 65px;
+    color:rgb(33, 132, 78);
+    font-family: 'Fira Sans', sans-serif;
+    text-align: center;
+    /* text-shadow: offset-x / offset-y / blur-radius / color*/
+    /* text-shadow: #29362d 2px 0 3px ; */
+    /* text-shadow: #7d9d12 0 20px 10px ; */
+    /* text-shadow: #7d9d12 0 20px 10px ,  #2b254f 0 20px 10px; */
+    /* text-shadow: 2px 2px 2px rgb(17, 17, 90) ,2px 2px rgb(137, 165, 143), 3px 3px 4px rgb(5, 25, 28); */
+    
+    padding:40px;
+
+}
+.mainSettings > #part1 > .siteImage{
+    height:700px;
+    width:100%;
+    
+    background-size: cover;
+   
+}
+
+
+
+/* end of main settings */

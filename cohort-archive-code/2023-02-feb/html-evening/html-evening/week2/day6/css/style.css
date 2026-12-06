@@ -1,0 +1,22 @@
+.mainDiv{
+    height:800px;
+    width:800px;
+    background-color: #cda0f6;
+    border: 2px solid black;
+    border-radius: 5px;
+
+   }
+   .borderStyles{
+    padding:25px;
+    margin:25px;
+    height:500px;
+    width:500px;
+    background-color: #a5ebbd;
+
+    border: 15px solid black;
+    border-image-source: url('../assets/colors.jpg');
+    border-image-slice: 10%;
+    border-image-width: 5%;
+   
+    
+}

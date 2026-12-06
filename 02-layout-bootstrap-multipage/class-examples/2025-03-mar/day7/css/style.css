@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poller+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap');
+
+        *,html{
+            margin: 0;
+            box-sizing: border-box;
+
+        }
+             /* header settings */
+      
+        .header-container{
+        
+            background-color: #359ad7;
+            padding: 10px;
+        }
+        .header-container > a{
+            margin-left: 15px;
+            font-size: 20px;
+           
+        }
+        .site-logo{
+            height:80px;
+            width:120px;
+        }
+        /* main child container */
+        .main-child-container{
+           
+            background-color: #e8e3e3;
+            text-align: center;
+        }
+        .main-child-container:nth-child(even){
+            background-color:  #359ad7;
+        }
+        .main-child1{
+            position: relative;
+        }
+        .main-child2{
+            position: relative;
+        }
+        .main-child3{
+            position: relative;
+        }
+        .main-child4{
+            position: relative;
+        }
+        .site-bkg{
+            /* position: absolute; */
+            /* absolute will not take relative as parent */
+            top:0;
+            width:100%;
+          
+        }
+        .site-title{
+            position: absolute;
+            top:80px;
+            z-index:40;
+            font-family: "Poller One", serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 60px;
+        }
+        .site-title-button{
+            position: absolute;
+            top:250px;
+            left:550px;
+            right:550px;
+            z-index:90;
+            font-size: 30px;
+            padding:5px 10px;
+            font-weight: 500;
+        }
+        .main-child1 > .site-info{
+            padding:20px;
+        }
+        .div-title{
+            font-family: "Caveat", cursive;
+            font-optical-sizing: auto;
+            font-weight: 500;
+            font-style: normal;
+            font-size: 30px;
+            padding:20px;
+
+        }
+     
+        .service-img{
+            width: 40%;
+        }
+    
+        .footer-container{
+            position: relative;
+            text-align: center;
+            padding:50px;
+
+        }
+      
+
+

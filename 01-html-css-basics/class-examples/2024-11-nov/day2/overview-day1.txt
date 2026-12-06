@@ -1,0 +1,9 @@
+purpose of headings when it comes to search engines
+elements and attributes
+container and singular tags
+purpose of tags or elements
+class and id
+list - unordered and ordered list
+
+inline css
+internal css

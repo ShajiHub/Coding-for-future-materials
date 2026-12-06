@@ -1,0 +1,17 @@
+with background to align center with minimal bgcolor: span text
+    background-color: rgba(203, 197, 197,0.5);
+    left400px;
+    right:400px; 
+
+without background to align center for example: span text
+     background-color: rgba(203, 197, 197,0.5);
+    left:400px;
+    right:400px; 
+
+
+Worked on positions absolute/relative
+left/right/bottom/top aligning. this will work positions
+z-index: how to focus on one particular layer. The larger the number it will be on top
+
+Adding text shadow
+how RGB hex color code works

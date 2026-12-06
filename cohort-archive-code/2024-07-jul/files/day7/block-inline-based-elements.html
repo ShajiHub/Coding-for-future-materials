@@ -1,0 +1,86 @@
+<!-- block-level elements -->
+ <!-- inline -->
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  </head>
+  <body>
+    <style>
+        p{
+            background-color: red;
+            width:50%;
+            height:100px;
+        }
+        div{
+            background-color: green;
+        }
+        span{
+            background-color: yellow;
+            height:50px;
+            width:100%;
+            font-size: 50px;
+        }
+        strong{
+            background-color: rgb(84, 84, 236);
+        }
+    </style>
+    <!-- block level elements -->
+     <!-- <p>sample text<span>span text</span></p> This is allowed -->
+     <p>sample text<span>span text</span></p>
+     <div>this is div</div>
+    <!-- inline - (content focused/based elements )-->
+     <!-- <span>this is span<p>This is p tag</p></span> it's not recommended -->
+     <span>this is span</span>
+     <strong>this is strong</strong>
+  </body>
+  </html>
+  <!-- 
+  In HTML, elements are broadly categorized into two types: block-level elements and inline (content-based) elements. Here's an overview of the differences between the two:
+
+Block-level Elements
+
+Display Property: Block-level elements occupy the full width of their parent container (like the entire width of a page) by default.
+
+Layout: They start on a new line and take up the full width available.
+
+Examples: <div>, <p>, <h1> through <h6>, <ul>, <ol>, <li>, <section>, <header>, <footer>, <article>.
+
+Use Cases: These elements are used for structuring the main layout of the webpage.
+
+
+
+Inline (Content-based) Elements
+
+Display Property: Inline elements only take up as much width as necessary for their content.
+
+Layout: They do not start on a new line and can appear next to other elements.
+
+Examples: <span>, <a>, <strong>, <em>
+    Use Cases: These elements are used for styling parts of the text or embedding media without disrupting the flow of content.
+    
+Key Differences:
+
+1. Layout Behavior:
+
+Block-level: Causes a line break before and after the element.
+Inline: Does not cause a line break; content flows inline with surrounding elements.
+
+2. Containment:
+
+Block-level: Can contain both block-level and inline elements.
+Inline: Generally should contain only other inline elements.
+
+3. Default CSS Display Values:
+
+Block-level: display: block;
+Inline: display: inline;
+
+Width and Height:
+
+Block-level: Width and height can be set. By default, width is 100% of the parent container.
+Inline: Width and height settings are not effective.
+
+  -->

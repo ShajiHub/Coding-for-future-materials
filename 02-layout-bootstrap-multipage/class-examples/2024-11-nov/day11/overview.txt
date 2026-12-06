@@ -1,0 +1,20 @@
+install node.js
+
+https://nodejs.org/en
+
+Over view of past 2 weeks
+
+html html_form_input_types
+https://www.w3schools.com/html/html_forms.asp
+
+
+To explore form input types
+https://www.w3schools.com/html/html_form_input_types.asp
+
+
+gallery bootstrap reference:
+https://mdbootstrap.com/docs/standard/extended/gallery/
+
+more bootstrap samples:
+https://mdbootstrap.com/docs/standard/#demo
+

@@ -1,0 +1,24 @@
+/* external css */
+*,html{
+    margin: 0;
+}
+.main-container{
+    background-color: crimson;
+}
+.home-container{
+    /* height:400px; */
+    /* width:50%; */
+    background-color:#bfef77;
+    padding: 40px;
+  
+}
+.about-container{
+    text-align: center;
+}
+.about-img{
+    background-size: cover;
+    width:50%;
+    max-height:1000px;
+    
+
+}

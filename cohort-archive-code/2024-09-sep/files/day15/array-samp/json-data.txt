@@ -1,0 +1,48 @@
+
+
+JSON =
+[
+    {
+        "img":"ImageURL"
+        "name": "Apple",
+        "color": "Red",
+        "price": 0.5,
+        "available": true
+    },
+    {
+        "name": "Banana",
+        "color": "Yellow",
+        "price": 0.2,
+        "available": true
+    },
+    {
+        "name": "Orange",
+        "color": "Orange",
+        "price": 0.3,
+        "available": true
+    },
+    {
+        "name": "Grapes",
+        "color": "Purple",
+        "price": 0.6,
+        "available": false
+    },
+    {
+        "name": "Strawberry",
+        "color": "Red",
+        "price": 1.0,
+        "available": true
+    },
+    {
+        "name": "Lemon",
+        "color": "Yellow",
+        "price": 0.4,
+        "available": true
+    },
+    {
+        "name": "Kiwi",
+        "color": "Brown",
+        "price": 0.8,
+        "available": true
+    }
+]

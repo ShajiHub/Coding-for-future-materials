@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Form</title>
+</head>
+<body>
+    <h1>Dynamic Form</h1>
+
+    <!-- Button to add new form fields -->
+    <button id="addFieldsBtn">Add Name and Email Fields</button>
+
+    <!-- Form container to hold the dynamically added fields -->
+    <form id="dynamicForm">
+        <!-- This div will hold the dynamically added fields -->
+        <div id="formFieldsContainer"></div>
+
+        <!-- Submit button to submit the form -->
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        // Add event listener to the "Add Name and Email Fields" button
+        document.getElementById('addFieldsBtn').addEventListener('click', function() {
+            // Create a container for the new form fields
+            let fieldSet = document.createElement('div');
+
+            // Create input for the name
+            let nameInput = document.createElement('input');
+            nameInput.type = 'text';
+            nameInput.placeholder = 'Enter name';
+            nameInput.name = 'name[]'; // Name array for multiple inputs
+
+            // Create input for the email
+            let emailInput = document.createElement('input');
+            emailInput.type = 'email';
+            emailInput.placeholder = 'Enter email';
+            emailInput.name = 'email[]'; // Name array for multiple inputs
+
+            // Append the new fields to the container
+            fieldSet.appendChild(nameInput);
+            fieldSet.appendChild(emailInput);
+
+            // Add a line break for spacing
+            fieldSet.appendChild(document.createElement('br'));
+
+            // Append the new fieldSet to the form's container
+            document.getElementById('formFieldsContainer').appendChild(fieldSet);
+        });
+
+        // Handle form submission
+        document.getElementById('dynamicForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Prevent form from refreshing the page
+            
+            // Get the values of the name and email fields
+            let names = document.querySelectorAll('input[name="name[]"]');
+            let emails = document.querySelectorAll('input[name="email[]"]');
+
+            // Loop through each set of name and email fields and log them
+            names.forEach((nameField, index) => {
+                let emailField = emails[index];
+                console.log(`Name: ${nameField.value}, Email: ${emailField.value}`);
+            });
+
+            alert('Form submitted. Check the console for details.');
+        });
+    </script>
+</body>
+</html>
+<!-- Explanation:
+Add Fields Button: Clicking the "Add Name and Email Fields" button dynamically adds a new set of input fields (name and email) to the form.
+Dynamic Input Fields: The user can add multiple sets of input fields, each with a unique name and email field.
+Form Submission: When the form is submitted, the input values are logged in the console, and the form submission is prevented from refreshing the page.
+Key Features:
+The form fields are dynamically added based on user interaction.
+The input names are stored as arrays (e.g., name[]), which can be useful when handling multiple input sets.
+You can easily extend this to include other input types (e.g., phone numbers, addresses) or validations. -->

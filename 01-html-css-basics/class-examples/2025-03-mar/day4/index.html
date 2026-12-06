@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        *,html{
+            margin: 0;
+            box-sizing: border-box;
+        }
+        /* header settings */
+        main{
+            background-color: yellow;
+        }
+        .header-container{
+            background-color:#6495ed;
+            padding: 10px;
+        }
+        .header-container > a{
+            margin-left: 15px;
+            font-size: 20px;
+           
+        }
+        .main-child-container{
+            /* height:400px; */
+            background-color: #e8e3e3;
+            padding:20px;
+            text-align: center;
+             /* changing background color */
+
+        }
+        .main-child-container:nth-child(even){
+            background-color: #82c9cb;
+        }
+
+        .main-child1 > .site-info{
+            padding:20px;
+        }
+       
+    </style>
+    <header id="header" class="header-container">
+        <a href="">Home</a>
+        <a href="">Services</a>
+        <a href="">About</a>
+        <a href="">Contact Us</a>
+    </header>
+    <main>
+        <div id="home" class="main-child-container main-child1">
+            <h2 class="div-title">Home</h2>
+            <p class="site-info">
+                Lorem ipsum odor amet, consectetuer adipiscing elit. Nibh etiam bibendum cubilia venenatis nam porta lobortis. Enim vulputate eros leo imperdiet at. Torquent tempor dolor, sed senectus habitant libero. Facilisis praesent torquent platea morbi; aliquet morbi massa nec. Posuere in id egestas senectus tempus mi dictumst malesuada! Ullamcorper habitant sociosqu sollicitudin, a neque ligula.
+                <br><br>
+
+                Quisque nascetur blandit pharetra eu velit accumsan sagittis risus. Natoque gravida scelerisque ut gravida quam. Blandit lobortis litora ultricies ornare vitae ultrices magnis. Ultricies sollicitudin suscipit inceptos eros maecenas tellus; dictum iaculis felis. Commodo ullamcorper purus tempus magnis praesent et habitant bibendum. Aptent venenatis eleifend cras blandit neque dis iaculis vestibulum. Egestas imperdiet nibh ex; consequat pulvinar vestibulum? Rutrum phasellus vehicula torquent elit curae vehicula. Sollicitudin nec cubilia taciti lacinia lacinia ultricies natoque.
+            </p>
+            <img src="https://fakeimg.pl/800x500" alt="placeholder image" >
+        </div>
+        <div id="services" class="main-child-container main-child2">
+            <h2 class="div-title">Services</h2>
+            
+        </div>
+        <div id="about" class="main-child-container main-child3">
+            <h2 class="div-title">About</h2></div>
+        <div id="contact" class="main-child-container main-child4">
+            <h2 class="div-title">Contact</h2>
+        </div>
+    </main>
+    <footer id="foot" class="footer-container">footer</footer>
+   
+</body>
+</html>

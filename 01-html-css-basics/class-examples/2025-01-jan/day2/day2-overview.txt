@@ -1,0 +1,12 @@
+purpose of headings when it comes to search engines
+
+1. Using properly structured headings (one H1 per page, followed by nested H2s, H3s, etc.) is both user- and SEO-friendly.
+2. SEO Benefits: Indicate the importance of content to search engines, improving search rankings.
+
+elements and attributes
+css properties
+inline and internal css
+how to use class, id selectors and element selectorslist- ordered and unordered list
+purpose of tags and elements 
+example: container tags
+

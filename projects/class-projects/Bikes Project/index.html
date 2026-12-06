@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Quattrocento:wght@400;700&family=Teko:wght@300..700&display=swap" rel="stylesheet">
+	<title>SPECIALIZED</title>
+</head>
+
+<body>
+	<header>
+		<nav>
+			<div class="navigation container">
+				<ul class="links">
+					<li><a href="#" class="items">HOME</a></li>
+					<li><a href="#" class="items">GALLERY</a></li>
+					<li><a href="#" class="items">ABOUT</a></li>
+					<li><a href="#" class="items">CONTACT US</a></li>
+				</ul>
+
+				<ul class="links socials ">
+					<li><a href="#" class="icons facebook"></a></li>
+					<li><a href="#" class="icons instagram"></a></li>
+					<li><a href="#" class="icons printrest"></a></li>
+					<li><a href="#" class="icons twitter"></a></li>
+				</ul>
+			</div>
+		</nav>
+
+		<div class="headerImage" >
+			<a href="#"><img src="images/headerImages/Logo/logo.png" alt="image" ></a>
+		</div>
+	</header>
+
+		<main>
+			<section class="container">
+				<article>
+					<img src="images/mainImages/Bikes/bike1.jpg" alt="image" onclick="openModal('images/mainImages/Bikes/bike1.jpg')">
+					<h3 onclick="openModal('images/mainImages/Bikes/bike1.jpg')">Lorem Ipsum</h3>
+					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At suscipit obcaecati magni ab animi assumenda. Fugit repellendus corporis nam, nostrum soluta consectetur quasi suscipit obcaecati voluptatibus possimus saepe vel fugiat!</p>
+				</article>
+
+				<article>
+					<img src="images/mainImages/Bikes/bike2.jpg" alt="image" onclick="openModal('images/mainImages/Bikes/bike2.jpg')">
+					<h3 onclick="openModal('images/mainImages/Bikes/bike2.jpg')">Lorem Ipsum</h3>
+					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At suscipit obcaecati magni ab animi assumenda. Fugit repellendus corporis nam, nostrum soluta consectetur quasi suscipit obcaecati voluptatibus possimus saepe vel fugiat!</p>
+				</article>
+
+				<article>
+					<img src="images/mainImages/Bikes/bike3.jpg" alt="image" onclick="openModal('images/mainImages/Bikes/bike3.jpg')">
+					<h3 onclick="openModal('images/mainImages/Bikes/bike3.jpg')">Lorem Ipsum</h3>
+					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. At suscipit obcaecati magni ab animi assumenda. Fugit repellendus corporis nam, nostrum soluta consectetur quasi suscipit obcaecati voluptatibus possimus saepe vel fugiat!</p>
+				</article>
+			</section>
+		</main>
+
+		<footer>
+			<span class="copyright">&#169; 1990-2021 by abc.com, Inc.</span>
+		</footer>
+
+		<div class="modal" id="myModal" style="background-color: beige;">
+			<span class="close" onclick="closeModal()">&times;</span>
+			<img alt="image" class="modal-content" id="modalImg">
+		</div>
+
+		<script src="script.js"></script>
+</body>
+</html>

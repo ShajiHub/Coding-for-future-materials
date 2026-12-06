@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        *,html{
+            margin: 0;
+            box-sizing: border-box;
+
+        }
+        body{
+            font-family:  sans-serif, Cochin, Georgia;
+        }
+        /* header settings */
+     
+        .header-container{
+            display: flex;
+            /* justify-content: center; */
+            justify-content:space-around;
+            align-items: center;
+            background-color:#6495ed;
+            padding: 10px;
+        }
+        .header-container-child > a{
+            margin-left: 15px;
+            font-size: 20px;
+        }
+        /* .header-container > a{
+            margin-left: 15px;
+            font-size: 20px;
+           
+        } */
+        .site-logo{
+            height:80px;
+            width:120px;
+        }
+        
+       
+    </style>
+    <header id="header" class="header-container">
+       <div class="header-container-child">
+        <a href=""><img class="site-logo" src="assets\site-logo2.png" alt=""></a>
+       </div>
+       <div class="header-container-child">
+        
+        <a href="">Home</a>
+        <a href="">Services</a>
+        <a href="">About</a>
+        <a href="">Contact Us</a>
+       </div>
+
+       <div class="header-container-child">
+        
+        <a href="">Cart</a>
+        <a href="">Login</a>
+    
+       </div>
+    </header>
+</body>
+</html>

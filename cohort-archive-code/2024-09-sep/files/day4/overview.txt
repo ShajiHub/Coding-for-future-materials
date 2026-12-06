@@ -1,0 +1,35 @@
+important:
+
+naming convention
+clear code
+proper indentation
+comments - it will help the develepor understand the flow and program
+css is case sensitive 
+be cautious of class and indentationtry your best to use class for css
+
+our website theme:
+theme: travel agency
+Name: Ways travel
+color theme: 
+    primary color: green 
+    secondary color: dark-green
+    color: gray
+
+Margin and padding
+what is t r b l
+what happens if fixed width or height is there
+adding hyper links
+
+how to remove list styling
+how to align elements horizontally ex:inline
+how to give spacing between list items
+how to remove text decoration of anchor 
+
+what is dummy text 
+introducing lorem ipsum
+
+https://loremipsum.io/
+
+some UI/UX samples
+https://uxplanet.org/should-we-use-lorem-ipsum-in-product-design-f1a09b9fd3ec
+

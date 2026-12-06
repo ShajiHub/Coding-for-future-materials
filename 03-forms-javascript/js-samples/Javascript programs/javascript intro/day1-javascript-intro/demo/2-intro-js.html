@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro to JavaScript</title>
+
+    <!-- 
+        1. Script Tags
+    
+        To write JavaScript in an HTML page create a script tag. Any code which is inside of the opening and closing script tags will be read as JavaScript code.
+
+        Because script tags are classified as both meta content and flow content they can be placed in either the head tag or the body tag. Any JS code which should run before your HTML page loads should be placed in the head tag.
+    
+    -->
+
+    <script type="text/javascript">
+        // This is a JS comment
+        // JavaScript code goes here.
+    </script>
+
+</head>
+<body>
+    <header>
+        <h1>Intro to JavaScript</h1>
+    </header>
+
+    <main>
+        <p>Press F12 in Chrome or Firefox to open Developer Console</p>
+        <p>Mac Shortkeys: Command + Option + J</p>
+        <p>Windows Shortkeys: Control + Option + J</p>
+    </main>
+
+    <!-- 
+
+        Most of the time you want to put your script tags at the bottom of the page just before the closing body tag. Much of the time you'll want to use JS to alter your HTML or CSS. HTML pages are read from top to bottom. You would want all of your HTML and CSS to load before you try to alter it using JS. If you did not do this, then the JS may run before the HTML elements have loaded any many JS events may never be applied to them.
+
+        Another reason is if the JS is placed in the head of your page then the HTML can not load until the JS has loaded. Placing your JS at the bottom of the page will increase the loading speed of your site and will also increase your SEO ranking as a result. 
+
+     -->
+
+    <script>
+
+        // 2. Comments
+        // This is an inline JS comment
+
+        /*
+            Block JS comments
+            look like CSS comments and
+            can take up multiple lines
+        */
+
+        /*
+        
+        3. Functions:
+
+        Functions are a way of performing actions. They are like calculators for code.
+        They take in data, process it and then return a result.
+        Functions are referenced by a name, followed by a set of parentheses:
+        someFunction();
+
+        The user of a function can put data in the parentheses to change the result that the function results.
+
+        The data which goes in the parentheses is called a "parameter".
+
+        4. Alerts and Prompts
+        The alert() function allows us to display data in a dialog box.
+        It takes one parameter which is the data we want to display in the alert. 
+
+        */
+
+        // alert("Hello World!");
+
+        /*
+
+        Every line of code in JS should end with a semicolon. They are technically optional but it's considered best practice to use them to avoid unpredictable behaviour and errors.
+
+        5. Variables
+        We can store data in "variables" to use later.
+        Variables hold data whih could change or vary.
+
+        To declare a variable name write the let keyword and a name for the variable.
+        There are other keywords which are used to declare variables as well. 
+
+        */
+
+        let name;
+
+           /*
+                There are rules and conventions to naming variables in JavaScript:
+                1. Variable names must start with a letter(A-Z, a-z), underscore, or $. Do not start the name with a number.
+                2. After the first character, characters can be letters, numbers(0-9), underscores or $
+                4. Names are case-sensitive: somevariable, SOMEVARIABLE and SomeVariable are all different variables
+                5. When naming variables in JS there are two naming conventions which people tend to follow:
+                    Lower snake case: snake_case_looks_like_this
+                    Lower camel case: camelCaseLooksLikeThis
+                    * Lower camel case is the most popular convention in JS so we'll use that.
+
+                To assign a value to a variable just write the name of the variable followed
+                by the = sign and your value.
+            */
+
+            name = "Jaya";
+
+            // We can also declare the name of the variable and assign a value to it in the same line.
+
+            let favouriteColor = "Purple";
+
+    </script>
+
+    <!-- 
+        6. External JS Files
+
+        It is also possible to create an external file of just JS code which you can link to from your HTML file. You would save these as .js files and would link to them using a script tag with a "src" attribute.
+
+     -->
+
+     <script src="js/index.js"></script>
+    
+</body>
+</html>

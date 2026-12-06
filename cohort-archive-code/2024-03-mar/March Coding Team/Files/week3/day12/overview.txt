@@ -1,0 +1,13 @@
+Bootstrap buttons
+Footers
+How to add in page
+
+don't forget to add css and icons bootstrap reference
+
+How to edit the bootstrap code
+
+Adding form
+use/purpose of form
+input and text area
+
+how to do css

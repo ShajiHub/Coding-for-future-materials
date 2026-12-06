@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+.secTitles{
+    font-size:40px;
+    /* background-color: rgba(17, 14, 21,0.5); */
+    color:rgb(34, 22, 22);
+    padding:2px;
+    font-family: 'Kaushan Script', cursive;
+    letter-spacing: 10px;
+    font-weight: 400;
+}
+
+
+.titleStyle{
+    position:relative;
+   
+    /* -webkit-animation: movingTitle 5s ease-in-out infinite;
+    animation: movingTitle 5s ease-in-out infinite; */
+
+     /* intial delay for animation */
+     /* animation-delay: 5s; */
+    /* To start the animation . use the keyframe animation name */
+    -webkit-animation: movingTitle 3s ease-in-out ;/*different browser*/
+    animation: movingTitle 3s ease-in-out ;
+    /* To retain the end result of animation */
+    animation-fill-mode: forwards;
+    letter-spacing: 10px;
+    font-size:80px;
+    /* letter-spacing: 40px; */
+    color:green;
+    font-weight: 900;
+    text-shadow:3px 3px 3px rgb(32, 32, 20),8px 8px 5px rgb(199, 250, 205);
+    /* text-shadow:5px 15px 6px rgba(0, 0, 0,0.5), 10px 15px 14px rgba(9, 16, 206,0.8); */
+}
+@-webkit-keyframes movingTitle{
+    from {top: 0;}
+    to {
+        top:550px;
+      
+        letter-spacing: 50px;
+    }
+    }
+
+    @keyframes movingTitle{
+        from {top: 0;}
+        to {
+            top:550px;
+       
+            letter-spacing: 50px;
+        }
+    } 
+/* @-webkit-keyframes movingTitle{
+from {left: 0px;}
+to {left:300px;}
+}
+
+@keyframes movingTitle{
+    from {left: 0px;}
+    to {left:300px;}
+}  */
+    </style>
+</head>
+<body>
+    <span class="secTitles titleStyle">Animation</span>
+</body>
+</html>

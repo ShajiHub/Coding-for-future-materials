@@ -1,0 +1,20 @@
+create external css
+connect with external css
+absolute path
+relative path
+
+Placeholder images
+Lorem ipsum text
+align elements like text-align-center,left
+
+global settings/ by default add this before creating css file
+*,html{
+    margin:0;
+    box-sizing:border-box;
+}
+
+having more than one class for the same element
+why more than one id for same element will not work?
+
+Difference between padding and margin
+How the t r b l works in margin and padding

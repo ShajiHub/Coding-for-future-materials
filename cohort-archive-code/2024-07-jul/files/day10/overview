@@ -1,0 +1,16 @@
+when you are aligning elements always check about block-level or inline elements
+
+explored form elements
+
+label
+input
+textarea
+inline element within blockelement
+
+purpose of forma
+basic validation / required
+
+type: text,email,textarea,password,file
+
+https://www.w3schools.com/html/html_forms.asp
+

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relative | absolute | positioning</title>
+</head>
+<body>
+    <style>
+        .box{
+            height: 250px;
+            width:250px;
+            border: 3px dotted black;
+        }
+        .box1{
+            /* position: relative; */
+            position: absolute;
+            background-color: #ff0000;
+        }
+        .box2{
+            /* position: relative; */
+            position: absolute;
+            left:100px;
+            top:100px;
+            background-color: #267338;
+        }
+        .box3{
+            /* position: relative; */
+            position: absolute;
+            left:150px;
+            top:150px;
+            background-color: #4000ff;
+        }
+        .box4{
+            /* position: relative; */
+            position: absolute;
+            /* left:200px; */
+            top:200px;
+            right:10px;
+            background-color: #aab66b;
+        }
+      
+    </style>
+    <div id="b1" class="box box1">box1</div>
+    <div id="b2" class="box box2">box2</div>
+    <div id="b3" class="box box3">box3</div>
+    <h1 id="b4" class=" box4">box4</h1>
+</body>
+</html>

@@ -1,0 +1,27 @@
+what is VSCode
+Theme settings
+purpose: light weight, intellisense, cross platform compatibility, extension support, github...
+html structure and syntax
+
+parent child relationship
+<html> grand parent
+    <head> parent
+        <title></title> child for head tag / grand child for html tag
+    </head>
+    <body>
+        <h1>Hello</h1>
+    </body>
+</html> 
+
+indendation - readability
+comments
+namin convention
+how to run (interpret/compile)
+
+live server to run the code - recommended
+
+what is head and body
+meta information and the context of the page
+
+purpose of headings
+how it affets the search terms in search engines

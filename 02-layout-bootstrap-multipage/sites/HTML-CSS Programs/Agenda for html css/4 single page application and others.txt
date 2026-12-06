@@ -1,0 +1,56 @@
+      HTML(structure)
+      CSS(styling)
+
+      attributes - go in opening tag
+        src href rel id class title
+        alt 
+      properties - go in css 
+        width: 300px;
+
+      code format(indentation)
+      syntax(spelling and CaSe)
+
+      camel:
+        milesPerGallonAmericanUnits
+        mpgau - not clever 
+      
+      pascal:
+        GetAge GetName
+      
+      snake case:
+        miles_per_gallon_american_units
+      
+      ALL_CAPS: // when it's a constant
+        MILES_PER_GALLON
+        TAX_RATE = 2
+        PI = 3.1416
+      
+      naming things - be clear 😄
+
+      margin - outside
+      border - takes space from inside
+
+      background - can be colors or images
+      img - takes up space!
+
+      css shortcuts - remember
+        T - R - B - L = trouble!
+
+        margin-left: 5px;
+        margin-right: 5px;
+        margin-top: 5px;
+        margin-bottom: 5px;
+
+        margin: 5px; // t r b l
+
+
+--- Padding and scroll behaviour :
+
+      padding? - on the inside
+          => the box model
+      scroll behaivor:
+        smooth scroll
+      linking to sections on a page
+        SPA = single page application
+
+      

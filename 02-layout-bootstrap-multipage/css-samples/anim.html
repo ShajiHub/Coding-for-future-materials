@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style> 
+.box {
+  width: 200px;
+  height: 200px;
+  background-color: #2600ff;
+  animation-name: change_bg;
+  animation-duration: 4s;
+  /* retain the animation */
+
+  /* to retain end effect */
+  animation-fill-mode: forwards;   
+  /* animation-fill-mode: both;  */
+}
+.test {
+  width: 200px;
+  height: 200px;
+  background-color: #28acdc;
+  animation-name: change_mul_bg;
+  animation-delay:4s;
+  animation-duration: 2s;
+  animation-iteration-count: 3;
+  /* for infinite loop */
+  /* animation-iteration-count: infinite; */
+
+  /* to retain end result of animation */
+  animation-fill-mode: forwards;   
+
+  /* to reverse animation */
+  /* animation-direction: reverse; */
+
+  /* -webkit-animation-fill-mode: forwards; */
+   /* Chrome 16+, Safari 4+ */
+  /* -moz-animation-fill-mode: forwards;   */
+    /* FF 5+ */
+  /* -o-animation-fill-mode: forwards;   */
+      /* Not implemented yet */
+  /* -ms-animation-fill-mode: forwards;    */
+    /* IE 10+ */
+
+  margin-top: 20px;
+}
+
+.spin{
+    width: 100px;
+    height: 100px;
+    background-color: #28acdc;
+    /* animation:spin 4s linear infinite; */
+    margin: 60px;
+    padding:20px;
+    display:inline;
+    vertical-align: middle;
+}
+
+.move{
+    width: 200px;
+    height: 200px;
+    background-color: #28dc31;
+    animation-name:movediv;
+    animation-duration: 4s;
+    margin-top: 50px;
+    position: relative;
+    left:10px;
+}
+.text_anim{
+    font-size: 50px;
+    text-transform: uppercase;
+   
+    animation-name:textanim;
+    animation-delay: 4s;
+    animation-duration: 4s;
+    animation-fill-mode: forwards; 
+    position:relative;
+    left:0px;
+}
+
+@keyframes change_bg {
+  from {background-color: #4b1fbc;}
+  to {background-color: #e5f491;}
+}
+
+@keyframes change_mul_bg {
+  0%   {background-color: red;}
+  25%  {background-color: yellow;}
+  50%  {background-color: green;}
+  100% {background-color: blue;}
+}
+
+@keyframes spin {
+    100% { 
+        -webkit-transform: rotate(360deg); 
+        transform:rotate(360deg); 
+    } 
+}
+
+@keyframes movediv {
+  from {left:0px;}
+  to {left:100px;}
+}
+
+@keyframes textanim{
+from{
+    text-transform: uppercase;
+    left:0px;
+}
+to{
+    text-transform: lowercase;
+    letter-spacing: 20px;
+    left:100px;
+}
+}
+</style>
+</head>
+<body>
+
+
+<div class="box">change bg</div>
+<div class="test">change bg</div>
+<div class="spin">spin</div>
+<div class="move">move</div>
+<div class="text_anim">text</div>
+
+</body>
+</html>
+
+

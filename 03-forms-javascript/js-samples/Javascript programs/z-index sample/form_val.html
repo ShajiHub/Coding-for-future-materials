@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+    <style>
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h2>Registration Form</h2>
+    <form id="registrationForm" action="" onsubmit="return validateform()" method="POST">
+  
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email"><br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password"><br><br>
+
+        <input type="submit" value="Register">
+        <!-- <button type="submit" onclick="validateForm()">Submit</button> -->
+        <div id="errorMessages" class="error"></div>
+    </form>
+
+    <script>
+        function validateForm() {
+            let isValid = true;
+            let errorMessages = [];
+
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const errorMessageElement = document.getElementById('errorMessages');
+
+            // Clear previous error messages
+            errorMessageElement.innerHTML = '';
+
+            // Name validation
+            if (name.trim() === '') {
+                isValid = false;
+                errorMessages.push('Name is required.');
+            }
+
+            // Email validation
+            const emailPattern = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,6}$/;
+            if (!emailPattern.test(email)) {
+                isValid = false;
+                errorMessages.push('Enter a valid email address.');
+            }
+
+        
+
+            // Password length validation
+            if (password.length < 8) {
+                isValid = false;
+                errorMessages.push('Password must be at least 8 characters long.');
+            }
+
+            // Uppercase letter validation
+            const upperCasePattern = /[A-Z]/;
+            if (!upperCasePattern.test(password)) {
+                isValid = false;
+                errorMessages.push('Password must contain at least one uppercase letter.');
+            }
+
+            // Lowercase letter validation
+            const lowerCasePattern = /[a-z]/;
+            if (!lowerCasePattern.test(password)) {
+                isValid = false;
+                errorMessages.push('Password must contain at least one lowercase letter.');
+            }
+
+            // Digit validation
+            const digitPattern = /[0-9]/;
+            if (!digitPattern.test(password)) {
+                isValid = false;
+                errorMessages.push('Password must contain at least one number.');
+            }
+
+            // Special character validation
+            const specialCharPattern = /[!@#$%^&*(),.?":{}|<>]/;
+            if (!specialCharPattern.test(password)) {
+                isValid = false;
+                errorMessages.push('Password must contain at least one special character.');
+            }
+
+
+
+            // Display error messages
+            if (!isValid) {
+                errorMessageElement.innerHTML = errorMessages.join('<br>');
+            }
+
+            return isValid;
+          
+            
+        }
+    </script>
+</body>
+</html>

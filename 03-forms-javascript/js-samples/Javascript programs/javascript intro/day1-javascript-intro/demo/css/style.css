@@ -1,0 +1,29 @@
+body {
+    text-align: center;
+}
+
+/* Target a CLASS */
+.supplies {
+    border: 1px solid red;
+    width: 60%;
+    margin: auto;
+    margin-bottom: 50px;
+}
+
+.morningsteps {
+    width: 400px;
+    margin: auto;
+}
+
+/* Target an ID */
+#step1 {
+    color: blue;
+}
+
+#step2 {
+    color: magenta;
+}
+
+#step3 {
+    color: purple;
+}

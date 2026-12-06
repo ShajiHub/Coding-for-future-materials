@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Navbar</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        nav {
+            background-color: #333;
+            padding: 10px;
+        }
+
+        ul {
+            padding: 0;
+            margin: 0;
+        }
+
+        ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+
+        ul li a {
+            color: white;
+            font-size: 12px;
+            padding: 5px;
+        }
+
+        ul li a:hover {
+            background-color: #575757;
+            border-radius: 5px;
+        }
+
+        ol {
+            padding-left: 20px;
+            margin-top: 5px;
+        }
+
+        ol li {
+            margin-top: 5px;
+        }
+
+        ol li a {
+            font-size: 10px;
+            color: #ddd;
+        }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a>
+                <ol>
+                    <li><a href="#">Web Development</a></li>
+                    <li><a href="#">SEO</a></li>
+                    <li><a href="#">Design</a></li>
+                </ol>
+            </li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #signup{
+            display: none;
+        }
+        .contactSettings{
+            background-color: #f6b2b2;
+            position: relative;
+            width:40%;
+           
+            border: 1px solid black;
+            text-align: center;
+            left:0;
+            right:0;
+            margin: auto; 
+            margin-top: 40px;
+       
+          
+           
+            
+        }
+        
+        .contactForm{
+    
+            width: 75%;
+            padding:10px;
+            margin: auto; 
+            margin-top: 5px;
+            /* margin-bottom: 20px; */
+
+        
+        }
+
+        .contactForm > input[type=text],input[type=email],input[type=password]{
+            width:95%;
+            font-size: 18px;
+            border: 1px solid rgb(120, 115, 115);
+            border-radius: 2px;
+            padding:2px;
+            margin-bottom: 5px;
+        }
+
+        .contactForm > textarea{
+            width:75%;
+            font-size: 18px;
+            border: 1px solid rgb(120, 115, 115);
+            border-radius: 2px;
+            padding:2px;
+            margin-bottom: 5px;
+        }
+        .contactForm > label{
+            font-size: larger;
+            font-weight: 700;
+        }
+        .contactSettings> h1{
+            text-align: center;
+            color: #911919;
+          
+        }
+        .xmark{
+            text-align: right;
+            font-size: 35px;
+            padding: 2px;
+            margin: 15px;
+            color: #911919;
+            float: right;
+            font-weight: bold;
+        }
+        .xmark:hover{
+            color: black;
+
+        }
+    </style>
+</head>
+<body>
+    <header class="headSettings">
+        <nav class="navSettings">
+            <img class="site_logo" src="assets\site-logo.jpg" alt="site logo">
+            <a href="#Home">Home</a>
+            <a href="#Services">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="#About">About</a>
+            <a href="#Prod">Products</a>
+            <a href="#Contact">Contact</a>
+            <a href="#signup" onclick="document.getElementById('signup').style.display='block'">Sign Up</a>
+            <a href="#login">Login</a>
+
+        </nav>
+       
+    </header>
+    <div id="signup" class="contactSettings">
+       
+        <span class="xmark" onclick="document.getElementById('signup').style.display='none'" >&times;</span>
+        <br><br><br>
+        <h1>Sign Up Form</h1>
+        <form class="contactForm" action="" method="POST">
+            
+            <label for="">First name</label><br>
+            <input type="text" name="u_fname" placeholder="Enter First name..." id="" required><br>
+            <label for="">Last name</label><br>
+            <input type="text" name="u_lname" placeholder="Enter Last name..." id="" required><br>
+            <label for="">Email</label><br>
+            <input type="email" name="u_email" placeholder="Enter Email..." id="" required><br>
+            <label for="">Password</label><br>
+            <input type="password" name="u_sub" placeholder="Enter your password..." id=""><br>
+                        
+            <!-- for bootstrap button -->
+            <button type="submit" class="btn btn-primary">Submit</button>
+            <!-- <button class="cbutton" type="submit">Submit</button> -->
+        </form>
+   
+             
+</div>
+</body>
+</html>

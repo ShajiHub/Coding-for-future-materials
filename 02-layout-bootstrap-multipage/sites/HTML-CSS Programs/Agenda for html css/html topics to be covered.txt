@@ -1,0 +1,9 @@
+Html structure
+parent child relationship
+colors and backgrounds
+css: how to use different type of style sheet(inline, internal, external)
+borders
+font and text
+tables and forms
+iframe(YT videos)
+map

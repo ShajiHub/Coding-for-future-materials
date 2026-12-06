@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch-Demo</title>
+</head>
+<body>
+    <style>
+        /* this part is for css*/
+    </style>
+    <h1 class="heading-text">Switch Demo - Finding a day name</h1>
+    <input type="text" class="user-input" name="search" id="user-input">
+    <!-- whatever comes from input comes as string you have to convert it's datatype based on need -->
+    <!-- name will be used in script and making connection with database table columns-->
+     <!-- onclick is a event handling -->
+      <!-- dayFinder() is a function -->
+    <button onclick="dayFinder()">Show Day</button>
+    <p id="day-name" class="day-name">Sample info</p>
+    <script>
+        // this place understands only javascript
+        // it will also understand css and html
+        
+        // let user-input = 6;
+
+        // function dayFinder(){
+        dayFinder = () => { // This arrow function from ES6
+            let user_value = document.getElementById("user-input").value;
+            let day_result = document.getElementById("day-name");
+            // parser - dtatype converter 
+            // parseFloat - this is for float value conversion
+            //  parseInt - converts the value to number
+            
+            switch(parseInt(user_value)){
+            case 1:
+                    day_result.innerHTML = "It's Monday"
+                    console.log("It's Monday");
+                    break;
+            case 2:
+                    day_result.innerHTML = "It's Tuesday"
+                    console.log("It's Tuesday");
+                    break;
+            case 3:
+                    day_result.innerHTML = "It's Wednesday"
+                    console.log("It's Wednesday");
+                    break;
+            case 4:
+                    day_result.innerHTML = "It's Thursday"
+                    console.log("It's Thursday");
+                    break;
+            case 5:
+                     day_result.innerHTML = "It's Friday"
+                    console.log("It's Friday");
+                    break;
+            case 6:
+                    day_result.innerHTML = "It's Saturday"
+                    console.log("It's Saturday");
+                    break;
+            case 7:
+                    day_result.innerHTML = "It's Sunday"
+                    // console.log("It's Sunday");
+                    break;
+            default:
+                    day_result.innerHTML = "Please provide numbers between 1 and 7"
+                    console.log("Please provide numbers between 1 and 7");
+                    break;
+        }
+        }
+        
+
+
+    </script>
+    
+</body>
+</html>

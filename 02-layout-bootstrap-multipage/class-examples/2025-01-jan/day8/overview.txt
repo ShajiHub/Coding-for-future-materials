@@ -1,0 +1,38 @@
+model website: https://www.walmart.ca/en
+primary color: navy blue - #023c66
+secondary color: #f1c40f, #717d7e 
+third color: #aeb6bf 
+
+Finalized website name: Maxo Wholesale
+
+remove background: https://www.remove.bg/
+
+for png:
+freepick or pngtree
+
+for images and videos:
+pexels
+
+adding sub menu
+understanding position:absolute and z-index for submenu
+blocking/unblocking submenu
+
+center menu using align-items
+
+using google font
+how to include font reference and add font family from google font embed code to css
+
+font shadow
+
+        /* text-shadow: [h-offset] [v-offset] [blur] color */
+        /* positive negative values used to change the direction of shadow */
+        /* blur is to smudge or smoothen the shadow */
+        /* h-offset and v-offset used for length of shadow */
+
+
+justify-content and align-items works as a combo with display
+  display: flex;
+    justify-content:space-around; /* Horizontally centers*/
+    align-items: center; /* vertically centers*/
+
+to regularly align any container element use text-align

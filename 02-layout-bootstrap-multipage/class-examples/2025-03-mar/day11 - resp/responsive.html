@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .box1{
+            height:400px;
+            width:50%;
+            background-color: #ff0000;
+            font-size: 80px;
+            color:#ffff00;
+        }
+        .box2{
+            height: 800px;
+            width:70%;
+            background-color: #84dd84;
+            font-size: 40px;
+            color:#008000;
+            
+        }
+        @media only screen and (max-width:800px){
+            .box1{
+            height:200px;
+            width:20%;
+            background-color: #493fd8;
+            font-size: 40px;
+           
+        }
+    }
+        @media only screen and (max-width:300px){
+            .box1{
+        
+            background-color: #3fadd8;
+            font-size: 20px;
+           
+        }
+        .box2{
+            height: 300px;
+            width:30%;
+            background-color: #b1ae0b;
+         
+            
+        }
+     
+     
+        }
+        @media print{
+            .box1,.box2{
+                color:red;
+            }
+        }
+
+    </style>
+    <div class="box box1">sample 1</div>
+    <div class="box box2">sample 2</div>
+</body>
+</html>

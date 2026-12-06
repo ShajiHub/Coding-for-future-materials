@@ -1,0 +1,31 @@
+our website theme:
+theme: travel agency
+Name: Ways travel
+color theme: 
+    primary color: green 
+    secondary color: dark-green
+    color: gray
+
+cornflower blue: #6495ED
+Pistachio: #93C572
+Nyanza: #ECFFDC
+
+for color codes:
+https://htmlcolorcodes.com/colors/shades-of-green/
+
+positioning: relative and absolute
+menu and sub menu
+how to align sub menu next to parent
+how to block and display sub menu while hovering over menu-item
+
+learn what is hex and rgb color code
+
+position like relative/absolute align items by using left,right,text-align,top, bottom
+
+for css:
+
+https://css-tricks.com/two-css-properties-for-trimming-text-box-whitespace/
+for flex:
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
+for grid:
+https://css-tricks.com/snippets/css/complete-guide-grid/

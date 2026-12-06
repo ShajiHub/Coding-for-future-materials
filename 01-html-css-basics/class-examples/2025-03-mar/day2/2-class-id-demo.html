@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- internal css -->
+    <style>
+        /* css is case sensitive */
+        /* element selector */
+        div{
+            text-align: center;
+            font-size: 40px;
+        }
+        /* id selector - we use # */
+
+        /* #text_one{
+            color:red;
+        }
+
+        #text_three{
+            color:green;
+        } */
+
+        /* class selector */
+        .t1,.t2,.t3{
+            /* color:orange !important; */
+            
+            color:orange;
+            background-color: yellow;
+        }
+      
+       
+        /* {
+            background-color: #aed686;
+            font-weight: 600;
+        } */
+        /* .text_msg{
+          color: #5454e3;
+        }  */
+        .t1 > b{
+            font-size: 70px;
+        }
+
+    </style>
+    <!-- id's are unique -->
+     <!-- class can be more than one -->
+    <!-- <div id="text_one" class="t1 text_msg" style="color:blue;">text1</div> -->
+     <h1>ID and CLASS selectors Demo</h1>
+    <div id="text_one" class="t1 text_msg txt1 tt1" ><b>text1</b></div>
+    <div id="text_two" class="t2 text_msg text3_msg">text2</div>
+    <div id="text_three" class="t3 text_msg">text3</div>
+
+    <!-- dominent order
+    inline css
+     id selector
+     class selector
+     element selector-->
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>element scope</title>
+</head>
+<body>
+    <style>
+        div{
+            background-color: #6b6bd4;
+            text-align: center;
+        }
+        p{
+            background-color: #6bd489;
+        }
+        span{
+            background-color: #d0e110;
+            text-align: center;
+        }
+        .div2{
+            height: 100px;
+            text-align: center;
+            line-height: 100px;
+            /* height and line-height has to be same */
+            background-color: #84ceb5;
+        }
+    </style>
+    <h1>element scope</h1>
+    <div>div element</div>
+    <p>p tag</p>
+    <span>span</span>
+
+    <div class="div2">
+        some text
+    </div>
+</body>
+</html>

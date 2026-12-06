@@ -1,0 +1,123 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mogra&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&display=swap');
+*,html{
+    box-sizing: border-box;
+    margin:0;
+}
+/* start of nav settings */
+.navSettings{
+
+    background-color: #f7f1ef;
+    /* height:50px; */
+    text-align: center;
+    width: 100%;
+    position: relative;
+}
+.navSettings > a{
+    font-family: 'Kanit', sans-serif;
+    font-size: 25px;
+    padding: 0 10px;
+    text-decoration: none;
+    color:rgb(27, 147, 27);
+    font-weight: 800;
+}
+.navSettings > a:hover{
+    background-color: #e2e7cf;
+    color: rgb(47, 72, 72);
+}
+/* end of nav settings */
+
+/* start of main settings */
+.mainSettings{
+    background-color: rgb(246, 246, 244);
+    position: relative;
+    width: 100%;
+    margin: auto;
+    overflow: hidden;
+}
+
+.mainSettings >.appearance{
+    height:600px;
+    box-shadow: 6px 8px 3px rgb(185, 170, 170);
+    
+}
+
+.mainSettings > #part1 {
+    width: 100%;
+    font-size: 20px;
+    height:800px;
+ }
+
+.mainSettings > .partition > .siteTitle {
+    position: absolute;
+    font-size: 100px;
+    letter-spacing: 10px;
+    text-align: center;
+
+    left: 0;
+    right: 0;
+    margin: auto;
+    color:rgb(232, 231, 160);
+    /* font-family: 'Fira Sans', sans-serif; */
+    font-family: 'Amatic SC', cursive;
+    text-shadow: 2px 2px 5px rgb(37, 35, 16) ,2px 2px 2px rgb(103, 12, 29), 3px 3px 10px rgb(199, 201, 207);
+    background-color: rgba(0, 0, 0, 0.3);
+    /* padding-top:10px; */
+
+}
+.mainSettings > #part1 > .siteImage{
+    position: absolute;
+    /* height:700px; */
+    width:100%;
+    
+    background-size:contain;
+   
+}
+
+.mainSettings > .part3Setting{
+    width:80%;
+    /* height:500px; */
+    background-color: rgb(186, 192, 191);
+    margin: auto;
+}
+.mainSettings > #part2{
+    width: 95%;
+    padding: 20px;
+    padding-top: 50px;
+    margin: auto;
+    margin-top: 20px;
+    font-size: 20px;
+    line-height:50px;
+    background-color: rgb(237, 185, 74);
+}
+.mainSettings >#part3 > .borderStyles{
+
+    border: 20px solid black;
+    height:450px;
+    padding: 50px;
+    margin: 25px 5px;
+    border-image-source:url('../assets/siteBkg1.jpg');
+    border-image-slice: 5%;
+    border-image-width: 5%;
+}
+
+/* end of main settings */
+
+/* footer settings */
+.footSettings{
+height:350px;
+padding: 50px;
+text-align: center;
+font-size: 30px;
+/* bottom: 0;
+position:fixed; */
+background-color: #393f3f;
+width: 100%;
+}
+/* end of footer settings */
+.fColor{
+    color: beige;
+}

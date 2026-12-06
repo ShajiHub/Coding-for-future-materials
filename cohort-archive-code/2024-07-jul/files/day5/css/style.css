@@ -1,0 +1,70 @@
+/* external CSS */
+*,html{
+    margin: 0;
+    box-sizing: border-box;
+}
+/* nav settings */
+    .navSettings{
+        background-color: black;
+        color:white;
+    }
+    
+    .navSettings > a{
+        color:white;
+        text-decoration: none;
+        margin: 20px;
+        font-weight: 800;
+      
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial;
+    }
+   
+   .navSettings > a:nth-child(5){
+        color:red;
+    } 
+
+   
+/* end of nav settings */
+
+/* header settings */
+        
+        .headerSettings{
+            height:200px;
+            background-color: #a9bce8;
+        
+        }
+        .headerSettings > p{
+            color:blue;
+        }
+        p:nth-child(6){
+            color:rgb(46, 169, 83);
+        }
+        p.last{
+            color:pink;
+        }
+        /* site name and info align settings */
+        .alignSettings{
+            text-align: center;
+            color: #3a093a;
+        }
+        /* end of align settings */
+
+/* end of header settings */
+
+
+
+/* main element settings */
+        .mainSettings{
+            height:600px;
+            background-color: rgb(193, 234, 193);
+        }
+
+      
+/* end of main settings */
+
+
+/* footer settings */
+        .footSettings{
+            height:80px;
+            background-color: rgb(220, 219, 243);
+        }
+/* end of footer settings */

@@ -1,0 +1,29 @@
+what is VSCode?
+IDE
+Theme settings
+purpose?
+lightweight
+intellisense
+cross platform support
+extension support
+github...
+
+understand different programming language syntax:
+
+https://www.studytonight.com/post/printing-hello-world-in-different-programming-languages
+
+html structure
+
+Parent child relationship
+indendation
+comments
+readability
+proper naming convenstion
+
+how to run (interpret/compile)
+
+live server to run the code
+
+Difference between head and body
+
+meta information and context of the page

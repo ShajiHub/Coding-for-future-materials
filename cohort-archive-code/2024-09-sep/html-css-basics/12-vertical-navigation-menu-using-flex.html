@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vertical Navigation Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex; /* Enable flexbox for the body */
+        }
+
+        /* Sidebar styles */
+        .sidebar {
+            display: flex;               /* Enable flexbox */
+            flex-direction: column;      /* Stack items vertically */
+            background-color: #333;      /* Dark background color */
+            width: 200px;                /* Fixed width */
+            padding: 10px;               /* Padding around items */
+        }
+
+        /* Navigation item styles */
+        .nav-item {
+            color: white;                /* Text color */
+            padding: 14px 20px;         /* Padding for each item */
+            text-decoration: none;       /* Remove underline from links */
+            margin: 5px 0;              /* Margin between items */
+            border-radius: 4px;         /* Rounded corners */
+            transition: background 0.3s; /* Smooth background transition */
+        }
+
+        /* Change color on hover */
+        .nav-item:hover {
+            background-color: #575757;   /* Darker background on hover */
+        }
+
+        /* Main content styles */
+        .content {
+            padding: 20px;               /* Padding for content */
+            flex-grow: 1;                /* Take remaining space */
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <a href="#home" class="nav-item">Home</a>
+        <a href="#about" class="nav-item">About</a>
+        <a href="#services" class="nav-item">Services</a>
+        <a href="#contact" class="nav-item">Contact</a>
+    </div>
+
+    <div class="content">
+        <h1>Welcome to Our Website</h1>
+        <p>This is an example of a vertical navigation menu using Flexbox.</p>
+    </div>
+</body>
+</html>
+
+<!-- 
+HTML Structure:
+
+A <div class="sidebar"> contains the vertical navigation links created using <a> tags with the class nav-item.
+A <div class="content"> is used to hold the main content of the page.
+CSS Styles:
+
+Flexbox Setup: The body uses display: flex; to create a flex container, allowing the sidebar and content to sit side by side.
+Vertical Layout: The .sidebar class uses flex-direction: column; to stack the navigation items vertically.
+Background and Width: The sidebar has a fixed width of 200px and a dark background color.
+Link Styling: The .nav-item class styles the links with white text, padding, margin, and rounded corners. The transition property adds a smooth effect when the background color changes.
+Hover Effect: The :hover pseudo-class changes the background color of the links when hovered over.
+Content Area:
+
+The .content class uses flex-grow: 1; to fill the remaining space in the flex container, ensuring it adjusts as the window resizes. -->

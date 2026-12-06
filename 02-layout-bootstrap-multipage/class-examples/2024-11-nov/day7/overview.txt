@@ -1,0 +1,23 @@
+worked on menu
+top,main and bottom menu
+on top 4 divs with different content and arranging them horizontally using display:flex
+making submenu display from none to block
+making anchor tag menu item to go block along with positioning absolute
+
+emojis:
+https://www.w3schools.com/html/html_emojis.asp
+
+entities:
+https://www.w3schools.com/html/html_entities.asp
+
+worked on center and bottom menu
+
+again using display: flex center item using jusstify-content:center but adding the space between anchor elements using margin
+
+added the fonts from google fonts. how to import and add font family 
+text - shadow to pop out the text example: logo
+
+
+How to remove the ouline of input element
+
+added entities

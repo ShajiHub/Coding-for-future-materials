@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+    
+ <script>
+   document.getElementById("dayNum").style.backgroundColor = "green";
+    
+    function dayFinder(){
+
+    // document.getElementById("dayNum").style.backgroundColor = "Yellow";
+    
+    let disp = document.getElementById("dayNum");
+    // disp.style.backgroundColor = "Yellow";
+    disp.style.cssText = "color:#FF0000; font-size:2em; text-align:center;";
+
+//     disp.setAttribute(
+//   "style",
+//   "color: blue; font-size: 2em; text-align: center"
+// );
+    // let dayNumber = parseInt(document.getElementById("dayNum").value);
+    let dayNumber = document.getElementById("dayNum").value;
+
+    let printInfo = document.getElementById("printDayInfo");
+   
+    // printInfo.style.backgroundColor = "red";
+    // let day_num = 4;
+
+    switch(parseInt(dayNumber)){
+    case 1:
+        printInfo.innerHTML= "Today is Monday!";
+        break;
+    case 2:
+        printInfo.innerHTML= "Today is Tuesday!";
+        break;
+    case 3:
+        printInfo.innerHTML= "Today is Wednesday!";
+        break;
+    case 4:
+        printInfo.innerHTML= "Today is Thursday!";
+        break;
+    case 5:
+        printInfo.innerHTML= "Today is Friday!";
+        break;
+    case 6:
+        printInfo.innerHTML= "Today is Saturday!";
+        break;
+    case 7:
+        printInfo.innerHTML= "Today is Sunday!";
+        break;
+    default:
+        printInfo.innerHTML= "Invalid number";
+        break;    
+}
+    }
+
+
+ </script>  
+
+<label for="">Enter your day:</label><br><br>
+<input type="text" id="dayNum" placeholder="Enter a value between 1 - 7"><br>
+<span id="printDayInfo"></span><br><br>
+<button onclick="dayFinder()">Get day</button>
+
+
+
+</body>
+</html>

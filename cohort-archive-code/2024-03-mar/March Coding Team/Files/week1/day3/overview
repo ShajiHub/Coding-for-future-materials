@@ -1,0 +1,23 @@
+Creating webpage
+understanding it's partition
+
+split into
+    1.nav
+    2.main
+    3.footer
+
+how to add css
+    inline css
+    internal css
+
+Internal css:
+    1. element name: it's gonna replace everthing around your webpage/website
+    2. id: if you want to uniqly identify that element alone
+    3. class: We can have more than class. not unique but you can use it for one element alone.
+
+dominant ones:
+inline css
+id name
+class name
+element name
+top down approach

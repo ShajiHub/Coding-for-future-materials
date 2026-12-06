@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>onmouseover event</title>
+</head>
+<body>
+    <h1>Learning onmouseover event</h1>
+    <span id="info" onmouseover="change_color()">When you hover over this text. The color will change</span>
+  
+    <!-- internal script -->
+    <script>
+        change_color =() =>{
+            // styling using javascript
+            // document.getElementById("info").style.color = "green";
+
+            let c_color = document.getElementById("info");
+            c_color.style.color = "green";
+            c_color.style.backgroundColor = "yellow";
+            // The following way will not work
+            // .info{
+            //     color:"yellow";
+            // }
+        }
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root{
+    --color1: #ae8fe0;
+    --color2: #ea5479;
+    --color3: #71d599;
+    --color4: #e3eea1;
+  }
+       
+.box{
+    width:200px;
+    height:200px;
+    margin:25px;
+    border:1px solid black;
+    border-radius: 3px;
+    float: left;
+    
+}
+/* box-shadow: h-offset v-offset blur spread color; */
+.box1{
+    box-shadow: 1px 1px 8px rgba(123, 99, 99, 0.8), -1px -1px 8px rgba(123, 99, 99, 0.8);  
+}
+.box2{
+    box-shadow: 0 0 10px rgba(123, 99, 99, 0.8); 
+}
+.box3{
+     /* inset box-shadow */
+    box-shadow: 0 0 8px inset rgba(123, 99, 99, 0.8); }
+.box4{
+     /* Box shadow on all sides */
+     box-shadow: 0 0 10px 5px #bb2b2b;
+}
+.box5{
+    /* Box shadow with different color on all sides */
+    box-shadow: 
+    10px 0px 5px 0px var(--color1),
+    0px 10px 5px 0px var(--color2),
+    -10px 0px 5px 0px var(--color3),
+    0px -10px 5px 0px var(--color4); 
+}
+    </style>
+</head>
+<body>
+    <div class="box box1"></div>
+    <div class="box box2"></div>
+    <div class="box box3"></div>
+    <div class="box box4"></div>
+    <div class="box box5"></div>
+</body>
+</html>

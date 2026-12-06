@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Ceviche+One&display=swap');
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+#themeBtn{
+    border-color: #1878f7;
+    border-radius:3px ;
+    box-shadow: 2px 2px 0 #09134e, 0 0 20px 5px #7b92df;
+    display: block;
+}
+h6{
+    position: absolute;
+    text-align: right;
+    top: 100px;
+    right: 16px;
+}
+.light {
+    background-color: rgb(240, 235, 235);
+    color:#142136;
+}
+
+.dark {
+    background-color: rgb(27, 26, 26);
+    color: white;
+    
+  }
+
+body {
+    width: 100%;
+    height: 100vh;
+    font-size: 1.6rem;
+    font-weight: 600;
+    background: #333;
+    color:#ffffff;
+}
+header {
+    width: 100%;
+    height: 300px;
+    padding: 100px;
+    border-bottom: 2px solid #555;
+}
+    #themeBtn {
+        width: 64px;
+        position: absolute;
+        top: 23px;
+        right: 23px
+    }
+nav {
+    width: 100%;
+    height: 100px;
+    padding: 21px;
+    text-align: center;
+    border-bottom: 2px solid #555;
+}
+    nav a {
+        color: rgb(20, 17, 17);
+        font-family: 'Ceviche One', cursive;
+        text-decoration: none;
+        font-size: 3rem;
+        font-weight: 700;
+        margin: 0 13px;
+    }
+        nav a:hover {
+            color: #1878f7;
+          
+            text-shadow: 1px 1px 2px #111;
+        }
+main {
+    width: 100%;
+    height: 700px;
+    padding: 100px;
+    border-bottom: 2px solid #555;
+}
+footer {
+    width: 100%;
+    height: 150px;
+    padding-top: 23px;
+    text-align: center;
+    font-size: 1.1rem;
+}

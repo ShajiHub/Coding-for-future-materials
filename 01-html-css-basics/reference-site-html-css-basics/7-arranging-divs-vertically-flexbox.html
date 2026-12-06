@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vertical Flexbox Divs</title>
+    <style>
+        .container {
+            display: flex;
+            flex-direction: column; /* Arrange divs vertically */
+            align-items: center; /* Center divs horizontally */
+            background-color: lightgrey;
+            padding: 20px;
+        }
+        .box {
+            width: 150px;
+            height: 100px;
+            background-color: tomato;
+            margin: 10px 0;
+            text-align: center;
+            line-height: 100px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+    </div>
+</body>
+</html>
+<!-- This demo uses flex-direction: column, the <div> elements are arranged vertically, and the align-items: center property centers them horizontally. -->

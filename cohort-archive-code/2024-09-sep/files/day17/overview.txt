@@ -1,0 +1,13 @@
+Introduction of python
+variables
+constants
+type convertions
+data types
+arithmetic operators
+simple if
+nested if
+case - snake case, pascal case,camel case
+how to get user's input
+how to concatenate
+multi line comment
+

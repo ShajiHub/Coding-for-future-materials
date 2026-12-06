@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizontal Navigation Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navigation bar styles */
+        .navbar {
+            display: flex;                     /* Enable flexbox */
+            background-color: #333;           /* Dark background color */
+            padding: 10px;                    /* Padding around the nav items */
+        }
+
+        /* Navigation item styles */
+        .nav-item {
+            color: white;                     /* Text color */
+            padding: 14px 20px;              /* Padding for each item */
+            text-decoration: none;            /* Remove underline from links */
+            text-align: center;               /* Center text */
+        }
+
+        /* Change color on hover */
+        .nav-item:hover {
+            background-color: #575757;        /* Darker background on hover */
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a href="#home" class="nav-item">Home</a>
+        <a href="#about" class="nav-item">About</a>
+        <a href="#services" class="nav-item">Services</a>
+        <a href="#contact" class="nav-item">Contact</a>
+    </nav>
+    
+    <div>
+        <h1>Welcome to Our Website</h1>
+        <p>This is an example of a horizontal navigation menu using Flexbox.</p>
+    </div>
+</body>
+</html>
+<!-- HTML Structure:
+
+A <nav> element is used to wrap the navigation links.
+Each navigation item is created using an <a> tag with the class nav-item.
+CSS Styles:
+
+Flexbox Setup: The .navbar class uses display: flex; to lay out the child elements (the links) in a row.
+Background Color: The background color of the navigation bar is set to dark gray (#333).
+Link Styling: The .nav-item class styles the links with white text, padding, and no underline.
+Hover Effect: The :hover pseudo-class changes the background color of the links when hovered over, providing a visual indication of interaction.
+Responsive Behavior:
+The Flexbox layout will automatically adjust to the width of the container, making the navigation menu responsive. You can add more items or modify the existing ones, and Flexbox will handle the layout without any extra adjustments needed. -->

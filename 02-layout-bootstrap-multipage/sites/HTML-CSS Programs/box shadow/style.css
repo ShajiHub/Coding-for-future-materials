@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    width: 100vw;
+    min-height: 100vh;
+    font-family: "Exo", Arial, sans-serif;
+    background-color: #fff;
+    color: #fff;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(160px, 100%), 1fr));
+    gap: 30px;
+    padding: 30px;
+    counter-reset: item;
+  }
+  
+
+  
+.box {
+display: inline-block;
+    background-color: #fff;
+    border-radius: 6px;
+    min-height: 160px;
+    --shadow: 1px 1px 1px 1px rgb(0 0 0 / 0.25);
+    box-shadow: var(--shadow);
+    counter-increment: item;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }

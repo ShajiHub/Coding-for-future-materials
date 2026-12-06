@@ -1,0 +1,106 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@700&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background: #bb8;
+    font-size: 1.3rem;
+    scroll-behavior: smooth;
+}
+nav {
+    width: 100%;
+    height: 65px;
+    background: rgba(255, 255, 255, .58);
+    padding-left: 25px;
+    padding-top: 7px;
+    position: fixed;
+    z-index: 3;
+    top: 33px;
+    border-top: 1px solid #333;
+    border-bottom: 1px solid #333;
+}
+    nav > a {
+        font-size: 2.3rem;
+        font-weight: 900;
+        margin: 0 13px;
+        color: #333;
+        text-decoration: none;
+        font-family: 'Noto Sans', sans-serif;
+    }
+    nav > a:hover {
+        color: #00f;
+        text-shadow: 2px 2px 3px #333;
+    }
+header {
+    width: 100%;
+    height: 390px;
+    background: url('../assets/headerBkg.jpg');
+    background-size: cover;
+    background-position-y: -360px;
+    text-align: center;
+    font-size: 3rem;
+    color: #fff;
+    font-weight: 700;
+    padding-top: 135px;
+    text-shadow: 1px 1px 5px #333;
+}
+main {
+    width: 100%;
+    height: 800px;
+    background: #999;
+}
+    #leftMain {
+        width: 40%;
+        height: 800px;
+        background: #8e8ec0;
+        float: left;
+        padding: 25px;
+    }
+        #leftMain > img {
+            width: 350px;
+            margin: 2% auto;
+            display: block;
+            border: 3px dashed #fff;
+            border-radius: 8px;
+        }
+    #rightMain {
+        width: 60%;
+        height: 800px;
+        background: rgb(185, 196, 207);
+        float: left;
+        padding: 50px;
+    }
+footer {
+    width: 100%;
+    height: 100px;
+    background: #333;
+    color: #fff;
+    text-align: center;
+    font-size: .9rem;
+}
+#upArr {
+    position: fixed;
+    z-index: 7;
+    bottom: 0px;
+    right: 67px;
+    width: 75px;
+    height: 75px;
+    background: #fff;
+    border-top-left-radius: 33px;
+    border-top-right-radius: 33px;
+    border: 3px solid #333;
+    opacity: .67;
+    padding-left: 9px;
+    padding-top: 11px;
+}
+#upArr > a > img {
+    width: 50px;
+}
+#upArr:hover {
+    opacity: 1;
+    cursor: pointer;
+}

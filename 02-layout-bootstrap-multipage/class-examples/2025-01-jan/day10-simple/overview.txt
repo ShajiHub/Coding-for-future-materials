@@ -1,0 +1,42 @@
+model website: https://www.walmart.ca/en
+primary color: navy blue - #023c66
+secondary color: #f1c40f, #717d7e 
+third color: #aeb6bf 
+
+Finalized website name: Maxo Wholesale
+
+Fixed our card
+
+removed extra colors to give professional look
+
+Included third party css example bootstap
+remember to add bootstrap link to you page before your css link
+
+to know about svg injection:
+https://rietta.com/blog/svg-xss-injection-attacks/
+
+To explore svg path:
+https://www.w3schools.com/graphics/svg_path.asp
+
+Bootstrap CDN
+https://getbootstrap.com/docs/5.2/getting-started/download/
+
+
+Bootstrap:
+https://getbootstrap.com/docs/5.2/components/buttons/
+
+Bootstrap examples download:
+https://getbootstrap.com/docs/5.0/getting-started/download/
+
+spacing in bootstrap:
+https://getbootstrap.com/docs/5.0/utilities/spacing/
+
+bootstrap icon:
+https://icons.getbootstrap.com/icons:
+
+bootstrap icon CDNhttps://www.bootstrapcdn.com/bootstrapicons/
+
+
+w3school quiz:
+
+https://www.w3schools.com/quiztest/quiztest.asp?qtest=HTML

@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Zeyada&display=swap');
+
+*,html{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+/* Header swttings */
+.siteHeader{
+    position: absolute;
+    width:100%;
+    height:550px;
+    background-image: url('../assets/coding.jpg');
+    background-size: cover;
+    background-position-y: -1100px;
+    
+    /* background-color: #c41120; */
+
+    color:#f2e6b5;
+}
+
+.siteNav{
+    position: relative;
+    width:100%;
+    height:50px;
+    padding:15px; /* t r b l */
+    background-color: #282525;
+    text-align: center;
+}
+
+.siteNav > a{
+    position: relative;
+    padding:5px; /* t r b l */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: #c32f2f;
+    text-decoration: none;
+}
+.siteNav >a:hover{
+    color:rgb(42, 146, 155);
+}
+/* End of header settings */
+
+/* Main settings */
+.siteMain{
+    position: absolute;
+    top:550px;
+    width:100%;
+ 
+}
+.section1{
+    position:absolute;
+    height: 500px;
+}
+.sec1Div{
+    position: relative;
+    height: 450px;
+    width:50%;
+    text-align: center;
+    float:left;
+     /* margin: 20px;
+    padding: 40px; */
+}
+.imgDiv{
+    position: relative;
+    height: 400px;
+    width: 400px;
+    box-shadow: 0 0 8px 5px black;
+}
+.content{
+    padding-top: 150px;
+}
+.section2{
+    top:700px;
+    position: absolute;
+    width: 100%;
+    height: 800px;
+    /* padding: 50px; */
+}
+.section2 > #video{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    }
+.section2 >.stitle{
+    position: relative;
+    color:#f45656;
+    text-shadow: 2px 0 8px rgb(162, 122, 122), 5px 0 5px rgb(77, 26, 26);
+    padding-top:20px;
+}
+.section2 >.slist{
+    top:300px;
+    padding: 50px;
+    position: relative;
+    color:#dde4ea;
+    font-size: 30px;
+}
+
+.section3{
+    top:1600px;
+    position: absolute;
+    height: 500px;
+}
+
+.section4{
+    top:2200px;
+    position: absolute;
+    width:80%;
+    height:1100px;
+    left:0;
+    right:0;
+    margin:auto;
+}
+
+.sectionCommon{
+    width:96%;
+    margin: 40px auto;
+    padding:50px;
+}
+
+.titles{
+    font-family: 'Zeyada', cursive;
+    font-size: 55px;
+    text-align: center;
+    color: #6f1f0b;
+}
+
+/* end of main settings */
+/* form settings */
+.contactForm{
+    border: 2px solid black;
+    text-align: center;
+    margin:50px;
+    padding:40px;
+    
+}
+.contactForm > label{
+    font-size:22px;
+    color:#c32f2f;
+}
+
+.contactForm > input[type='text'],input[type='email'],select,textarea{
+    width:80%;
+    font-size:20px;
+    margin:15px;
+}
+/* end of form settings */
+
+/* Footer settings */
+
+.siteFooter{
+    position: absolute;
+    top:4000px;
+    text-align: center;
+    bottom:0;
+    background-color: #dfd9d9;
+    color:#0a0a09;
+    padding-top: 20px;
+    width:100%;
+    height:200px;
+   
+}
+.social{
+    margin: 20px;
+    
+   
+}
+.social > a{
+    font-size:20px;
+    margin: 20px;
+    
+    padding:5px;
+    padding-top: 20px;
+    color:#122a59;
+}
+
+/* End of footer settings */
+
+/* media query */
+
+@media only screen and (max-width: 600px){
+
+/* Header settings */
+
+.siteNav{
+    height:55%;
+    width:40%;
+}
+
+.siteNav > a{
+    padding:20px; /* t r b l */
+    display:block;
+}
+
+/* End of header settings */
+
+
+}

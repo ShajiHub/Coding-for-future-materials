@@ -1,0 +1,13 @@
+table,th,td{
+    border:1px solid black;
+}
+th{
+    /* #RGB hex value - 0-9 A-F - number system*/
+    /* color:#22EEFF; */
+    /* RGB - 0 to 255 */
+    /* color:rgb(0,255,0); */
+    color:brown;
+}
+/* #marksheetTitle{
+    color:green;
+} */

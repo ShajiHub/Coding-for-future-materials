@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .titleTxt{
+            font-size: 40px;
+            color:rgb(75, 75, 173);
+            text-shadow: 3px 3px 3px rgb(243, 225, 225), 3px 3px 3px green;
+        }
+        .titleStyle{
+            position: relative;
+            -webkit-animation: movingTitle 5s ease-in-out;
+            animation: movingTitle 10s ease-in-out;
+            /* retain changes */
+            animation-fill-mode: forwards;
+        }
+
+        @-webkit-keyframes movingTitle{
+            from{
+                top:0px;
+            }
+            to{
+                top:500px;
+                font-size: 60px;
+                letter-spacing: 30px;
+            }
+        }
+        @keyframes movingTitle{
+            from{
+                top:0px;
+            }
+            to{
+                top:500px;
+                font-size: 60px;
+                letter-spacing: 30px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <span class="titleTxt titleStyle">Animated Text</span>
+</body>
+</html>

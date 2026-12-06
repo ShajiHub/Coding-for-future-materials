@@ -1,0 +1,53 @@
+<!-- using clip path -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      .pageOption {
+        height: 100vh;
+        position: relative;
+      }
+      /* reference for clip-path */
+      /* https://developer.mozilla.org/en-US/docs/Web/CSS/clip-path */
+      
+      .pageOption .photo {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 5px;
+        bottom: 5px;
+        background: url('https://picsum.photos/id/1068/900/900') center/cover;
+        clip-path: polygon(0 0, 100% 0, 0 100%);
+      }
+      
+      .pageOption .cinema {
+        position: absolute;
+        top: 5px;
+        left: 5px;
+        right: 0;
+        bottom: 0;
+        background: url('https://picsum.photos/id/1055/900/900') center/cover;
+        clip-path: polygon(100% 100%, 100% 0, 0 100%);
+      }
+      .pageOption a:hover {
+        filter:grayscale(1);
+      }
+      
+      body {
+        margin: 0;
+      }
+    </style>
+</head>
+<body>
+
+      <div class="pageOption">
+        <a href="#" class="option photo" ></a>
+        <a href="#" class="option cinema"></a>
+      </div>
+    
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css'> 
+   
+    <link rel="stylesheet" href="css\style.css">
+    
+</head>
+<body>
+<header>
+<ul class="siteNav">
+    <li><a class='active' href="layout.html">Home</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+
+    
+</ul>
+</header>
+    <main class="mainContainer">
+        <div id="galleryContainer">  
+        <div class="header" id="myHeader">
+               
+                <div class="galleryTitle">From our Programs!!!</div>
+                <button class="btn btn-success btngrid addspace" onclick="one()">Press to see full-width images </button>
+                <button class="btn btn-success btngrid addspace" onclick="two()">Press to see Two Grid Images</button>
+                <button class="btn btn-success btngrid addspace active" onclick="four()">Press to see Four Grid Images</button>
+                
+        </div>
+        <div class="row"> 
+                        <div class="columnGallery">
+                            <img src="assets\coding.jpg" alt="coding" >
+                            <img src="assets\codingYouth.jpg" alt="coding" >
+                            <img src="assets\siteCover.jpg" alt="coding" >
+                            <img src="assets\coding.jpg" alt="coding" >
+                        </div>
+                        <div class="columnGallery">
+                            <img src="assets\codingYouth.jpg" alt="coding" >
+                            <img src="assets\siteCover.jpg" alt="coding" >
+                            <img src="assets\coding.jpg" alt="coding" >
+                            <img src="assets\coding.jpg" alt="coding" >
+                        </div>
+                        <div class="columnGallery">
+                            <img src="assets\coding.jpg" alt="coding" >
+                            <img src="assets\codingYouth.jpg" alt="coding" >
+                            <img src="assets\siteCover.jpg" alt="coding" >
+                            <img src="assets\coding.jpg" alt="coding" >
+                        </div>
+        </div>
+        
+        </div>
+    </main>
+
+    <footer>
+       <div>&copy; TNO 2023</div> 
+        <div class=" addspace">
+            <a class="addspace" href="#"><i class="fa fa-github" style='color: white'></i></a>
+            <a class="addspace" href="#"> <i class='fa fa-facebook' style='color: white'></i></a>
+            <a class=" addspace" href="#"> <i class='fa fa-twitter' style='color: white'></i></a>
+          </div>
+    </footer>
+
+</body>
+
+<script src="js\script.js"></script>
+
+</html>
+

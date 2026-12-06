@@ -1,0 +1,40 @@
+SPA - single page application
+more pages - multipage website
+
+website: ecommerce - cloting and apparels
+
+website name: coders garments
+Universal setup for website: to make our website consistent
+primary color: #359ad7
+secondary color: #8cfffb;
+one more color: #93ff8c;
+
+font family: roboto
+
+website model: https://www.gapinc.com/en-us
+product model: https://www.uniqlo.com/ca/en/men/outerwear
+
+Thirdpary icons, css or javascript:
+
+Bootstrap versions:
+https://getbootstrap.com/docs/versions/
+
+Bootstrap icon search:
+https://icons.getbootstrap.com/?q=logout
+
+Bootstrap icon cdn:
+https://www.bootstrapcdn.com/bootstrapicons/
+
+Bootstrap css and js CDN:
+https://getbootstrap.com/docs/5.0/getting-started/download/
+
+
+Explore Tailwind:
+https://www.geeksforgeeks.org/tailwind-css/
+
+
+for input types:
+https://www.w3schools.com/html/html_form_input_types.asp
+
+animation:
+https://www.w3schools.com/css/css3_animations.asp

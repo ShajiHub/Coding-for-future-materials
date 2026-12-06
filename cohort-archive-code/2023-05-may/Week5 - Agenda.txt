@@ -1,0 +1,94 @@
+Day 20: 
+•	Install Python.
+•	Check versions and add needed modules/extensions.
+•	Introduction to Python.
+•	Syntax and Indentation
+•	Comments: single/multiple
+•	How Variables work in Python
+•	Casting in python 
+
+Django:
+•	What is Django?
+•	Django installation
+
+Day 21: 
+
+•	find the type of data
+•	How to convert datatypes
+•	Different types of print statements
+•	concatenations
+•	Python Functions
+•	Arrays
+
+Django:
+•	Create a Django project
+•	How to run and quit the server
+•	How to activate the virtual environment
+
+
+Day 22: 
+
+•	User-defined modules
+•	Pre-defined modules
+•	How to import modules(user-defined and pre-defined)
+•	difference between global and local variables
+
+Django:	
+•	Create a Django app
+•	Add it to the settings.py
+•	Modify views and urls.py
+•	create static and templates folder in the app
+•	add assets/CSS/JS folder in static
+•	add pages and extra folders in templates
+	
+
+Day 23:
+
+•	Explain multipage website
+•	add layout.html in templates
+•	Add block content
+•	modify css/js/assets links to python compatible code
+•	Modify views and urls.py
+•	Render the pages
+•	enable administrative interface
+•	create a superuser to manage the database as an admin 
+•	create a database model using Models.py
+•	Register model in Admin.py
+•	Created an empty model
+
+
+Day 24:
+
+•	create a frontend form using forms.py
+•	Add created form in frontend contact.html page
+•	steps to enable backend connection with the database
+•	changes in views.py(Import model and forms in views.py and make changes in contact page(render)to connect with the model aka database)
+•	run the server
+•	store form information in the database
+•	Share Evaluation forms.
+
+
+Coding Resources:
+
+https://www.sololearn.com/
+
+https://www.codecademy.com/catalog/language/html-css
+
+https://www.tutorialspoint.com/index.htm
+
+https://www.javatpoint.com/
+
+https://www.geeksforgeeks.org/
+
+https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Forms
+
+https://docs.djangoproject.com/en/4.0/ref/forms/widgets/#django.forms.TextInput
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,23 @@
+theme: travel agency
+Name: Ways travel
+color theme: 
+    primary color: green 
+    secondary color: dark-green
+    color: gray
+
+addding some logo tomorrow.
+
+How to use entities
+purpose of it
+ex:&nbsp;
+2 sapce &ensp;
+4 space &emsp;
+
+
+Single page application(SPA)
+
+basic structure
+
+header - nav inside header
+main - sections or partitions inside main
+footer

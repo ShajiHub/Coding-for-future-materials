@@ -1,0 +1,31 @@
+html - context to the page. No fancy thing will happen only with html
+css - we can do settings - layout and aligning, colors , margin, padding
+
+elements - class or id or element name
+
+background foreground colors
+typography
+arrangement - margin padding
+display: flex, grid, table
+more than one items in the same place - positioning: absolute, relative
+
+all elements arranged in top to bottom order
+
+started creating the new website
+header,main and footer
+
+worked on menu
+top,main and bottom menu, z-index
+on top 4 divs with different content and arranging them horizontally using display:flex
+making submenu display from none to block
+making anchor tag menu item to go block along with positioning absolute
+
+    position: absolute;
+    width: 100%;
+    /* background-size: cover; */
+    height: 100%;
+    object-fit: cover;
+
+
+    color: #e3e62d;
+    text-shadow: 0 0 5px #1c0902, 0 0 8px #181706, 0 0 8px #120e0c;

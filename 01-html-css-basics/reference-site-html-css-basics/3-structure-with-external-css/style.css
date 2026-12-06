@@ -1,0 +1,12 @@
+/* External CSS (style.css) */
+body {
+    background-color: lightgrey;
+}
+h1 {
+    color: green;
+    text-align: center;
+}
+p {
+    color: darkgrey;
+    font-family: Arial, sans-serif;
+}

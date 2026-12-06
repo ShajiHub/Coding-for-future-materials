@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+    .box{
+        height:500px;
+        width:500px;
+        border: 1px solid black;
+    }
+    .box1{
+        background-color: rgb(231, 231, 115);
+        font-size: 80px;
+    }
+    .box2{
+        background-color: rgb(231, 231, 115);
+        font-size: 80px;
+    }
+
+    /* media query */
+
+    /* @media print{
+        .box{
+            color:red;
+        }
+    }
+
+    @media (orientation:landscape){
+        .box{
+            height: 150px;
+            width:850px;
+            border: 2px solid rgb(61, 83, 151);
+            background-color: rgb(154, 66, 66);
+            
+        }
+    } */
+
+    @media only screen and (max-width:800px){
+        .box{
+            height: 300px;
+            width:300px;
+            border: 2px solid rgb(49, 32, 159);
+        }
+        .box1{
+      
+            font-size: 50px;
+        }
+        .box2{
+   
+            font-size: 50px;
+        }
+
+    }
+    @media only screen and (max-width:300px){
+        .box{
+            height: 150px;
+            width:150px;
+            border: 2px solid red;
+            
+        }
+        .box1{
+            background-color: rgb(97, 57, 191);
+            font-size: 30px;
+        }
+        .box2{
+             background-color: rgb(115, 231, 115);
+            font-size: 30px;
+        }
+    
+
+    }
+    /* End of media query */
+
+   </style>
+</head>
+<body>
+    <div class="box box1">Hello</div>
+    <div class="box box2">second div</div>
+</body>
+</html>

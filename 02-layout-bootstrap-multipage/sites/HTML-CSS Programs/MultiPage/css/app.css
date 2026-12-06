@@ -1,0 +1,172 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Rampart+One&display=swap');
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.gold {
+    color: #bb8;
+    font-weight: 900;
+}
+body {
+    background: rgb(186, 186, 135);
+    width: 90%;
+    margin: 0 auto;
+}
+nav {
+    width: 100%;
+    height: 100px;
+    background: rgb(2,0,36);
+    background: linear-gradient(90deg, rgba(2,0,36,1) 0%,
+     rgba(98,98,161,1) 51%, rgba(0,212,255,1) 100%);
+    text-align: center;
+    padding-top: 9px;
+    border-bottom: 2px solid #fff;
+    border-left: 2px solid #fff;
+    border-right: 2px solid #fff;
+}
+    nav > a {
+        font-size: 3rem;
+        text-decoration: none;
+        color: #fff;
+        font-weight: 700;
+        margin: 0 11px;
+        font-family: 'Rampart One', cursive;
+    }
+    nav > a:hover {
+        color: #bb8;
+    }
+header {
+    width: 100%;
+    height: 300px;
+    font-size: 1.7rem;
+    font-weight: 900;
+    color: #fff;
+    border-bottom: 2px solid #fff;
+    border-left: 2px solid #fff;
+    border-right: 2px solid #fff;
+    position: relative;
+    overflow: hidden;
+}
+    #video {
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        object-fit: cover;
+        z-index: 0;
+    }
+    #caption {
+        width: 100%;
+        height: 300px;
+        position: absolute;
+        z-index: 1;
+        top: 50px;
+        left: 35px
+    }
+main {
+    width: 100%;
+    height: 600px;
+    background: #aaa;
+    font-size: 1.6rem;
+    font-weight: 700;
+    padding: 50px;
+    border-bottom: 2px solid #fff;
+    border-left: 2px solid #fff;
+    border-right: 2px solid #fff;
+    overflow: hidden;
+}
+    #map {
+        margin: -50px;
+    }
+    #contactInfo {
+        z-index: 3;
+        position: absolute;
+        width: 30%;
+        min-height: 300px;
+        background: rgba(255, 255, 255, .88);
+        border-radius: 24px;
+        padding: 50px;
+        border: 3px solid #333;
+        color: #444;
+        left: 19%;
+        top: 550px;
+    }
+    #contactInfo > h3 {
+        font-size: 3rem;
+        color: rgb(47, 47, 243);
+    }
+    #contactInfo > ul > li {
+        list-style-type: none;
+        line-height: 42px;
+    }
+    #contactForm {
+        z-index: 3;
+        position: absolute;
+        width: 30%;
+        min-height: 300px;
+        background: rgba(186, 186, 135, .87);
+        border-radius: 24px;
+        padding: 50px;
+        border: 3px solid #333;
+        color: #444;
+        left: 51%;
+        top: 550px;
+        font-weight: 800;
+    }
+    #contactForm > input{
+        min-width: 200px;
+        height: 30px;
+        border: 1px solid #333;
+        padding-left: 7px;
+        border-radius: 4px;
+        font-size: 1.1rem;
+    }
+    #contactForm > textarea {
+        border: 1px solid #333;
+        padding-left: 7px;
+        border-radius: 4px;
+        font-size: 1.1rem;
+        margin-top: 3px;
+    }
+    #contactForm > button {
+        background: #444;
+        color: #fff;
+        font-size: 1.3rem;
+        font-weight: 700;
+        padding: 7px 13px;
+        border: 2px solid #fff;
+    }
+    #contactForm > button:hover {
+        background: #00f;
+        border: 2px solid #0f0;
+        color: #0f0;
+        cursor: pointer;
+    }
+footer {
+    width: 100%;
+    height: 100px;
+    background: #ddd;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 400;
+    padding-top: 30px;
+    margin-bottom: 100px;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    border-bottom: 2px solid #fff;
+    border-left: 2px solid #fff;
+    border-right: 2px solid #fff;
+}
+
+/* /////////////////////////////// */
+/* ///////// MEDIA QUERY ///////// */
+@media(max-width: 1080px)
+{
+    nav {
+        height: 75px;
+    }
+    nav > a {
+        font-size: 2rem;
+    }
+}

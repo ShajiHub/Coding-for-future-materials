@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive website</title>
+    <style>
+        .box{
+            height: 500px;
+            width: 500px;
+        }
+        .box1{
+            background-color: #ff0000;
+            font-size: 45px;
+        }
+        .box2{
+            background-color: #008000;
+            font-size: 45px;
+        }
+
+        /* media query */
+        @media only screen and (max-width:800px){
+            .box{
+                width: 350px;
+                height:350px;
+            }
+            .box1{
+                background-color: #ffff00;
+            }
+            .box2{
+                background-color: #ee91a1;
+            }
+
+        }
+
+        @media only screen and (max-width:300px){
+            .box{
+                width: 250px;
+                height:250px;
+            }
+            .box1{
+                background-color: #29e2d0;
+                font-size: 25px;
+            }
+            .box2{
+                background-color: #9691ee;
+                font-size:30px;
+            }
+        }
+      
+    </style>
+</head>
+<body>
+    <div class="box box1">This is Div1</div>
+    <div class="box box2">This is Div2</div>
+</body>
+</html>

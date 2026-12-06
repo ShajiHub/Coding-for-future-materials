@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>display</title>
+</head>
+<body>
+    <style>
+        /* display align */
+        .grid-container{
+            /* background-color: rgb(121, 121, 240); */
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /*ifr - 1 fraction unit*/
+            gap:40px;
+         
+  
+          
+        }
+        .grid-child{
+          
+            height: 400px;
+            /* width:200px;  */
+            border:1px solid black;
+            background-color: rgb(205, 96, 96);
+            /* line-height: 200px; */
+            text-align: center;
+        }
+        
+
+    </style>
+    <h1>Introduction to display in CSS</h1>
+    <div class="grid-container">
+        <div class="grid-child m1">Box1</div>
+        <div class="grid-child">Box2</div>
+        <div class="grid-child">Box3</div>
+        <div class="grid-child m1">Box1</div>
+        <div class="grid-child">Box2</div>
+        <div class="grid-child">Box3</div>
+        <div class="grid-child m1">Box1</div>
+        <div class="grid-child">Box2</div>
+        <div class="grid-child">Box3</div>
+    </div>
+
+</body>
+</html>

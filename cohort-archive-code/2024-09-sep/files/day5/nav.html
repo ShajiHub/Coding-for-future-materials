@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        *,html{
+            margin:0;
+        }
+          /* header settings */
+      
+        /* nav ul{ */
+        .nav-ulist{
+            list-style: none; /* remove styles of list like bullet points*/
+            margin: 12px 0; /*tb rl top and bottom spacing for entire menu*/
+            text-align: center;
+        }
+        /* nav ul li{ */
+        /* individual items of the list */
+        .nav-item{
+            display: inline;/* horizontal alignment*/
+            padding: 10px 15px;
+         
+        }
+        /* .nav-item:first-child{
+        background-color: #2af15f;
+       
+       } */
+        /* styling even and odd child */
+       .nav-item:nth-child(even){
+        background-color: #8b8bf8;
+       }
+       .nav-item:nth-child(odd){
+        background-color: #2af15f;
+       }
+
+       /* item from list hover settings */
+       .nav-item:hover{
+            color: #32CD32;
+            background-color: #ECFFDC;
+       
+        }
+       /* focuses only on hyperlink - anchor tag */
+       /* nav ul li a{ */
+        .nav-link{
+            text-decoration: none;
+          
+        }
+
+        /* end of header settings */
+    </style>
+
+<header id="header" class="header-settings">
+    <nav>
+     <!-- <div class="site-logo">for logo</div> -->
+         <ul class="nav-ulist">
+             <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+             <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+             <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+             <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+             <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+         </ul>
+    </nav>
+     
+ </header>
+
+
+ <!-- 
+<style> #wrapper > div {
+  background-color: white;
+  padding: 1em;
+  color: red
+}
+#wrapper > div:nth-child(2n) {
+  background-color: black
+}</style>
+<div id="wrapper">
+  <div class="background-color">Content</div>
+  <div class="background-color">Content</div>
+  <div class="background-color">Content</div>
+  <div class="background-color">Content</div>
+</div>
+<button onclick="add()">Add</button>
+ -->
+</body>
+</html>

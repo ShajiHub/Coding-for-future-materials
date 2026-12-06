@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      .pageOption {
+  overflow: hidden;
+  position: relative;
+  width: 40em; height: 27em;
+}
+.option, .option img { width: 100%; height: 100%; }
+.option {
+  overflow: hidden;
+  position: absolute;  
+  /* arctan(27 / 40) = 34.01935deg 
+   * need to skew by 90deg - 34.01935deg = 55.98065deg
+  */
+  transform: skewX(-55.98deg);
+}
+.option:first-child {
+  left: -.25em;
+  transform-origin: 100% 0;
+}
+.option:last-child {
+  right: -.25em;
+  transform-origin: 0 100%;
+}
+.option img {
+  transform: skewX(55.98deg);
+  transform-origin: inherit;
+}
+    </style>
+</head>
+<body>
+    <div class='pageOption'>
+        <a href='#' class='option' data-inf='photo'>
+          <img src='assets\tech.jpg'>
+        </a>
+        <a href='#' class='option' data-inf='cinema'>
+          <img src='assets\learn.jpg'>
+        </a>
+      </div>
+    
+</body>
+</html>

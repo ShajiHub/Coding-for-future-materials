@@ -1,0 +1,15 @@
+will work on main element of the body
+
+image reference:
+https://www.pexels.com/photo/person-holding-debit-card-50987/
+
+for hex codes:
+https://www.color-hex.com/
+
+
+primary color: #045a5e;
+secondary color: #e0eff2;
+extra: yellow;
+
+wcag test - for accessibility of website
+

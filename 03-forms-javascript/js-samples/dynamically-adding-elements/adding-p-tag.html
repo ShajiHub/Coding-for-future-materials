@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Elements Dynamically</title>
+</head>
+<body>
+    <h1>Dynamic Element Addition</h1>
+    <button id="addBtn">Add Paragraph</button>
+    <div id="container"></div>
+
+    <script>
+        document.getElementById('addBtn').addEventListener('click', function() {
+            // Create a new paragraph element
+            let newParagraph = document.createElement('p');
+            // Add text content to the paragraph
+            newParagraph.textContent = "This is a dynamically added paragraph.";
+            // Append the paragraph to the container div
+            document.getElementById('container').appendChild(newParagraph);
+        });
+    </script>
+</body>
+</html>
+<!-- 
+How it works:
+The user clicks the "Add Paragraph" button.
+A new p element is created using document.createElement('p').
+The text content of the new paragraph is set with newParagraph.textContent = "...".
+The new paragraph is appended to the div with the id="container" using appendChild.
+You can dynamically create any type of HTML element (e.g., div, table, li, etc.) using the same -->

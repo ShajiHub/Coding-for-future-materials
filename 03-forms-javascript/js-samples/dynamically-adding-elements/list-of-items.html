@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic List Creation</title>
+</head>
+<body>
+    <h1>Dynamic List Creation</h1>
+
+    <input type="text" id="listItemInput" placeholder="Enter list item">
+    <button id="addListItemBtn">Add List Item</button>
+
+    <!-- Container for the dynamically added list -->
+    <ul id="dynamicList"></ul>
+
+    <script>
+        document.getElementById('addListItemBtn').addEventListener('click', function() {
+            // Get the content of the list item
+            let listItemContent = document.getElementById('listItemInput').value;
+
+            // Create a new list item (li) element
+            let newListItem = document.createElement('li');
+
+            // Set the content of the list item
+            newListItem.textContent = listItemContent;
+
+            // Append the list item to the unordered list (ul)
+            document.getElementById('dynamicList').appendChild(newListItem);
+        });
+    </script>
+</body>
+</html>

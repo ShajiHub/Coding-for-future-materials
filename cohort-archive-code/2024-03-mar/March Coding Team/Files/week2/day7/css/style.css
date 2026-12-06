@@ -1,0 +1,190 @@
+/* external css */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sixtyfour&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ojuju:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+*,html{
+    margin:0;
+    box-sizing: border-box;
+}
+
+/* nav settings beginning */
+.navSettings{
+    background-color: #e9e96d;
+    height:34px;
+}
+.navSettings > a{
+    font-size: 20px;
+    padding: 10px 6px; /*tb rl*/
+   
+    text-decoration: none;
+    margin-right:30px;
+    font-family: "Rubik", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+ }
+.navSettings >a:hover{
+    background-color: #2b2b1d;
+    color:#e9e96d;
+}
+/* .navSettings>a:first-child{
+    background-color: #2b2b1d;
+    color:#e9e96d;
+} */
+/* .navSettings > a:active{
+    background-color: #9d320b;
+} */
+
+/* end of nav settings */
+
+/* start of main settings */
+.mainSettings{
+    /* background-color: #9d320b; */
+}
+/* .dSettings{
+    text-align: center;
+} */
+.divTitle{
+    font-size: 40px;
+    letter-spacing: 10px;
+    color:#296eee;
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+   
+}
+.talign{
+    text-align:center;
+}
+div:nth-child(even){
+    /* background-color: #80a7f0; */
+}
+div:nth-child(odd){
+    /* background-color: #1c2535; */
+}
+
+    /* start of home settings */
+        /* .homeSet{
+            height:500px; 
+             background-color: #1c2535;
+           
+        } */
+        .homeSet{
+            position: relative;
+        }
+        .siteTitle{
+            position: absolute;
+            top:280px;
+            /* color:#cec80d; */
+            /* background-color: rgba(203, 197, 197,0.5); */
+            color:rgb(255, 235, 99);
+
+            text-shadow: 3px 3px 8px #0f0b0b,5px 5px 8px #eee4e4;
+            left:0;
+            right:0;
+            /* margin: 0 auto; */
+          
+           
+            font-size:100px;
+            font-family: "Ojuju", sans-serif;
+            font-weight: 900;
+            z-index:10;
+        }
+        .titleInfo{
+            position: absolute;
+            top:400px;
+            left:0;
+            right:0;
+            margin: 0 auto;
+            /* color:#dede93; */
+            background-color: rgba(203, 197, 197,0.5);
+            left:440px; 
+            right:440px;
+            color:black;
+            text-shadow: 3px 3px 4px #ebeadc,3px 3px 4px #000000;
+            font-size: 40px;
+            font-family: "Roboto", sans-serif;
+            font-weight: 700;
+            font-style: normal;
+            z-index:10;
+        }
+        .home_bg{
+            position: relative;
+            height: auto;
+            width: 100%;
+            opacity: 0.8;
+            /* height: 100px; */
+            /* width: auto; */
+        }
+        .crtInfo{
+            color:white;
+           
+        }
+
+    /* end of home settings */
+
+    /* start of service settings */
+  
+    #ser1{
+        color:green;
+    }
+        .serviceSet{
+            /* height:500px; */
+            padding:50px;
+            /* background-color: #80a7f0; */
+            /* overflow: hidden; */
+        }
+        /* .serviceInfo, .slist{
+            text-align: left;
+        } */
+        .serviceInfo{
+            padding: 30px;
+            text-align: left;
+            font-size: 22px;
+        }
+        .slist{
+            padding-top: 20px;
+            text-align: left;
+            font-size: 20px;
+        }
+    /* end of service settings */
+       
+
+    /* start of aboutsettings */
+        .aboutSet{
+            height:1200px;
+            /* background-color: #1c2535; */
+            border: 2px dashed #decccc;
+            border-radius: 50%;
+            
+        }
+        .gifImg{
+            height:300px;
+            width:300px;
+            position: relative;
+
+        }
+    /* end of about settings */
+
+
+    /* start of contact settings */
+        .contactSet{
+            height:500px;
+            /* background-color: #80a7f0; */
+            
+        }
+
+
+
+    /* end of contact settings */
+
+    /* end of main settings */
+footer{
+    height: 80px;
+    background-color: #cbc5c5;
+}

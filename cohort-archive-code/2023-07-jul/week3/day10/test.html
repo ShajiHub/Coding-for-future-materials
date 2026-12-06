@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .flex-container {
+    display: flex; /* Enables flex layout for horizontal alignment */
+    gap: 20px; /* Adds spacing between the items */
+    justify-content: center; /* Centers the flex items horizontally */
+    align-items: flex-start; /* Aligns items at the top */
+    padding: 20px; /* Optional padding around the container */
+}
+
+.flex-item {
+    position: relative; /* Allows relative positioning within each item */
+    max-width: 300px; /* Optional: Set max width for each item */
+    text-align: center; /* Center-aligns the text below the image */
+}
+
+.image-container {
+    position: relative; /* Enables absolute positioning for the button */
+    width: 100%; /* Responsive container width */
+    height: 200px; /* Fixed height for the image container */
+    overflow: hidden; /* Ensures content stays within bounds */
+}
+
+.image-container img {
+    width: 100%; /* Makes the image fill the container */
+    height: 100%; /* Ensures the image fits within the set height */
+    object-fit: cover; /* Ensures the image covers the container nicely */
+}
+
+.image-button {
+    position: absolute; /* Position button over the image */
+    top: 50%; /* Center vertically */
+    left: 50%; /* Center horizontally */
+    transform: translate(-50%, -50%); /* Adjusts for button dimensions */
+    background-color: rgba(0, 0, 0, 0.6); /* Semi-transparent background */
+    color: white; /* Button text color */
+    border: none; /* Removes default border */
+    padding: 10px 20px; /* Button padding */
+    font-size: 16px; /* Button font size */
+    cursor: pointer; /* Pointer cursor on hover */
+    border-radius: 5px; /* Optional rounded corners */
+}
+
+.item-text {
+    margin-top: 10px; /* Space between the image and the text */
+    font-size: 16px; /* Adjust the font size for text */
+    color: #333; /* Text color */
+}
+
+    </style>
+    <div class="flex-container">
+        <div class="flex-item">
+            <div class="image-container">
+                <img src="assets\booksaleBkg.jpg" alt="Image 1">
+                <button class="image-button">Button 1</button>
+            </div>
+            <p class="item-text">This is text for item 1</p>
+        </div>
+        <div class="flex-item">
+            <div class="image-container">
+                <img src="assets\booksaleBkg.jpg" alt="Image 2">
+                <button class="image-button">Button 2</button>
+            </div>
+            <p class="item-text">This is text for item 2</p>
+        </div>
+        <div class="flex-item">
+            <div class="image-container">
+                <img src="assets\booksaleBkg.jpg" alt="Image 3">
+                <button class="image-button">Button 3</button>
+            </div>
+            <p class="item-text">This is text for item 3</p>
+        </div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,13 @@
+#https://www.sololearn.com/
+
+https://www.codecademy.com/catalog/language/html-css
+
+https://www.tutorialspoint.com/index.htm
+
+ https://www.javatpoint.com/
+
+https://www.geeksforgeeks.org/
+
+https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Forms
+
+https://docs.djangoproject.com/en/4.0/ref/forms/widgets/#django.forms.TextInput

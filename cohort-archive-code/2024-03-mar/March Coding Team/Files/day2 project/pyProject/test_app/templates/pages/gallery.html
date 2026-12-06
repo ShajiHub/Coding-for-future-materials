@@ -1,0 +1,18 @@
+
+{% extends base_template|default:"layout.html" %}
+
+{% block content %}
+<main>
+    <!-- <h1>Gallery</h1> -->
+      <div class="slides_container">
+        {% load static %}
+        <div class="slides"><img class="gimg" src="{% static 'assets/gimg/fall.jpg' %}" alt="fall"></div>
+        <div class="slides"><img class="gimg" src="{% static 'assets/gimg/spring.jpg' %}" alt="spring"></div>
+        <div class="slides"><img class="gimg" src="{% static 'assets/gimg/summer.jpg' %}" alt="summer"></div>
+        <div class="slides"><img class="gimg" src="{% static 'assets/gimg/winter.jpg' %}" alt="winter"></div>
+        <a class="prev" onclick="changeSlides(-1)">&#8249;</a>
+        <a class="next" onclick="changeSlides(1)">&#8250;</a>
+      </div>
+  </main>
+
+{% endblock %}

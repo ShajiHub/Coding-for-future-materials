@@ -1,0 +1,47 @@
+body{
+    text-align: center;
+}
+.titleInfo{
+    position:relative;
+    background-color: #3a5656;
+    color:rgb(169, 208, 225);
+    font-size: 20px;
+    letter-spacing: 5px;
+    top:5px;
+    border-radius: 5px;
+}
+.slides_container{
+    position: relative;
+    max-width: 800px;
+    margin-top:15px;
+}
+
+.gimg{
+    width:100%;
+    height:auto;
+    box-shadow: 3px 3px 4px rgb(112, 103, 103);
+
+}
+.prev,.next{
+    position:absolute;
+    text-decoration: none;
+    font-size: 30px;
+    cursor: pointer;
+    top:35%;
+    background-color: rgb(69, 64, 64);
+    color:#ffffff;
+    padding:10px;
+    transition: 0.5s ease;
+
+}
+
+.prev{
+    left:0;
+}
+.next{
+    right:0;
+}
+.prev:hover, .next:hover{
+    background-color: #292424;
+    color:#ffebcd;
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Callisto AtoZ</title>
+</head>
+<body>
+    <style>
+        *,html{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .top-menu-bar-parent{
+            background-color: rgb(238, 183, 143);
+            display: flex;
+            justify-content: space-around; /*horizontally aligns the items */
+            align-items: center; /*vertically centers the items*/
+        }
+        .logo{
+            font-size: 35px;
+            font-weight: bold;
+            text-decoration: none;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            
+        }
+        .dropdown-content{
+            display: none;
+            position: absolute;
+            /* background-color: rgb(31, 14, 14);
+            color:white; */
+
+        }
+        .top-menu-bar-child:hover .dropdown-content{
+            display: block;
+            /* background-color: rgb(31, 14, 14);
+            color:white; */
+        }
+        .dropdown-content a{
+            display: block;
+            text-decoration: none;
+             
+        }
+        
+
+    </style>
+    <header class="header-container">
+        <div class="top-menu-bar-parent">
+            <div class="top-menu-bar-child">
+                <a href="" class="logo">Callisto AtoZ</a>
+            </div>
+            <div class="top-menu-bar-child">
+                <!-- https://coolsymbol.com/ -->
+                <span>Location: City, Country ▼</span>
+                <div class="dropdown-content">
+                    <a href="">City name1</a>
+                    <a href="">City name2</a>
+                    <a href="">City name3</a>
+                    <a href="">City name4</a>
+                </div>
+            </div>
+            <div class="top-menu-bar-child">
+                <input type="text" name="" id="" placeholder="Search...">
+            </div>
+            <div class="top-menu-bar-child">
+                <!-- https://coolsymbol.com/ -->
+                <span>My Account ▼</span>
+                <div class="dropdown-content">
+                     <a href="">Profile</a>
+                     <a href="">Order</a>
+                     <a href="">Logout</a>
+                </div>
+            </div>
+        </div>
+        <div class="main-menu-bar">main nav</div>
+        <div class="sub-menu-bar">bottom nav</div>
+    </header>
+
+    <main class="main-container">
+        <div id="prime-deal1" class="prime-deals prime-div1">div1</div>
+        <div id="prime-deal2" class="prime-deals prime-div2">div2</div>
+        <div id="prime-deal3" class="prime-deals prime-div3">div3</div>
+        <div id="prime-deal4" class="prime-deals prime-div4">div4</div>
+        <div id="prime-deal5" class="prime-deals prime-div5">div5</div>
+        <div id="prime-deal6" class="prime-deals prime-div6">div6</div>
+    </main>
+
+    <footer class="footer-container">
+        TNO November Coding Team - 2024
+    </footer>
+</body>
+</html>

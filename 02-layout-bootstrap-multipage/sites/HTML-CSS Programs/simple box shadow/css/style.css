@@ -1,0 +1,41 @@
+body {
+    background: #e2e1e0;
+    text-align: center;
+  }
+  
+  .box {
+    background: #fff;
+    border-radius: 2px;
+    display: inline-block;
+    height: 300px;
+    margin: 1rem;
+    /* 16px = 1rem root element*/
+    
+    width: 300px;
+  }
+  /* box-shadow: [horizontal offset] [vertical offset] [blur radius] [optional spread radius] [color]; */
+  .box-1 {
+    box-shadow: 0 1px 3px #0000001f, 0 1px 2px #0000003d;
+   
+  }
+   
+  .box-1:hover {
+    box-shadow: 0 14px 28px #000000, 0 10px 10px #000000;
+  }
+  
+  .box-2 {
+    box-shadow: 0 3px 6px #00000029, 0 3px 6px #000000ff;
+  }
+  
+  .box-3 {
+    box-shadow: 0 10px 20px #2e3a8b, 0 6px 6px #000000;
+  }
+  
+  .box-4 {
+    box-shadow: -10px -10px 10px 15px #28d04f40, 10px 10px 10px 15px #f2464638;
+  }
+  
+  .box-5 {
+    box-shadow: 0 19px 38px #0000004d, 0 15px 12px #00000038 inset;
+  }
+  

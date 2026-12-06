@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //implemented function
+        function dayFunction(){
+            let d = document.getElementById('inputDay').value;
+            let res = document.getElementById('displayMsg');
+        
+                switch(parseInt(d)){
+                 
+                    case 1:
+                        // console.log("It's Monday");
+                        res.innerHTML="It's Monday";
+                        break;
+                    case 2:
+                        // console.log("It's Tuesday");
+                        res.innerHTML="It's Tuesday";
+                        break;
+                    case 3:
+                        // console.log("It's Wednesday");
+                        res.innerHTML="It's Wednesday";
+                        break;
+                    case 4:
+                        // console.log("It's Thursday");
+                        res.innerHTML="It's Thursday";
+                        break;
+                    case 5:
+                        // console.log("It's Friday");
+                        res.innerHTML="It's Friday";
+                        break;
+                    case 6:
+                        // console.log("It's Saturday");
+                        res.innerHTML="It's Saturday";
+                        break;
+                    case 7:
+                        // console.log("It's Sunday");   
+                        res.innerHTML="It's Sunday";
+                        break;
+                    default:
+                    res.innerHTML="Please enter between 1-7";
+                    
+                }
+        }
+</script>
+
+    <label >enter day in number: &nbsp;</label>
+    <input type="text" id="inputDay" name="SomeName"><br><br>
+    <div style="border:2px solid black; width: 200px; height:50px;" id="displayMsg"></div><br>
+    <button onclick="dayFunction()">Get Day</button>
+
+</body>
+</html>

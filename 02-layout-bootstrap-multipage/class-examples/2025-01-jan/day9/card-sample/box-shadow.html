@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+    <style>
+  
+        .sample-box{
+            margin:50px;
+           height:200px;
+            width:200px; 
+            border: 1px solid black;
+         
+           
+        }
+        /* box-shadow: [h-offset] [v-offset] [blur] [spread] color */
+        /* positive negative values used to change the direction of shadow */
+        /* blur is to smudge or smoothen the shadow */
+        /* h-offset and v-offset used for length of shadow */
+        .sample-box1{
+            box-shadow: 2px 0px 10px 2px  black;
+        }
+        .sample-box2{
+            height:400px;
+            width:400px;
+            box-shadow: 0px 2px 10px 2px black;
+        }
+        .sample-box3{
+            box-shadow: -2px 0px 10px 2px black;
+        }
+        .sample-box4{
+            box-shadow: 0px -2px 10px 2px black;
+        }
+        .sample-box5{
+            box-shadow: 2px 2px 2px 2px black;
+        }
+        .sample-box6{
+            box-shadow: -2px -2px 2px 2px black;
+        }
+        .sample-box7{
+            box-shadow:  2px 2px 2px 2px black,  -2px -2px 2px 2px black;
+        }
+        .sample-box8{
+            box-shadow:  2px 2px 2px 1px black,  -2px -2px 10px 1px rgb(32, 47, 162), 12px 12px 12px 1px rgb(45, 131, 35),  -12px -12px 22px 1px rgb(118, 26, 26);
+        }
+        .sample-box sample-box1{
+
+        }
+    </style>
+    
+    <div class="sample-box sample-box1">Sample box Shadow</div>
+    <div class="sample-box sample-box2">Sample box Shadow</div>
+    <div class="sample-box sample-box3">Sample box Shadow</div>
+    <div class="sample-box sample-box4">Sample box Shadow</div>
+    <div class="sample-box sample-box5">Sample box Shadow</div>
+    <div class="sample-box sample-box6">Sample box Shadow</div>
+    <div class="sample-box sample-box7">Sample box Shadow</div>
+    <div class="sample-box sample-box8">Sample box Shadow</div>
+  
+
+</body>
+</html>

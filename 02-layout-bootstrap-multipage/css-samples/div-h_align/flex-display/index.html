@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            position: relative;
+            display: flex;
+            /* flex-direction: column; */
+            /* flex-wrap: wrap; */
+          
+            height:50px;
+           
+        }
+        .item{
+            position: relative;
+            /* flex: 1; */
+            /* padding: 1em; */
+	        border: solid;
+	        margin: auto;
+          
+            width:30%;
+
+
+        }
+       
+        .imgSite{
+            width: 100%;
+            height:800px;
+       
+        }
+        .pName{
+            position: absolute;
+            font-size: 30px;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana;
+            top:40px;
+            left:40px;
+            right:40px;
+            text-align: center;
+            margin: auto;
+            color: #f0f8ff;
+            background-color: rgba(0, 0, 0,0.5);
+        }
+        .pButton{
+            position: absolute;
+            top:100px;
+            background-color: #99ddf6;
+            padding:10px;
+            left:140px;
+            right:140px;
+            text-align: center;
+            margin: auto;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="box" >
+        <!-- <div class="item">
+            <p>
+                Lorem <a href="https://loremipsum.io/">ipsum</a> dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Odio aenean sed adipiscing diam donec. Cras pulvinar mattis nunc sed blandit libero. Sit amet purus gravida quis. Ac tortor vitae purus faucibus ornare suspendisse sed nisi. 
+            </p>
+        </div> -->
+        <div class="item">
+            <img class="imgSite" src="assets\chair.jpg" alt="" >
+            <span class="pName">Prod Name</span>
+            <button class="pButton">Buy</button>
+        </div>
+        
+        <div class="item">
+            <img class="imgSite" src="assets\chair.jpg" alt="" >
+        </div>
+        <div class="item">
+            <img class="imgSite" src="assets\laptop.jpg" alt="" >
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+https://www.w3schools.com/html/default.asp
+
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content
+
+html tags:
+
+https://www.w3schools.com/tags/tag_html.asp
+
+
+purpose of headings when it comes to search engines
+elements and attributes
+container and singular tags
+purpose of tags or elements
+class and id
+list - unordered and ordered list
+
+introduction to CSS - cascading style sheet
+inline css
+internal css
+
+using selectors for css settings:
+class name or element or parent-child way

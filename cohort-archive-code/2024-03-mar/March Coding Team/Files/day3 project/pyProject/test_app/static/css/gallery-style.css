@@ -1,0 +1,32 @@
+.slides_container{
+    position: relative;
+    max-width: 1000px;
+    margin: auto;
+    margin-top: 10px;
+
+}
+.gimg{
+    width: 100%;
+}
+.prev,.next{
+    position:absolute;
+    text-decoration: none;
+    font-size: 50px;
+    padding: 10px;
+    background-color: #6d6d66;
+    cursor: pointer;
+    color:#ffffff;
+    top:35%;
+}
+.prev{
+    left: 0;
+
+}
+.next{
+    right: 0;
+
+}
+.prev:hover,.next:hover{
+    color:#b2c5d5;
+
+}

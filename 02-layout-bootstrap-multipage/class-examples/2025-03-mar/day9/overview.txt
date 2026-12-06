@@ -1,0 +1,16 @@
+SPA - single page application
+more pages - multipage website
+
+website: ecommerce - cloting and apparels
+
+website name: coders garments
+Universal setup for website: to make our website consistent
+primary color: #359ad7
+secondary color: #8cfffb;
+one more color: #93ff8c;
+
+font family: roboto
+
+website model: https://www.gapinc.com/en-us
+product model: https://www.uniqlo.com/ca/en/men/outerwear
+

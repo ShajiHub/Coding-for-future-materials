@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+*,html{
+    box-sizing: border-box;
+    margin: 0;
+}
+.headerSettings{
+    margin-top:80px;
+    width: auto;
+    height:150px;
+    background-color: #0046be;
+    padding-top:20px;
+}
+.navSettings{
+    height:50px;
+    background-color: #082f72;
+    /* margin-top:28px; */
+}
+.siteLogo > span{
+    padding:30px;
+    color:rgb(235, 235, 105);
+    font-size: 35px;
+    /* font-family: 'Kaushan Script', cursive; */
+    font-family: 'Russo One', sans-serif;
+}
+.headNav{
+    /* float:left; */
+    display:inline-block;
+}
+.searchBar{
+    padding-bottom:40px;
+    padding-left:8%;
+
+}
+.searchBar input[type=text]{
+ 
+    border: 1px solid black;
+    width:auto;
+    font-size:30px;
+}
+button{
+    font-size:30px;   
+    width: auto;
+}
+.loginAccount{
+    margin-left: 150px;
+}
+.loginAccount > a{
+    margin-left: 20px;
+    color:#ffffff;
+    font-size: 25px;
+    text-decoration: none;
+}

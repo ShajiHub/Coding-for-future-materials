@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors</title>
+</head>
+<body>
+    <!-- id selector -->
+    <!-- class selector -->
+    <!-- universal selector -->
+    <!-- group selector -->
+    <!-- selector based on parent-child -->
+     <!-- internal css - styling -->
+    <style>
+        /* universal selector */
+        *,html{
+            /* background-color: rgb(244, 193, 193); */
+            box-sizing: border-box;
+            margin:0;
+        }
+        /* id selectors */
+        #first-ptag{
+            background-color: #ffff00; /* Hex color code */
+            text-align: center;
+            
+        }
+        /* class selectors */
+        .sec-ptag{
+            background-color: #00ffff;
+            text-align: right;
+        }
+        /* group selectors */
+        p,span,b{
+            font-size: 40px;
+            
+        }
+        /* parent child based selectors */
+        .boldDivContainer{
+            text-align: center;
+            background-color: #ffff00;
+        }
+       .boldDivContainer > b{
+        color:blue;
+        background-color: #deb887;
+        /* text-align: center; it will not work because of scope or content-based */
+       }
+       b.lastBold{
+        color:#ffebcd;
+       }
+
+    </style>
+    <!-- p tag it's block-based -->
+     <!-- <p id="first-ptag id-tag">Lorem ipsum</p> More than one ID for the element is not allowed-->
+     <p id="first-ptag">Lorem ipsum</p>
+     <p class="sec-ptag ptag">Lorem ipsum</p>
+     <p classs="third-ptag ptag">Lorem ipsum</p>
+     <!-- span - content based -->
+      <!-- inline css - styling  -->
+     <span style="color:red;">Lorem ipsum</span>
+     <span>Lorem ipsum</span>
+     <span>Lorem ipsum</span>
+     <div class="boldDivContainer">
+        <!-- span - content based -->
+        <b>Lorem ipsum</b><br>
+        <b>Lorem ipsum</b><br>
+        <b>Lorem ipsum</b><br>
+        <b class="lastBold">Lorem ipsum</b>
+        <i>Some author name</i>
+        <i>Some author name</i>
+     </div>
+</body>
+</html>

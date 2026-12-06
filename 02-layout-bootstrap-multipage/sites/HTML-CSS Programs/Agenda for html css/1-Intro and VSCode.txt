@@ -1,0 +1,40 @@
+
+
+--- Who am I? 
+
+       Shajitha
+       
+
+        Primary Web Dev/programming Instructor
+        for 13 years!
+        
+        ❤️ coding!!!
+
+      
+        Course Expectations
+          Let me know! If you are struggling!
+          Flow is important.
+          Check with me immediately before it gets complex.
+
+--- Tools :
+
+        VS Code (Visual Studio Code) 
+          let's set it up now!
+
+         https://code.visualstudio.com/
+
+          ctrl + ~ (opens terminal)
+
+
+--- Let's explore VSCode :
+
+        Extentions (10,000+)
+        Settings (hundreds)
+        Themes! monikai classic
+        Shortcuts
+
+          ctrl + b // toggles sidebar
+          ctrl + ~ // toggle terminal
+          ctrl + shift + p // opens command palette
+
+

@@ -1,0 +1,26 @@
+website-suggestions
+
+1. like codeninja
+2. ecommerce
+3. movie
+4. games
+
+structure idea: https://www.amazon.ca/amazonprime?ref_=nav_cs_primelink_nonmember
+
+How to use selectors
+class selectors
+id  selectors
+element  selectors
+inline CSS
+
+How the priority between them works?
+which is dominent and how to override them example: !important(not recommended but can use)
+
+SPA - Single page application - Basic website structure
+<header id="header"></header>
+<main id="main"></main>
+<footer id="footer"></footer> 
+
+How multiple container elements works as layers in the website?
+
+inline css and internal css

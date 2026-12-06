@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+<body>
+<style>
+
+    .parent-box{
+        height:200px;
+        width:100%;
+    }
+
+    .box1{
+        position: relative;
+        background-color: #f36c6c;
+    }
+    .box2{
+        position: relative;
+        background-color: #00ff1a;
+    }
+    .box3{
+        position: relative;
+        background-color: #2600ff;
+    }
+    .box4{
+        position: relative;
+        background-color: #ccff00;
+    }
+
+    .child-box{
+        top:20px;
+        left:50px;
+        position: absolute;
+        height:100px;
+        width:500px;
+        background-color: #141e15;
+    }
+    h1{
+        color:white;
+        position: absolute;
+        left:100px;
+    }
+    .child-b{
+        position: absolute;
+        background-color: rgb(171, 209, 20);
+        color:green;
+    }
+    .child-b > h1{
+        position: absolute;
+        background-color: rgb(171, 209, 20);
+        color:green;
+    }
+
+</style>
+
+ <div class="parent">
+
+    <div class="parent-box box1">
+        <div class="child-box"><h1>child 1</h1></div>
+        <div class="child-b"><h1>child 1</h1></div>
+    </div>
+
+    <div class="parent-box box2">
+        <div class="child-box"><h1>child 2</h1></div>
+        <div class="child-b"><h1>child 2</h1></div>
+    </div>
+
+    <div class="parent-box box3">
+        <div class="child-box"><h1>child 3</h1></div>
+        <div class="child-b"><h1>child 3</h1></div>
+    </div>
+
+    <div class="parent-box box4">
+        <div class="child-box"><h1>child 4</h1></div>
+        <div class="child-b"><h1>child 4</h1></div>
+    </div>
+
+ </div>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+*,html{
+    box-sizing: border-box;
+    margin:0;
+}
+
+.headSettings{
+    width:100%;
+    height:50px;
+    background-color: rgb(116, 169, 221);
+}
+.navSettings{
+    padding: 10px;
+    text-align: center;
+}
+.navSettings > a{
+    text-decoration: none;
+    color:black;
+    font-size: 25px;
+    padding:15px;
+    text-align: center;
+}
+.navSettings > a:hover{
+    text-decoration:underline;
+    /* text-decoration-style:double; */
+ 
+}
+.mainSettings{
+    width:100%;
+    height:100vh;
+    background-color: rgb(213, 198, 192);
+    font-size: 20px;
+    padding:30px;
+}
+
+.footSettings{
+    width:100%;
+    height:150px;
+    background-color: #8a8686;
+}
+
+.textLinks{
+    text-decoration: none;
+    /* color:red; */
+}
+.textLinks:hover{
+    text-decoration: underline;
+}

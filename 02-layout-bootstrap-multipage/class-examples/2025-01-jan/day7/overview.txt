@@ -1,0 +1,26 @@
+model website: https://www.walmart.ca/en
+primary color: navy blue - #023c66
+secondary color: #f1c40f, #717d7e 
+third color: #aeb6bf 
+
+Finalized website name: Maxo Wholesale
+
+remove background: https://www.remove.bg/
+
+for png:
+freepick or pngtree
+
+for images and videos:
+pexels
+
+
+Positioning:
+position:absolute;
+position:relative;
+position:fixed;
+
+z-index. To play with layers placement
+
+top/bottom/left/right aligning it with a combination of position
+
+typography: font-family browser compatibility.

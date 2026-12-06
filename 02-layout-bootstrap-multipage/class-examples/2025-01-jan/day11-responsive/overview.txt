@@ -1,0 +1,28 @@
+model website: https://www.walmart.ca/en
+primary color: navy blue - #023c66
+secondary color: #f1c40f, #717d7e 
+third color: #aeb6bf 
+
+Finalized website name: Maxo Wholesale
+
+install node.js
+https://nodejs.org/en
+
+Adding video
+
+controls like: autoplay loop muted no-controls
+https://www.w3schools.com/html/html5_video.asp
+
+
+explored forms:
+input
+textarea
+
+type:
+textarea
+password
+file
+email
+
+AODA norms:
+https://www.ontario.ca/page/accessibility-in-ontario

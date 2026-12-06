@@ -1,0 +1,101 @@
+
+
+Day 6: 
+
+
+•	Difference between margin and border
+•	What is t r b l?
+•	Single Page Application.
+•       Hex colors and RGB colors.
+
+
+Day 7: 
+
+•     File/folder structure
+
+      👉File/Folder Structure:
+
+        📁FirstWebsite
+          📁assets - for images, etc...
+            ➡️headerBg.jpg
+          📁css
+            ➡️site.css
+          📁js
+            ➡️site.js
+
+          index.html
+
+      👉Tags: (structure)te
+        nav - main site navigation
+        main - main content 
+        footer - copyright etc...
+        a - anchor tags link to res.
+        link! - connects to our css
+
+      👉Attributes:
+
+        class, id, title, href, src, rel
+
+        <p class="red">Hello All</p>
+        <img src="somewhere" />
+
+        these ALWAYS go in the 
+        opening tag of an element!
+        if it's a self-closing then
+        it goes in the only tag 😏
+
+      👉CSS: style or appearance
+
+        tag selector (body, header)
+        ruleset:
+          body {
+            width: 100%;
+            height: 300px;
+            background: #00f;
+          }
+        
+        properties
+        terminator;
+        RGB - red green blue
+          #f00 = red
+          #0f0 = green
+          #00f = blue
+          #000 = black
+          #fff = white
+          #ccc = gray
+          *also #ffffff = #fff
+
+--- Website creation :
+
+      Let's create a website basic structure 👍
+
+        nav
+        header
+        main
+        footer
+
+        * pexels.com for FREE images!
+
+•     linear-gradient backgrounds.
+•     using uigradients.com.
+•     How to choose images(copyright legal issues)
+
+
+Day 8: 
+
+•	text-shadow
+•       Add images
+•       Absolute and relative paths
+•	different types of text-shadow.
+•       How to create multi-colored text.
+•       How to visualize colors diagonally Example: 60deg
+•       Connect with CSS and Assets
+
+
+Day 9:
+
+•     Difference between div, span, and section.
+•     entity, emoji, and HTML code.
+•     add copyright and shapes.
+•     purpose of entities.
+•     difference between warnings and errors.

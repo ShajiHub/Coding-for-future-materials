@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css'> 
+    
+
+    <link rel="stylesheet" href="css\style.css">
+    
+</head>
+<body>
+<header>
+<ul class="siteNav">
+    <li><a class='active' href="layout.html">Home</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+
+    
+</ul>
+</header>
+    <main class="mainContainer">
+       
+        <!-- <img class="mainContainerImg" src="assets\codingYouth.jpg" alt="bg"> -->
+        <video class="mainContainerImg" id="video" autoplay muted loop>
+            <source src="assets/headerVideo.mp4" type="video/mp4">
+        </video>
+        <div class="">
+            <p class="addStyleCFF">Coding for Future Program</p> 
+            
+         </div>
+           
+        <form class="addspace" action="">
+            
+                <button onClick="location.href='enroll.html'" class="btn btn-success btn-lg enrollBtn" type="button">Enroll Now</button>
+            
+            <!-- <button onclick = "window.location.href='www.linktothepage.com';"-->
+        </form>
+        
+        <div onClick="location.href='https://tno-toronto.org/'" class="mainDiv div1">
+           <p class="addStyleTNO">TNO</p> 
+           
+        </div>
+        <div class="mainDiv">
+            <img class="image" src="assets\coding.jpg" alt="coding">
+        </div>
+        <div class="mainDiv div3">
+            <p class="addStyleTNO">YESS</p>  
+
+        </div>
+
+    </main>
+    <footer>
+       <div>Copyright &copy; TNO <span id="currentYear"></span></div> 
+        <div class=" addspace">
+            <a class="addspace" href="#"><i class="fa fa-github" style='color: white'></i></a>
+            <a class="addspace" href="#"> <i class='fa fa-facebook' style='color: white'></i></a>
+            <a class=" addspace" href="#"> <i class='fa fa-twitter' style='color: white'></i></a>
+          </div>
+          
+    </footer>
+</body>
+<script src="js\yearspan.js"></script>
+</html>
+

@@ -1,0 +1,15 @@
+Introductiion to IDE - VSCode
+Themes
+intellisense
+purpose
+how to create files and folders
+introducing different programming languages and syntax
+How HTMl works?
+paired - unpaired -tags
+what are -tags?
+parent child relationship
+indendation?
+What is extension
+how to run html program?
+Live server installation
+autosave from file

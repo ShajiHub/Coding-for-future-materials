@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Elements Dynamically</title>
+</head>
+<body>
+    <h1>Dynamic Element Addition</h1>
+
+    <!-- Dropdown for element selection -->
+    <label for="elementType">Choose element to add:</label>
+    <select id="elementType">
+        <option value="h1">Heading (h1)</option>
+        <option value="p">Paragraph (p)</option>
+        <option value="li">List Item (li)</option>
+    </select>
+    
+    <!-- Input for the element content -->
+    <label for="elementContent">Content:</label>
+    <input type="text" id="elementContent" placeholder="Enter content here">
+    
+    <!-- Button to add the selected element -->
+    <button id="addElementBtn">Add Element</button>
+
+    <!-- Container to hold the dynamically added elements -->
+    <div id="dynamicContainer"></div>
+
+    <script>
+        document.getElementById('addElementBtn').addEventListener('click', function() {
+            // Get selected element type and content
+            let elementType = document.getElementById('elementType').value;
+            let elementContent = document.getElementById('elementContent').value;
+
+            // Create the new element based on the selected type
+            let newElement = document.createElement(elementType);
+
+            // Add content to the new element
+            newElement.textContent = elementContent;
+
+            // Append the new element to the container
+            document.getElementById('dynamicContainer').appendChild(newElement);
+        });
+    </script>
+</body>
+</html>

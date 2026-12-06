@@ -1,0 +1,41 @@
+javascript - version: ES6 ECMA script latest version of javascript
+Behaviour of the website
+DOM - Document object model
+event handling
+
+variable
+constant declarations
+
+datatypes:
+number
+string
+boolean
+
+how to add
+how to concatenate
+how to print
+
+how to see the types of varibles and constants(typeof)
+
+how to change value of variable and why not to change value of constant
+
+simple if
+nested if
+comparison operators
+logical AND OR NOT
+
+switch case
+
+functions
+user defined function/pre defined function
+datatype converters - parser
+
+events
+onclick
+onmouseover
+keydown
+onchange
+
+
+
+

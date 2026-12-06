@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>keydown event</title>
+</head>
+<body>
+    <h1>Keydown event</h1>
+    <input type="text" onkeydown="show_the_key(event)" placeholder="Press any key">
+    <span id="result">sample text</span>
+    <!-- internal script -->
+    <script>
+        show_the_key = (event) =>{
+            document.getElementById("result").innerHTML = "The key you pressed is : " + event.key;
+        }
+        // the onkeydown event will detect the key pressed and show_the_key() function will display the key pressed
+    </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<html>
+  <body>
+    <div class="parent-container">
+      <div class="green-box">
+      </div>
+      <div class="red-box">
+      </div>
+    </div>
+  </body>
+</html>

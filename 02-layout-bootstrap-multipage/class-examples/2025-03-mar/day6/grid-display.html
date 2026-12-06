@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>display - grid</title>
+</head>
+<body>
+    <style>
+        .grid-parent-container{
+            display:grid;
+            /* grid-template-columns: repeat(3, 1fr); */
+            grid-template-columns: 1fr 3fr 1fr; 
+            /* grid-template-columns: 1fr 2fr 1fr 2fr; */
+            grid-template-rows: 1fr 2fr;
+            /* 5 equal columns */
+            gap:40px;
+        }
+        .grid-child-container{
+            /* height:300px;
+            width:200px; */
+            border:1px solid black;
+            background-color: #ff0000;
+            padding:20px;
+        }
+    </style>
+    <h1>grid display</h1>
+    <div class="grid-parent-container">
+        <div class="grid-child-container">chld1</div>
+        <div class="grid-child-container">child2</div>
+        <div class="grid-child-container">child3</div>
+        <div class="grid-child-container">chld4</div>
+        <div class="grid-child-container">child3</div>
+        <div class="grid-child-container">chld4</div>
+    </div>
+</body>
+</html>

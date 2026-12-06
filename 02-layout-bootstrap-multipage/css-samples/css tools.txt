@@ -1,0 +1,27 @@
+https://css-tricks.com/
+
+fancy-border-radius:
+
+https://9elements.github.io/fancy-border-radius/
+
+glow:
+
+https://cssbud.com/css-generator/css-glow-generator/
+
+css-grid:
+
+https://cssgrid-generator.netlify.app/
+
+https://css-tricks.com/snippets/css/complete-guide-grid/
+
+Glass morphism:
+
+https://10015.io/tools/css-glassmorphism-generator
+https://hype4.academy/tools/glassmorphism-generator
+https://css.glass/
+
+
+animations:
+
+https://animista.net/
+

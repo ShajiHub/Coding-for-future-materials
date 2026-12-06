@@ -1,0 +1,90 @@
+      HTML form(s)
+        what are they used for?
+          collecting data/info from the user
+        sample code:
+          
+          <form>
+            <label for="fname">First name:</label><br>
+            <input type="text" id="fname" name="fname"><br>
+            <label for="lname">Last name:</label><br>
+            <input type="text" id="lname" name="lname">
+          </form>
+        
+        input types:
+          <input type="text"> - Displays a single-line text input field
+          <input type="radio">	- Displays a radio button (for selecting one of many choices)
+          <input type="checkbox">	- Displays a checkbox (for selecting zero or more of many choices)
+          <input type="submit">	- Displays a submit button (for submitting the form)
+          <input type="button">	- Displays a clickable button
+
+      HTML table(s)
+        why would we use a table?
+          tabular data - display info that should be in a table eg spreadsheet
+        sample code:
+
+          <table>
+            <tr>
+              <th>Person 1</th>
+              <th>Person 2</th>
+              <th>Person 3</th>
+            </tr>
+            <tr>
+              <td>Emil</td>
+              <td>Tobias</td>
+              <td>Linus</td>
+            </tr>
+            <tr>
+              <td>16</td>
+              <td>14</td>
+              <td>10</td>
+            </tr>
+          </table>
+
+          other elements for tables:
+
+            <table>	Defines a table
+            <th>	Defines a header cell in a table
+            <tr>	Defines a row in a table
+            <td>	Defines a cell in a table
+            <caption>	Defines a table caption
+            <colgroup>	Specifies a group of one or more columns in a table for formatting
+            <col>	Specifies column properties for each column within a <colgroup> element
+            <thead>	Groups the header content in a table
+            <tbody>	Groups the body content in a table
+            <tfoot>	Groups the footer content in a table
+
+
+Portfolio or self website expectations!
+
+          either a 4 page site(multi-page)
+          or a single page with minimum 4 sections
+
+          simple contact form
+          google map (static image is fine)
+
+          main site navigation
+
+          good use of images // not skewed!
+
+          padding/margin used well/spacing
+            of elements
+
+          text/font contrast
+
+          lorem ipsum text ok
+
+          placeholder images ok
+
+          subjects: youself, anything
+
+           *nice to haves
+            working maps, youtube videos
+            background video in the header
+
+
+
+
+
+
+  
+

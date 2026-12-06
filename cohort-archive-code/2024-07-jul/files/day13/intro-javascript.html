@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Introduction</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+   
+    <h2 id="marksheetTitle">Student's Mark Sheet</h2>
+    <h3 id="sNAme">Student Name</h3>
+    <!-- table - to create the table
+     tr - table row
+     th - table heading
+     hd - table data -->
+    <table id="marksTable">
+        <tr>
+            <th>Language</th>
+            <th>Maths</th>
+            <th>French</th>
+            <th>Science</th>
+        </tr>
+        <tr>
+            <td>80</td>
+            <td>90</td>
+            <td>60</td>
+            <td>100</td>
+        </tr>
+     
+      
+    </table>
+    <p id="info"></p>
+    <script>
+        //DOM
+        // const PI = 3.14;
+        const heading = document.getElementById("marksheetTitle");
+        heading.style.color = "green";
+        heading.style.backgroundColor = "Yellow";
+
+        const tableStructure = document.getElementById("marksTable");
+        tableStructure.style.backgroundColor= "rgb(200,180,200)";
+ 
+
+    </script>
+</body>
+</html>

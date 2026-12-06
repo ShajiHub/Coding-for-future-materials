@@ -1,0 +1,26 @@
+will work on main element of the body
+
+image reference:
+https://www.pexels.com/photo/person-holding-debit-card-50987/
+
+for hex codes:
+https://www.color-hex.com/
+
+
+primary color: #045a5e;
+secondary color: #e0eff2;
+extra: yellow;
+
+wcag test - for accessibility of website
+
+bootstrap versions:
+https://getbootstrap.com/docs/versions/
+
+bootstrap 5:
+https://getbootstrap.com/docs/5.0/getting-started/introduction/
+
+typography
+margin-padding
+positioning
+display - layout
+background-foreground

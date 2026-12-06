@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Zeyada&display=swap');
+
+
+*,html{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+/* Header swttings */
+.siteHeader{
+    position: absolute;
+    width:100%;
+    height:550px;
+    background-image: url('../assets/coding.jpg');
+    background-size: cover;
+    background-position-y: -1100px;
+    
+    /* background-color: #c41120; */
+
+    color:#f2e6b5;
+}
+
+.siteNav{
+    position: relative;
+    padding:15px; /* t r b l */
+    background-color: #282525;
+    text-align: center;
+}
+
+.siteNav > a{
+    position: relative;
+    padding:5px; /* t r b l */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: #c32f2f;
+    text-decoration: none;
+}
+.siteNav >a:hover{
+    color:rgb(42, 146, 155);
+}
+/* End of header settings */
+
+/* Main settings */
+.siteMain{
+    position: absolute;
+    top:550px;
+    width:100%;
+    
+}
+.titles{
+    position: relative;
+    font-family: 'Zeyada', cursive;
+    font-size: 75px;
+    font-weight: 400;
+    text-align: center;
+    color: #c84423;
+}
+
+
+.section1{
+
+    width: 95%;
+    height:500px;
+    position:absolute;
+}
+
+
+.section2{
+    top:500px;
+    height:1000px;
+    width: 95%;
+    left: 0;
+    right: 0;
+    margin: auto;
+    position:absolute;
+}
+.section2 > #video{
+  
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* background-size: cover; */
+}
+.section2 > .titles{
+    position: relative;
+    top:10px;
+}
+.section2 > .about_content{
+    position: relative;
+    top:60px;
+    color: #d1d5bb;
+    padding: 50px;
+    font-size: 40px;
+ }
+
+.section3{
+   top:1600px;
+   height:500px;
+   position: absolute;
+}
+
+.section4{
+    top:2000px;
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin: auto;
+    width:80%;
+    height:1100px;
+    margin:auto;
+}
+
+
+.sectionCommon{
+    margin: 20px;
+    padding: 50px;
+    text-align: center;
+}
+/* end of main settings */
+/* form settings */
+.contactForm{
+    border: 2px solid black;
+    text-align: center;
+    margin:50px;
+    padding:40px;
+    
+}
+.contactForm > label{
+    font-size:22px;
+    color:#c32f2f;
+}
+
+.contactForm > input[type='text'],input[type='email'],select,textarea{
+    width:80%;
+    font-size:20px;
+    margin:15px;
+}
+/* end of form settings */
+
+/* Footer settings */
+
+.siteFooter{
+    top:3800px;
+    position: absolute;
+    text-align: center;
+    bottom:0;
+    background-color: #dfd9d9;
+    color:#0a0a09;
+    padding-top: 20px;
+    width:100%;
+    height:200px;
+   
+}
+.social{
+    margin: 20px;
+    
+   
+}
+.social > a{
+    font-size:20px;
+    margin: 20px;
+    
+    padding:5px;
+    padding-top: 20px;
+    color:#122a59;
+}
+
+/* End of footer settings */
